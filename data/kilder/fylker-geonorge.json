@@ -1,0 +1,62 @@
+[
+    {
+        "fylkesnavn":  "Oslo",
+        "fylkesnummer":  "03"
+    },
+    {
+        "fylkesnavn":  "Rogaland",
+        "fylkesnummer":  "11"
+    },
+    {
+        "fylkesnavn":  "Møre og Romsdal",
+        "fylkesnummer":  "15"
+    },
+    {
+        "fylkesnavn":  "Nordland",
+        "fylkesnummer":  "18"
+    },
+    {
+        "fylkesnavn":  "Østfold",
+        "fylkesnummer":  "31"
+    },
+    {
+        "fylkesnavn":  "Akershus",
+        "fylkesnummer":  "32"
+    },
+    {
+        "fylkesnavn":  "Buskerud",
+        "fylkesnummer":  "33"
+    },
+    {
+        "fylkesnavn":  "Innlandet",
+        "fylkesnummer":  "34"
+    },
+    {
+        "fylkesnavn":  "Vestfold",
+        "fylkesnummer":  "39"
+    },
+    {
+        "fylkesnavn":  "Telemark",
+        "fylkesnummer":  "40"
+    },
+    {
+        "fylkesnavn":  "Agder",
+        "fylkesnummer":  "42"
+    },
+    {
+        "fylkesnavn":  "Vestland",
+        "fylkesnummer":  "46"
+    },
+    {
+        "fylkesnavn":  "Trøndelag",
+        "fylkesnummer":  "50"
+    },
+    {
+        "fylkesnavn":  "Troms",
+        "fylkesnummer":  "55"
+    },
+    {
+        "fylkesnavn":  "Finnmark",
+        "fylkesnummer":  "56"
+    }
+]

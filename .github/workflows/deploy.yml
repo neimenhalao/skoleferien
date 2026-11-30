@@ -1,0 +1,65 @@
+name: Test, bygg og publiser
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test datoene (helligdager, uker, skoledager, status, ICS)
+        run: node --test tests/*.test.mjs
+      - name: Bygg
+        run: node tools/build.mjs
+        env:
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
+          BASE_PATH: ${{ vars.BASE_PATH }}
+          NOINDEX: ${{ vars.NOINDEX }}
+          GOATCOUNTER: ${{ vars.GOATCOUNTER }}
+      - name: Finn nye og endrede sider for IndexNow
+        run: node tools/indexnow.mjs diff
+        env:
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
+          NOINDEX: ${{ vars.NOINDEX }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: deploy
+    if: ${{ vars.NOINDEX != '1' && vars.SITE_DOMAIN != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Meld nye og endrede sider til søkemotorer (IndexNow)
+        run: node tools/indexnow.mjs send
+        env:
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}

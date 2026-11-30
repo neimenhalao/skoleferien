@@ -1,0 +1,1923 @@
+{
+ "gruppe": "troms",
+ "rolle": "kontroll",
+ "dato": "2026-11-30",
+ "ferdig": true,
+ "ruter": [
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Forskriften gjelder uttrykkelig bare videregående skoler i Troms fylkeskommune (§ 1), ikke grunnskolen. Grunnskolekommuner som følger den må selv si fra om det. Juleferie er utledet fra siste skoledag 18.12 og første skoledag 4.1 (ikke oppgitt som egen ferie i kilden). 16.–17.11 er «Felles planleggingsdager VGS».",
+   "id": "troms-fk-2026-27",
+   "navn": "Skolerute 2026–2027, Troms fylkeskommune (videregående skoler)",
+   "skoleår": "2026-27",
+   "type": "regional",
+   "status": "kunngjort",
+   "statusdato": "2025-03-04",
+   "vedtak": "Hovedutvalget for kompetanse i Troms fylkeskommune 13.05.2024 (FOR-2024-05-13-3673), kunngjort 04.03.2025",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2024-05-13-3673",
+     "tittel": "Forskrift om skolerute for skoleåret 2026-2027, Troms fylkeskommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.tromsfylke.no/tjenester/skole-og-opplaring/opplaring-i-skole/skolerute/",
+     "tittel": "Skolerute – Troms fylkeskommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "troms-fk-2027-28",
+   "navn": "Skolerute 2027–2028, Troms fylkeskommune (videregående skoler)",
+   "skoleår": "2027-28",
+   "type": "regional",
+   "status": "kunngjort",
+   "statusdato": "2026-08-18",
+   "vedtak": "Hovedutvalget for kompetanse i Troms fylkeskommune 13.05.2026 (FOR-2026-05-13-1638), kunngjort 18.08.2026",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-05-13-1638",
+     "tittel": "Forskrift om skolerute for skoleåret 2027-2028, Troms fylkeskommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.tromsfylke.no/tjenester/skole-og-opplaring/opplaring-i-skole/skolerute/",
+     "tittel": "Skolerute – Troms fylkeskommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-18",
+   "siste_skoledag": "2028-06-21",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-06",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie – fri fra og med onsdag 6. oktober til og med fredag 8. oktober"
+    },
+    "juleferie": {
+     "fra": "2027-12-20",
+     "til": "2027-12-31",
+     "kildetekst": "Siste skoledag før jul – fredag 17. desember / Første skoledag – mandag 3. januar"
+    },
+    "vinterferie": {
+     "fra": "2028-03-06",
+     "til": "2028-03-10",
+     "kildetekst": "Vinterferie – fri fra og med mandag 6. mars til og med fredag 10. mars"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-17",
+     "kildetekst": "Påskeferie – fri fra og med mandag 10. april – til og med mandag 17. april"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-15",
+     "type": "planleggingsdag",
+     "beskrivelse": "Felles planleggingsdager VGS"
+    },
+    {
+     "dato": "2027-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Felles planleggingsdager VGS"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Fridag for elevene (etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Bare videregående skoler. Uvanlig: vinterferie i uke 10 (mars) og ikke i februar, i tråd med at februar 2028 har 21 skoledager. Juleferie utledet fra siste/første skoledag."
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Onsdag 30. september: Høstferie – skole stengt ... Fredag 2. oktober: Høstferie"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Fredag 18. desember: Siste skoledag før jul / Mandag 4. januar: Oppstart skole og SFO"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Mandag 22. februar: Vinterferie – skole stengt ... Fredag 26. februar: Vinterferie"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Mandag 22. mars: Påskeferie ... Mandag 29. mars: 2. påskedag – skole/SFO stengt / Tirsdag 30. mars: Oppstart skole og SFO"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [
+    {
+     "dato": "2026-08-03",
+     "beskrivelse": "Fagdag – SFO stengt"
+    },
+    {
+     "dato": "2026-08-14",
+     "beskrivelse": "Fagdag – SFO stengt"
+    },
+    {
+     "dato": "2026-11-16",
+     "beskrivelse": "Fagdag – SFO stengt"
+    },
+    {
+     "dato": "2027-02-22",
+     "beskrivelse": "Fagdag – SFO stengt"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Fagdag – SFO stengt"
+    }
+   ],
+   "planleggingsdager_barnehage": [
+    {
+     "dato": "2026-11-16",
+     "beskrivelse": "Alle barnehager stengt"
+    },
+    {
+     "dato": "2026-11-17",
+     "beskrivelse": "Alle barnehager stengt"
+    },
+    {
+     "dato": "2027-04-30",
+     "beskrivelse": "Alle barnehager stengt"
+    }
+   ],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Lovdata-forskriften (kunngjort 22.09.2025) har ingen datoer; datoene står på kommunens side. Siden oppgir ikke antall skoledager. Hver barnehage har i tillegg tre egne fagdager. Barnehagene er også stengt 24.–31.12.2026, 1.1, 24.–29.3, 6.5 og 17.5. Skoleruta fastsettes for to år om gangen; 2027–28 ikke funnet på siden.",
+   "id": "tromso-2026-27",
+   "navn": "Skoleruta 2026–2027, Tromsø kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Fastsettes av kommunedirektøren med utgangspunkt i Troms fylkeskommunes rute (forskrift 2025-09-03-1885 § 4); publisert av kommunen som gjeldende",
+   "kilder": [
+    {
+     "url": "https://tromso.kommune.no/barnehage-og-skole/skole/ferie-og-fridager-i-skoler-og-barnehager",
+     "tittel": "Ferie og fridager i skoler og barnehager – Tromsø kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LTII/forskrift/2025-09-03-1885",
+     "tittel": "Forskrift om skole- og feriedager, Tromsø kommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [
+    {
+     "dato": "2026-08-12",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2026-08-13",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2026-08-14",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2026-11-16",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Planleggingsdag i SFO"
+    }
+   ],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Siden oppgir antall skoledager per måned, ikke totalsum. 16.–17.11 er «Felles planleggingsdager VGS. Fri for elevene».",
+   "id": "harstad-2026-27",
+   "navn": "Skolerute 2026/27, Harstad kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende, uten forbehold; ikke oppgitt hvem som vedtok",
+   "kilder": [
+    {
+     "url": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/skoleruta",
+     "tittel": "Skoleruta – Harstad kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "harstad-2027-28",
+   "navn": "Skolerute høst 2027 – vår 2028, Harstad kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende, uten forbehold; ikke oppgitt hvem som vedtok",
+   "kilder": [
+    {
+     "url": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/skoleruta",
+     "tittel": "Skoleruta – Harstad kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-16",
+   "siste_skoledag": "2028-06-21",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie – fri fra og med mandag 4.oktober til ogmed fredag 8.oktober"
+    },
+    "juleferie": {
+     "fra": "2027-12-20",
+     "til": "2027-12-31",
+     "kildetekst": "Siste skoledag før jul – fredag 17.desember / Første skoledag – mandag 3.januar"
+    },
+    "vinterferie": {
+     "fra": "2028-03-06",
+     "til": "2028-03-10",
+     "kildetekst": "Vinterferie – fri fra og med mandag 6.mars til ogmed fredag 10.mars"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-17",
+     "kildetekst": "Påskeferie – fri fra og med mandag 10.april – til og med mandag 17.april Oppstart etter påske – tirsdag 18.april"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-15",
+     "type": "planleggingsdag",
+     "beskrivelse": "Felles planleggingsdager VGS. Fridager for elevene."
+    },
+    {
+     "dato": "2027-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Felles planleggingsdager VGS. Fridager for elevene."
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Fridag for elevene"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Avviker fra Troms fylkeskommunes VGS-rute 2027–28: skolestart mandag 16.8 (FK: onsdag 18.8) og høstferie uke 40 (4.–8.10; FK: 6.–8.10). Antall skoledager per måned stemmer (aug 12, okt 16). Siden har også 2028–29, ikke tatt med."
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "30. september – 2.oktober Høstferie"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "21. desember – 1. januar Juleferie."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "22. februar – 26. februar Vinterferie"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "22. – 29. mars Påskeferie"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Forskrift (PDF) uten tabell over skoledager; antall oppgis ikke. Siste skoledag før jul er ikke oppgitt, juleferie er oppgitt direkte 21.12–1.1. Lovdata-kunngjøring ikke undersøkt. Gjelder skole og oppvekstsenter.",
+   "id": "kvafjord-2026-27",
+   "navn": "Forskrift om skole- og feriedager 2026–2027, Kvæfjord kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": "2026-02-05",
+   "vedtak": "Fastsatt av oppvekstsjef i Kvæfjord 05.02.2026 etter delegert myndighet (opplæringsloven § 14-1 andre ledd)",
+   "kilder": [
+    {
+     "url": "https://www.kvafjord.kommune.no/download/18.628541b919d9a49ccc2a752/1777278726270/Skolerute%202026-2027.pdf",
+     "tittel": "Forskrift om skole- og feriedager 2026–2027, Kvæfjord kommune, Troms",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "16.11 «Fridag for elever og lærere», 17.11 «Planleggingsdag (fridager for elevene)». Nettsiden hadde ingen tabell, kun lenke til PDF.",
+   "id": "tjeldsund-2026-27",
+   "navn": "Skoleruta 2026/2027, Tjeldsund kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende, uten forbehold; vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.tjeldsund.kommune.no/tjenester/oppvekst-og-utdanning/skole/skoleruta",
+     "tittel": "Skoleruta – Tjeldsund kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.tjeldsund.kommune.no/download/18.966840419c9860a77d11c5/1772533031545/Skoleruta%2026-27.pdf",
+     "tittel": "Skoleruta 26-27",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [
+    {
+     "dato": "2026-08-10",
+     "beskrivelse": "Planleggingsdag Ånstad barnehage"
+    },
+    {
+     "dato": "2026-08-11",
+     "beskrivelse": "Planleggingsdag Ånstad barnehage"
+    },
+    {
+     "dato": "2026-08-13",
+     "beskrivelse": "Planleggingsdag Hamnvik barnehage"
+    },
+    {
+     "dato": "2026-08-14",
+     "beskrivelse": "Planleggingsdag Hamnvik barnehage"
+    },
+    {
+     "dato": "2026-11-16",
+     "beskrivelse": "Planleggingsdag"
+    },
+    {
+     "dato": "2027-01-04",
+     "beskrivelse": "Planleggingsdag"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Planleggingsdag"
+    }
+   ],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "PDF viser 85 skoledager høst og 105 vår, ingen totalsum. Skoleruta lenker til «Troms fylkes-skoleruta» (datoene er identiske). Barnehagerute: forslag uten innvendinger, ikke eksplisitt vedtatt.",
+   "id": "ibestad-2026-27",
+   "navn": "Skoleruta 2026/2027, Ibestad kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende «i henhold til Forskrift om skolerute for grunnskolen, Ibestad kommune»",
+   "kilder": [
+    {
+     "url": "https://www.ibestad.kommune.no/tjenester/skole-og-barnehage/skole/skole--og-barnehagerute",
+     "tittel": "Skole- og barnehagerute – Ibestad kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.ibestad.kommune.no/download/18.5a2550ed19b5abd869a1e75d/1770194757935/Skoleruta%202026%202027.pdf",
+     "tittel": "Skoleruta 2026/2027",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.ibestad.kommune.no/download/18.14e3fa8d19ddcc3584028a0/1777897331088/Barnehagerute%202026%20-%202027.pdf",
+     "tittel": "Barnehagerute 2026–2027",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "PDF viser 85 høst og 105 vår, ingen totalsum.",
+   "id": "gratangen-2026-27",
+   "navn": "Skoleruta for 2026/2027, Gratangen kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende uten forbehold; vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.gratangen.kommune.no/tjenesteomrader/oppvekst-og-kultur/grunnskole/skolerute-gratangen-skole",
+     "tittel": "Skolerute Gratangen skole",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.gratangen.kommune.no/download/18.75beba7e19ddcd76d8e8c26/1779171525509/Skoleruta%20for%202026-2027%20Gratangen%20kommune.pdf",
+     "tittel": "Skoleruta for 2026/2027 – Gratangen kommune",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie for elever (f.o.m-t.o.m) 30. september - 02. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul 18-des. / Skolestart 04-jan."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie (f.o.m - t.o.m.) 22. - 29. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie (f.o.m. - t.o.m.) 22. - 29. mars / Første skoledag etter påske 30-mar."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "fridag",
+     "beskrivelse": "Fridager for elever"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "fridag",
+     "beskrivelse": "Fridager for elever"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridage 30-apr."
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fridager 6., 7. og 17. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Trykkfeil i kilden: vinterferie oppgitt «22.–29. februar», men 29. februar finnes ikke i 2027; februar har 15 skoledager, så ferien er 22.–26.2 (uke 8). Skolens egen side viser kun 2024-25 (utdatert). Lærerne har seks kurs-/planleggingsdager, fordelt lokalt.",
+   "id": "salangen-2026-27",
+   "navn": "Skolerute 2026/2027, Salangen kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": "2024-11-26",
+   "vedtak": "Levekårsutvalget 26.11.2024, sak 049/24: skoleruta for 2025–26 og 2026–27 godkjent som framlagt",
+   "kilder": [
+    {
+     "url": "https://www.minskole.no/salangen/artikkel/421792",
+     "tittel": "Salangen skole – Skolerute for 2025-2026 og 2026-2027 er vedtatt",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.minskole.no/DynamicContent/Documents/766-salangen-Scan_Hilde-Anita-Nyland_202411291041-cb06237e-5b54.pdf",
+     "tittel": "Vedtaksbrev med skoleruter 2025-26 og 2026-27",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie 30. september–2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul 18. desember / Første skoledag 4. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie 22.–26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie 22.–29. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": true,
+   "skoledager": 190,
+   "merknad": "Gjelder ikke Sameskolen i Troms (styret fastsetter egen rute). Justering av planleggingsdager for enkeltskoler kan skje. Forskriftsteksten sier skoleruta er felles for skolene.",
+   "id": "malselv-2026-27",
+   "navn": "Forskrift om skole- og feriedager (skoleruta) 2026–2027, Målselv kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "kunngjort",
+   "statusdato": "2026-02-06",
+   "vedtak": "Målselv kommunestyre 05.02.2026, kunngjort 06.02.2026 (FOR-2026-02-05-155)",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-02-05-155",
+     "tittel": "Forskrift om skole- og feriedager (skoleruta) (2026-2027), Målselv kommune, Troms",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Siden viser 85 høst og 105 vår, ingen totalsum. 16.–17.11 «Felles planleggingsdager VGS. Fri for elevene».",
+   "id": "sorreisa-2026-27",
+   "navn": "Skoleruta 2026/2027, Sørreisa kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende (side sist oppdatert 24.02.2026); vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.sorreisa.kommune.no/tjenester/barn-skole-og-opplaering/skole-og-sfo/skoleruta",
+     "tittel": "Skoleruta – Sørreisa kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Ruta står kun som bilde (png) på siden. Antall: 85 høst og 105 vår, ingen totalsum. 16.–17.11 «Felles planleggingsdager VGS. Fri for elevene».",
+   "id": "dyroy-2026-27",
+   "navn": "Skoleruta 2026/2027, Dyrøy kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende (side sist oppdatert 31.08.2026); vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.dyroy.kommune.no/selvbetjening/tjenester/barn-familie-og-skole/skoleruta",
+     "tittel": "Skoleruta – Dyrøy kommune (bilde)",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Filnavn sier «oppdatert»; datoene er identiske med Troms fylkeskommunes rute.",
+   "id": "senja-2026-27",
+   "navn": "Skolerute 2026/2027, Senja kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende uten forbehold («oppdatert»); vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.senja.kommune.no/tjenester/skole/skoleruta/",
+     "tittel": "Skoleruta – Senja kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.senja.kommune.no/_f/p1/i85c3a03f-4920-445c-a536-8de03eb5f63b/skolerute-senja-2026-2027oppdatert.pdf",
+     "tittel": "Skolerute Senja 2026-2027, oppdatert",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [
+    {
+     "dato": "2026-08-13",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2026-08-14",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2026-11-16",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2026-12-31",
+     "beskrivelse": "SFO stengt (nyttårsaften)"
+    },
+    {
+     "dato": "2027-02-22",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "SFO stengt"
+    }
+   ],
+   "planleggingsdager_barnehage": [
+    {
+     "dato": "2026-08-13",
+     "beskrivelse": "Fagdag, barnehagene stengt"
+    },
+    {
+     "dato": "2026-08-14",
+     "beskrivelse": "Fagdag, barnehagene stengt"
+    },
+    {
+     "dato": "2026-11-16",
+     "beskrivelse": "Fagdag, barnehagene stengt"
+    },
+    {
+     "dato": "2027-03-01",
+     "beskrivelse": "Planleggingsdag, barnehagene stengt"
+    },
+    {
+     "dato": "2027-04-30",
+     "beskrivelse": "Fagdag, barnehagene stengt"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Fagdag, barnehagene stengt"
+    }
+   ],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "PDF viser 85 høst og 105 vår, ingen totalsum. Barnehagene er også romjulsstengt 28.–31.12 og stengt 22.–29.3 (påske). Lovdata-forskriften har ingen datoer; Karlsøys datoer er identiske med FK.",
+   "id": "karlsoy-2026-27",
+   "navn": "Skole og SFO 2026–2027, Karlsøy kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": "2026-03-05",
+   "vedtak": "Levekårsutvalget i Karlsøy («nå vedtatt», nyhet 05.03.2026). Rammen: forskrift 2024-09-05-2085 (2025/26 og 2026/27), som sier kommunen tradisjonelt følger Troms fylkeskommunes rute",
+   "kilder": [
+    {
+     "url": "https://www.karlsoy.kommune.no/nyheter/2026-03-05-barnehagerute-og-skolerute-2026-2027",
+     "tittel": "Barnehagerute og skolerute 2026-2027 – Karlsøy kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.karlsoy.kommune.no/download/18.4b470a9a19c47a800454af3/1771317246678/Skole%20og%20SFO%20rute%2026-27.pdf",
+     "tittel": "Skole og SFO for skoleåret 2026-2027",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.karlsoy.kommune.no/download/18.217ad79219c98780a4c452c/1772700301581/Barnehagerute%202026-2027.PDF",
+     "tittel": "Barnehagerute 2026-2027",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2024-09-05-2085",
+     "tittel": "Forskrift om skolerute, Karlsøy kommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-20",
+   "siste_skoledag": "2027-06-23",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Avviker fra FK: skolestart torsdag 20.8 (lærerne har planleggingsdager 17.–19.8) og siste skoledag onsdag 23.6.2027 (høst 82 dager, vår 108, totalt 190). 16.–17.11 og 7.5 er planleggingsdager for lærere / fri for elevene.",
+   "id": "skjervoy-2026-27",
+   "navn": "Skolerute for elevene og plandager for lærerne 2026/2027, Skjervøy kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende (Sektor for oppvekst og kultur); vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.skjervoy.kommune.no/tjenester/barn-unge-og-familier/skole/skolerute",
+     "tittel": "Skolerute – Skjervøy kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.skjervoy.kommune.no/download/18.6aff5b0819c986ca6c5b7/1772105864178/Skolerute%202026-2027%20(003).pdf",
+     "tittel": "Skolerute 2026-2027",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie – fri fra og med onsdag 30.september til og med fredag 2.oktober."
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul – fredag 18.desember. / Første skoledag – mandag 4.januar."
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie – fri fra og med mandag 22.- til og med fredag 26.februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie – fri fra og med mandag 22.mars – til og med mandag 29.mars. Oppstart etter påske – tirsdag 30.mars."
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag, fri for elevene"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Fridag skole"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri for elevene (dagen etter Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Forskriften sier skoleruta tilpasses Troms fylkeskommune og videregående skole; datoene er identiske. Barnehagene har seks kurs-/planleggingsdager som settes av den enkelte barnehage (ikke samlet).",
+   "id": "nordreisa-2026-27",
+   "navn": "Skole- og feriedager 2026–2027, Nordreisa kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "kunngjort",
+   "statusdato": "2025-02-27",
+   "vedtak": "Nordreisa kommunestyre 20.02.2025, kunngjort 27.02.2025 (FOR-2025-02-20-302; gjelder 2025–26 og 2026–27)",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-02-20-302",
+     "tittel": "Forskrift om skole- og feriedager for skoleåret 2025-2026 og 2026-2027, Nordreisa kommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.nordreisa.kommune.no/skolerute-og-ferie-i-barnehage",
+     "tittel": "Skolerute og ferie i barnehage – Nordreisa kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2027-08-18",
+   "siste_skoledag": "2028-06-21",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-06",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie 6.- 8.oktober"
+    },
+    "juleferie": {
+     "fra": "2027-12-20",
+     "til": "2027-12-31",
+     "kildetekst": "Siste skoledag før jul fredag 17.desember / Første skoledag mandag 3.januar"
+    },
+    "vinterferie": {
+     "fra": "2028-03-06",
+     "til": "2028-03-10",
+     "kildetekst": "Vinterferie 6.- 10.mars"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-17",
+     "kildetekst": "Påskeferie 10.- 17.april Første skoledag etter påske tirsdag 18.april"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-15",
+     "type": "fridag",
+     "beskrivelse": "Skolefri"
+    },
+    {
+     "dato": "2027-11-16",
+     "type": "fridag",
+     "beskrivelse": "Skolefri"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Skolefri"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Identisk med Troms fylkeskommunes VGS-rute 2027–28. Vinterferie i uke 10.",
+   "id": "senja-2027-28",
+   "navn": "Skolerute 2027/2028, Senja kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende uten forbehold; vedtaksorgan ikke oppgitt",
+   "kilder": [
+    {
+     "url": "https://www.senja.kommune.no/tjenester/skole/skoleruta/",
+     "tittel": "Skoleruta – Senja kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.senja.kommune.no/_f/p1/i529791b8-f792-48e8-a3d3-e6e128c557f8/skolerute-senja-2027-2028.pdf",
+     "tittel": "Skolerute Senja 2027-2028",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "skolestart": "2026-08-17",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-30",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie 30. september – 2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul: 18. desember / Skolestart mandag 4. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie 22. – 26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie 22. mars – 29. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-16",
+     "type": "fridag",
+     "beskrivelse": "Skolefri 16. og 17. november"
+    },
+    {
+     "dato": "2026-11-17",
+     "type": "fridag",
+     "beskrivelse": "Skolefri 16. og 17. november"
+    },
+    {
+     "dato": "2027-04-30",
+     "type": "fridag",
+     "beskrivelse": "Skolefri"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Skolefri 6. – 7. mai (6.5 er Kristi himmelfart)"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Word-dokument (docx) lest; ingen totalsum for hele året (85 høst, 105 vår). Datoene er identiske med FK. Lærerne har seks planleggingsdager (iht. forskriften).",
+   "id": "bardu-2026-27-k",
+   "navn": "Skolerute 2026/2027, Bardu kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt",
+   "statusdato": null,
+   "vedtak": "Publisert på kommunens skoleruteside (sist oppdatert 09.02.2026) uten forbehold; rammeforskrift: Bardu kommunestyre 04.12.2024 (FOR-2024-12-04-3761): skolene følger FK-ruta med mindre annet er bestemt",
+   "kilder": [
+    {
+     "url": "https://www.bardu.kommune.no/skoleruta.574908.no.html",
+     "tittel": "Skoleruta – Bardu kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "http://www.bardu.kommune.no/getfile.php/5377915.181.limkt7pntamjzz/Skolerute+2026-2027.docx",
+     "tittel": "Skolerute 2026-2027 (docx)",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2024-12-04-3761",
+     "tittel": "Forskrift om skolerute (skole- og feriedager) for skolene, Bardu kommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ]
+  }
+ ],
+ "kommuner": [
+  {
+   "kommunenummer": "5501",
+   "navn": "Tromsø",
+   "kilde_kommune": "https://tromso.kommune.no/barnehage-og-skole/skole/ferie-og-fridager-i-skoler-og-barnehager",
+   "2026-27": {
+    "rute": "tromso-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://tromso.kommune.no/barnehage-og-skole/skole/ferie-og-fridager-i-skoler-og-barnehager",
+    "merknad": "Siden gjelder alle kommunale grunnskoler, SFO og barnehager. Forskrift om skole- og feriedager (kunngjort 2025-09-22) gjelder grunnskolene."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ikke funnet; siden viser bare 2026–27. Forskriften sier ruta fastsettes for to år om gangen med utgangspunkt i FK. 2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5503",
+   "navn": "Harstad",
+   "kilde_kommune": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/skoleruta",
+   "2026-27": {
+    "rute": "harstad-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/skoleruta",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": "harstad-2027-28",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/skoleruta",
+    "merknad": "Avviker fra FK (skolestart 16.8, høstferie uke 40)."
+   }
+  },
+  {
+   "kommunenummer": "5510",
+   "navn": "Kvæfjord",
+   "kilde_kommune": "https://www.kvafjord.kommune.no/download/18.628541b919d9a49ccc2a752/1777278726270/Skolerute%202026-2027.pdf",
+   "2026-27": {
+    "rute": "kvafjord-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.kvafjord.kommune.no/download/18.628541b919d9a49ccc2a752/1777278726270/Skolerute%202026-2027.pdf",
+    "merknad": "Forskrift fastsatt av oppvekstsjef 05.02.2026."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5512",
+   "navn": "Tjeldsund",
+   "kilde_kommune": "https://www.tjeldsund.kommune.no/tjenester/oppvekst-og-utdanning/skole/skoleruta",
+   "2026-27": {
+    "rute": "tjeldsund-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.tjeldsund.kommune.no/download/18.966840419c9860a77d11c5/1772533031545/Skoleruta%2026-27.pdf",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5514",
+   "navn": "Ibestad",
+   "kilde_kommune": "https://www.ibestad.kommune.no/tjenester/skole-og-barnehage/skole/skole--og-barnehagerute",
+   "2026-27": {
+    "rute": "ibestad-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.ibestad.kommune.no/download/18.5a2550ed19b5abd869a1e75d/1770194757935/Skoleruta%202026%202027.pdf",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5516",
+   "navn": "Gratangen",
+   "kilde_kommune": "https://www.gratangen.kommune.no/tjenesteomrader/oppvekst-og-kultur/grunnskole/skolerute-gratangen-skole",
+   "2026-27": {
+    "rute": "gratangen-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.gratangen.kommune.no/download/18.75beba7e19ddcd76d8e8c26/1779171525509/Skoleruta%20for%202026-2027%20Gratangen%20kommune.pdf",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5518",
+   "navn": "Lavangen",
+   "kilde_kommune": "https://www.lavangen.kommune.no/toppmeny/tjenester/oppvekst-og-opplaering/skole",
+   "2026-27": {
+    "rute": "troms-fk-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.lavangen.kommune.no/download/18.7247dac619b5af22b392141a/1769506598333/Skolerute%20for%20Lavangen%20skole%20-%202026-2027.pdf",
+    "merknad": "Lavangen skole publiserer et PDF (Troms fylkeskommunes logo, «Felles planleggingsdager VGS») som «Skolerute for skoleåret 2026/2027», med datoer identiske med FK. Kommunen sier ikke uttrykkelig at den følger FK og vedtak er ikke funnet; Lovdata-register viser ingen skolerute-forskrift for Lavangen. Påstanden er derfor bekreftet med svakere belegg."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5520",
+   "navn": "Bardu",
+   "kilde_kommune": "https://www.bardu.kommune.no/skoleruta.574908.no.html",
+   "2026-27": {
+    "rute": "bardu-2026-27-k",
+    "status": "vedtatt",
+    "påstand_bekreftet": false,
+    "kilde": "https://www.bardu.kommune.no/skoleruta.574908.no.html",
+    "merknad": "Påstand «ikke funnet» avvist: kommunens skoleruteside lenker til Word-dokument «Skolerute 2026-2027» (docx), publisert uten forbehold. Forskrift 2024-12-04-3761 (Bardu kommunestyre) sier «Skolene i Bardu følger Troms fylkeskommunes skolerute så fremt ikke annet er bestemt». Datoene er identiske med FK."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ikke funnet. 2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen. Forskriften 2024-12-04-3761 sier at skolene følger FK-ruta.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5522",
+   "navn": "Salangen",
+   "kilde_kommune": "https://www.salangen.kommune.no/tjenester/barn-og-oppvekst/skolerute",
+   "2026-27": {
+    "rute": "salangen-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.minskole.no/salangen/artikkel/421792",
+    "merknad": "Vedtatt av levekårsutvalget 26.11.2024. Kommunens egen side viser bare 2024-25 (utdatert)."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5524",
+   "navn": "Målselv",
+   "kilde_kommune": "https://www.malselv.kommune.no/",
+   "2026-27": {
+    "rute": "malselv-2026-27",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-02-05-155",
+    "merknad": "Unntatt Sameskolen i Troms."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5526",
+   "navn": "Sørreisa",
+   "kilde_kommune": "https://www.sorreisa.kommune.no/tjenester/barn-skole-og-opplaering/skole-og-sfo/skoleruta",
+   "2026-27": {
+    "rute": "sorreisa-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.sorreisa.kommune.no/tjenester/barn-skole-og-opplaering/skole-og-sfo/skoleruta",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5528",
+   "navn": "Dyrøy",
+   "kilde_kommune": "https://www.dyroy.kommune.no/selvbetjening/tjenester/barn-familie-og-skole/skoleruta",
+   "2026-27": {
+    "rute": "dyroy-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.dyroy.kommune.no/selvbetjening/tjenester/barn-familie-og-skole/skoleruta",
+    "merknad": "Kun bilde på siden."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5530",
+   "navn": "Senja",
+   "kilde_kommune": "https://www.senja.kommune.no/tjenester/skole/skoleruta/",
+   "2026-27": {
+    "rute": "senja-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.senja.kommune.no/_f/p1/i85c3a03f-4920-445c-a536-8de03eb5f63b/skolerute-senja-2026-2027oppdatert.pdf",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": "senja-2027-28",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.senja.kommune.no/_f/p1/i529791b8-f792-48e8-a3d3-e6e128c557f8/skolerute-senja-2027-2028.pdf",
+    "merknad": "Siden har også 2028–29."
+   }
+  },
+  {
+   "kommunenummer": "5532",
+   "navn": "Balsfjord",
+   "kilde_kommune": "https://www.balsfjord.kommune.no/tjenester/barn-og-utdanning/skoleruta",
+   "2026-27": {
+    "rute": "troms-fk-2026-27",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-06-02-923",
+    "merknad": "Forskrift 2025-06-02-923 (kommunestyret, gjelder 1.8.2025–31.7.2027) sier «Balsfjord kommune følger Troms fylkeskommune sin skolerute» og har egen tabell for 2026–27 med datoer identiske med FK. Kommunens side bekrefter det samme. Datokilden er altså kommunens egen forskrift/side; FK-ruta gjelder offisielt bare VGS."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen. Forskriften gjelder til 31.7.2027.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5534",
+   "navn": "Karlsøy",
+   "kilde_kommune": "https://www.karlsoy.kommune.no/nyheter/2026-03-05-barnehagerute-og-skolerute-2026-2027",
+   "2026-27": {
+    "rute": "karlsoy-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.karlsoy.kommune.no/nyheter/2026-03-05-barnehagerute-og-skolerute-2026-2027",
+    "merknad": "Vedtatt av levekårsutvalget."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen. Forskrift 2024-09-05-2085 opphører 31.7.2027.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5536",
+   "navn": "Lyngen",
+   "kilde_kommune": "https://www.lyngen.kommune.no/tjenester/skole/skoleruter",
+   "2026-27": {
+    "rute": "troms-fk-2026-27",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.lyngen.kommune.no/tjenester/skole/skoleruter",
+    "merknad": "Kommunens side viser tabell 2026/27 (identisk med FK; siden har trykkfeil «høst 2024»/«vår 2025» i summeradene). Forskrift 2024-06-13-1092 sier «Lyngen kommune følger skolerute for Troms fylkeskommune» (rådmannen fastsetter rute hvert år)."
+   },
+   "2027-28": {
+    "rute": "troms-fk-2027-28",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-06-13-1092",
+    "merknad": "Svakt belegg: kun den generelle forskriften («følger FK»), ingen 2027–28-tabell fra Lyngen. Status kunngjort gjelder FK-ruta/forskriften, ikke en egen Lyngen-tabell."
+   }
+  },
+  {
+   "kommunenummer": "5538",
+   "navn": "Storfjord",
+   "kilde_kommune": "https://www.storfjord.kommune.no/tjenester/oppvekst-og-utdanning/grunnskoler",
+   "2026-27": {
+    "rute": "troms-fk-2026-27",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-01-03-6",
+    "merknad": "Forskrift 2025-01-03-6 (kommunedirektøren, delegert) sier Storfjord følger FK-ruta og har egen tabell for 2026–27 identisk med FK. Skolene legger selv inn planleggingsdager. Kommunens side har også PDF «Skolerute Storfjord kommune 2026-2027» (ikke lest)."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen. Forskriften gjelder til 31.7.2027.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5540",
+   "navn": "Kåfjord",
+   "kilde_kommune": "https://www.kafjord.kommune.no/artikler/2025/q3/2025-08-11-gaivuona-suohkana-skuvlarukto-2025-2026-ja-2026-2027---skolerute-for-2025-2026-og-2026-2027-i-kafjord-kommune",
+   "2026-27": {
+    "rute": "troms-fk-2026-27",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://lovdata.no/dokument/LTII/forskrift/2025-04-09-1541",
+    "merknad": "Forskrift 2025-04-09-1541 (kommunestyret 09.04.2025, kunngjort 18.07.2025) har egen tabell for 2026–27 identisk med FK, og kommunens side sier «følger skoleruta til Troms fylkeskommune på grunn av skoleskyss». Planleggingsdager (lærere, 6 dager): 12.–14.8.2026, 16.–17.11.2026 og 21.6.2027."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen. Forskriften opphører 30.6.2027.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5542",
+   "navn": "Skjervøy",
+   "kilde_kommune": "https://www.skjervoy.kommune.no/tjenester/barn-unge-og-familier/skole/skolerute",
+   "2026-27": {
+    "rute": "skjervoy-2026-27",
+    "status": "vedtatt",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.skjervoy.kommune.no/download/18.6aff5b0819c986ca6c5b7/1772105864178/Skolerute%202026-2027%20(003).pdf",
+    "merknad": "Avviker fra FK (skolestart 20.8, siste skoledag 23.6.2027)."
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5544",
+   "navn": "Nordreisa",
+   "kilde_kommune": "https://www.nordreisa.kommune.no/skolerute-og-ferie-i-barnehage",
+   "2026-27": {
+    "rute": "nordreisa-2026-27",
+    "status": "kunngjort",
+    "påstand_bekreftet": true,
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-02-20-302",
+    "merknad": ""
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "2027–28 ikke funnet i kilder lest; fylkeskommunens (VGS) rute 2027–28 er kunngjort og kommunen følger normalt denne, men dette er ikke bekreftet av kommunen. Forskriften opphører 31.7.2027.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "5546",
+   "navn": "Kvænangen",
+   "kilde_kommune": "https://www.kvanangen.kommune.no/artikler/2025/q2/2025-04-10-horing-av-skolerute-for-skolearet-2026-2027",
+   "2026-27": {
+    "rute": "troms-fk-2026-27",
+    "status": "forslag",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.kvanangen.kommune.no/artikler/2025/q2/2025-04-10-horing-av-skolerute-for-skolearet-2026-2027",
+    "merknad": "Kun høringsutkast (høring til 10.05.2025, sak 25/17); docx-utkastet har «Vedtatt ... 00.00.2025» og § 3: kommunens rute skal samsvare med fylkeskommunens. Vedtak/Lovdata-kunngjøring ikke funnet (Lovdata-register ga ingen treff via automatisk lesing). Utkastet har tabell identisk med FK 2026–27."
+   },
+   "2027-28": {
+    "rute": "troms-fk-2027-28",
+    "status": "forslag",
+    "påstand_bekreftet": true,
+    "kilde": "https://www.kvanangen.kommune.no/nyheter/2026-11-24-horing-av-skoleruter-for-skolearet-2027-2028-og-for-skolearet-2028-2029",
+    "merknad": "Høring 24.11–24.12.2026 (sak 26/26); utkast-forskrift (docx) har tabell lik FK 2027–28, men skriver «mandag 18. august» (skal være onsdag) og «Antall dager høst 2026/vår 2027» (trykkfeil). Ikke vedtatt."
+   }
+  }
+ ],
+ "notater": "Alle kommuner i gruppen bruker nær identiske datoer for 2026–27 (de følger FK-ruta for VGS). Avvik: Skjervøy (start 20.8, slutt 23.6). 2027–28: bare Harstad og Senja har egen publisert rute (Harstad avviker: skolestart 16.8, høstferie uke 40); Kvænangen har høring; for øvrige er FK-ruta 2027-28 kunngjort men kommunen har ikke bekreftet. Troms fylkeskommunes forskrift gjelder bare VGS. Troms-fk-ruta er registrert som felles referanse for kommuner som selv skriver at de følger den. Bardu: ny rute bardu-2026-27-k."
+}

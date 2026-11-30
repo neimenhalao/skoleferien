@@ -1,0 +1,1667 @@
+{
+  "gruppe": "innlandet",
+  "rolle": "uttrekk",
+  "dato": "2026-11-30",
+  "ruter": [
+    {
+      "id": "innlandet-felles-2026-27",
+      "navn": "Felles skolerute for Innlandet 2026/27",
+      "skoleår": "2026-27",
+      "type": "regional",
+      "status": "kunngjort",
+      "statusdato": "2026-06-16",
+      "vedtak": "Samme datoer er fastsatt som forskrift for de videregående skolene av Innlandet fylkesting 16.06.2026 (FOR-2026-06-16-1160, kunngjort 22.06.2026). For grunnskolen er ruta et felles forslag fra ei arbeidsgruppe i Innlandet (fylkeskommunen/KS/kommunene); hver kommune fastsetter selv (se status per kommune).",
+      "kilder": [
+        {
+          "url": "https://innlandetfylke.no/_f/p1/id54274f2-d4dd-4865-aa66-270014afb667/skolerute-innlandet-2026-2027.pdf",
+          "tittel": "Skoleruta 2026/2027 (Innlandet fylkeskommune)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://innlandetfylke.no/tjenester/skole-og-utdanning/opplaring-i-skole/skoleferier-og-fridager/",
+          "tittel": "Skoleferier og fridager – Innlandet fylkeskommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://lovdata.no/dokument/LTII/forskrift/2026-06-16-1160",
+          "tittel": "Forskrift om skole- og feriedager – skoleruta for skoleåret 2025-2026 og 2026-2027, Innlandet fylkeskommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Uke 41: 5 HF 6 HF 7 HF 8 HF 9 HF"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Uke 52: 21 JF–25 JF, uke 53: 28 JF–31 JF, 1 JF (januar)"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Uke 8: 22 VF 23 VF 24 VF 25 VF 26 VF"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Uke 12: 22 PF–26 PF, uke 13: 29 PF"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "planleggingsdag",
+          "beskrivelse": "Elevfri (EF); i fylkets vgs-forskrift: «Fridag for elevene fredag 27. november 2026 (planleggingsdag)»"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri (EF), fredag etter Kristi himmelfartsdag"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "PDF-en: høsthalvår 84, vårhalvår 106, totalt 190. Hadeland vgs har egen rute (høstferie uke 40); det gjelder ikke grunnskolen, men Gran kommune har også høstferie i uke 40 (egen rute)."
+    },
+    {
+      "id": "innlandet-felles-2027-28",
+      "navn": "Felles skolerute for Innlandet 2027/28",
+      "skoleår": "2027-28",
+      "type": "regional",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Innlandet fylkeskommune som skoleferier og fridager 2027/2028 (vgs) og som KS-versjon «Skolerute 2027-2028 for Innlandet» for kommunene. Ingen kunngjort forskrift for 2027/28 funnet. For grunnskolen fastsetter hver kommune selv.",
+      "kilder": [
+        {
+          "url": "https://innlandetfylke.no/_f/p1/i008da88b-5a5d-4b22-a69f-c73b59246608/skolerute-innlandet-2027-2028.pdf",
+          "tittel": "Skoleruta 2027/2028 (Innlandet fylkeskommune)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.tolga.kommune.no/_f/p1/i80fa3478-a276-406e-8e27-2e921a0801ea/skolerute-2027-2028-for-innlandet.pdf",
+          "tittel": "Skolerute 2027-2028 for Innlandet (KS)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://innlandetfylke.no/tjenester/skole-og-utdanning/opplaring-i-skole/skoleferier-og-fridager/",
+          "tittel": "Skoleferier og fridager – Innlandet fylkeskommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2027-08-23",
+      "siste_skoledag": "2028-06-23",
+      "ferier": {
+        "høstferie": {
+          "fra": "2027-10-11",
+          "til": "2027-10-15",
+          "kildetekst": "Uke 41: 11 HF 12 HF 13 HF 14 HF 15 HF"
+        },
+        "juleferie": {
+          "fra": "2027-12-23",
+          "til": "2028-01-03",
+          "kildetekst": "Uke 51: 23 JF 24 JF, uke 52: 27 JF–31 JF; uke 1: 3 EF (elevfri), første skoledag 4.1.2028"
+        },
+        "vinterferie": {
+          "fra": "2028-02-28",
+          "til": "2028-03-03",
+          "kildetekst": "Uke 9: 28 VF 29 VF 1 VF 2 VF 3 VF"
+        },
+        "påskeferie": {
+          "fra": "2028-04-10",
+          "til": "2028-04-17",
+          "kildetekst": "Uke 15: 10 PF–14 PF, uke 16: 17 PF"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-11-29",
+          "type": "fridag",
+          "beskrivelse": "Elevfri (EF)"
+        },
+        {
+          "dato": "2028-05-26",
+          "type": "fridag",
+          "beskrivelse": "Elevfri (EF), fredag etter Kristi himmelfartsdag"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Mandag 3.1.2028 er merket EF (elevfri) i ruta og er tatt med i juleferien (siste fridag før skolestart 4.1.). Juleferien starter torsdag 23.12.2027 (siste skoledag onsdag 22.12.). Fylkeskommunens PDF oppgir 18 skoledager i mai, men summen 190 og KS-versjonen (19) tilsier 19. I Nord-Østerdal-versjonen (KS/Tynset/Folldal) er 29.11, 3.1 og 26.5 merket KD (kompetansedag), samme elevfrie datoer."
+    },
+    {
+      "id": "hamar-2026-27",
+      "navn": "Skolerute 2026/27 Hamar kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2025-02-19",
+      "vedtak": "Hamar kommunestyre 19.02.2025, forskrift FOR-2025-02-19-2476 (kunngjort 10.12.2025)",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2025-02-19-2476",
+          "tittel": "Forskrift om skole- og feriedager for skoleårene 2025/2026 og 2026/2027, Hamar kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.hamar.kommune.no/skolene/skoleruta-skolens-ferie-og-fridager/skoleruta-ferie-og-fridager",
+          "tittel": "Skoleruta – ferie og fridager, Hamar kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.hamar.kommune.no/getfile.php/13118311-1741953944/Hamar%20kommune/Kategorier/Barnehage%20og%20skole/Skolerute%2026-27%20-%20Hamar%20kommune.pdf",
+          "tittel": "Skolerute 2026/2027 Hamar kommune",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie uke 41: 5. oktober–9. oktober"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Siste skoledag før jul: 18. desember / Første skoledag etter jul: 4. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie uke 8: 22. februar–26. februar"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie: 22. mars–29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag (også fri i SFO)"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag (også fridag SFO)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-03",
+          "beskrivelse": "SFO stengt (SFO starter 4. august)"
+        },
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "SFO stengt"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "SFO stengt"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "SFO stengt"
+        },
+        {
+          "dato": "2026-11-27",
+          "beskrivelse": "Elevenes fridag og fri i SFO"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Fridag SFO"
+        }
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Følger felles skolerute for Innlandet (samme datoer); egen rute fordi kommunen publiserer SFO-stengte dager. SFO har åpent uke 25 og 26 (egen påmelding)."
+    },
+    {
+      "id": "lillehammer-2026-27",
+      "navn": "Skolerute 2026/27 Lillehammer kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2024-11-05",
+      "vedtak": "Kommunedirektøren i Lillehammer 05.11.2024 etter delegert myndighet, forskrift FOR-2024-11-05-2654",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2024-11-05-2654",
+          "tittel": "Forskrift om skole- og feriedager 2026-2027, Lillehammer kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://lillehammer.kommune.no/barnehage-og-skole/skole/ferier-og-fridager-i-skolen/",
+          "tittel": "Ferie og fridager i Lillehammer",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie uke 41: 5. oktober–9. oktober."
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Siste skoledag før jul er fredag 18. desember. / Første skoledag etter juleferie er mandag 4. januar."
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie uke 8: 22. februar–26. februar."
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie 22.–29. mars."
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "fridag",
+          "beskrivelse": "Skolefri/elevfri dag"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Skolefri fredag 7. mai"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "SFO stengt (unntak: Søre Ål har åpent 13.8.)"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "SFO stengt"
+        },
+        {
+          "dato": "2026-11-27",
+          "beskrivelse": "SFO stengt"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "SFO stengt"
+        }
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skoledatoer som felles Innlandet-rute; egen rute pga. SFO-stengte dager (SFO-rute 26/27). Søre Ål SFO holder stengt mandag 10.8. og har åpent 13.8. Forskriften § 3: det kan komme avvik på elevfri dag på enkelte skoler."
+    },
+    {
+      "id": "ringsaker-2026-27",
+      "navn": "Skolerute 2026/27 Ringsaker kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2024-10-23",
+      "vedtak": "Forskrift FOR-2024-10-23-2685 (kapittel 5 skolerute, tabell 2026–2027), kunngjort 07.11.2024",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2024-10-23-2685",
+          "tittel": "Forskrift om permisjoner fra skolen, skoleregler, SFO, skolerute og hovedmål, Ringsaker kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/skole/ferier-og-fridager-i-skolen",
+          "tittel": "Ferier og fridager i skolen, Ringsaker kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: Mandag 5. – fredag 9. oktober (uke 41)."
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Siste skoledag før juleferie: Fredag 18. desember / Første skoledag etter juleferien: Mandag 4. januar 2027"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: Mandag 22. – fredag 26. februar (uke 8)."
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie: Mandag 22. – mandag 29. mars."
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Barnehagefri/planleggingsdag"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Barnehagefri/planleggingsdag"
+        },
+        {
+          "dato": "2026-11-27",
+          "beskrivelse": "Barnehagefri/planleggingsdag"
+        },
+        {
+          "dato": "2027-02-01",
+          "beskrivelse": "Barnehagefri/planleggingsdag"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Barnehagefri/planleggingsdag"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Forskriften sier skoleruten fastsettes i henhold til skolerute vedtatt av Innlandet fylkeskommune; samme skoledatoer. Lovdata-tabellen nevner ikke 7. mai, men oppgir 18 skoledager i mai; kommunens side har «Elevfri dag Fredag 7. mai». Egen rute pga. barnehagens planleggingsdager."
+    },
+    {
+      "id": "trysil-2026-27",
+      "navn": "Skolerute 2026/27 Trysil kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2024-12-16",
+      "vedtak": "Trysil kommunestyre 16.12.2024, forskrift FOR-2024-12-16-3373",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2024-12-16-3373",
+          "tittel": "Forskrift om skole- og feriedager 2026-2027, Trysil kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.trysil.kommune.no/tjenester/barn-og-unge/skole/skoleruta/",
+          "tittel": "Skoleruta, Trysil kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie f.o.m 5. oktober – t.o.m. 9. oktober"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Juleferie f.o.m 21. desember – t.o.m. 1. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie f.o.m. 22. februar – t.o.m. 26. februar"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. 22. mars – t.o.m. 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "fridag",
+          "beskrivelse": "Fridag for elevene"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fridag for elevene"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-10",
+          "beskrivelse": "Planleggingsdag SFO (mandag 10. – onsdag 12. august)"
+        },
+        {
+          "dato": "2026-08-11",
+          "beskrivelse": "Planleggingsdag SFO (mandag 10. – onsdag 12. august)"
+        },
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdag SFO (mandag 10. – onsdag 12. august)"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-10",
+          "beskrivelse": "Planleggingsdag barnehagene (mandag 10. – tirsdag 11. august)"
+        },
+        {
+          "dato": "2026-08-11",
+          "beskrivelse": "Planleggingsdag barnehagene (mandag 10. – tirsdag 11. august)"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skoledatoer som felles Innlandet-rute. Planleggingsdager for skolene 10.–14. august ligger før skolestart (ikke elevdager). Egen rute pga. SFO- og barnehagedager."
+    },
+    {
+      "id": "gran-2026-27",
+      "navn": "Skolerute 2026/27 Gran kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2024-12-19",
+      "vedtak": "Gran kommunestyre 19.12.2024, forskrift FOR-2024-12-19-3568 (kunngjort 10.01.2025)",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2024-12-19-3568",
+          "tittel": "Forskrift om skole- og feriedager skoleåret 2026-2027, Gran kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.gran.kommune.no/download/18.1693bc4319d9a7ac14358dc/1777294427018/Skolerute%2020262027%20(4).pdf",
+          "tittel": "Skolerute 2026–2027, Gran kommune",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-09-28",
+          "til": "2026-10-02",
+          "kildetekst": "28. september til 2. oktober | Høstferie"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "21. desember til 1. januar | Juleferie (første skoledag 4. januar)"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "22. februar til 26. februar | Vinterferie"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "22. mars til 29. mars | Påskeferie"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "fridag",
+          "beskrivelse": "Fridag"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fridag"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Avviker fra felles Innlandet-rute: høstferie i uke 40 (28.9.–2.10.2026), ikke uke 41. Ellers like datoer."
+    },
+    {
+      "id": "ringebu-2026-27",
+      "navn": "Skolerute 2026/27 Ringebu kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-06-09",
+      "vedtak": "Forskrift FOR-2026-06-09-1419 kap. 4 (kunngjort 30.06.2026): skolene følger skoleruta vedtatt av Innlandet fylkeskommune, med unntak for World Cup i Kvitfjell",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2026-06-09-1419",
+          "tittel": "Forskrift til opplæringsloven for grunnskolene, Ringebu kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.ringebu.kommune.no/barnehage-og-skole/skole/skolerute/",
+          "tittel": "Skolerute, Ringebu kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie uke 41"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Juleferie uke 52 og 53 / Oppstart mandag 4.1"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie uke 8"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Ikke nevnt på kommunens side; følger fylkets rute (Uke 12: 22 PF–26 PF, uke 13: 29 PF). Mars har 17 skoledager, som stemmer."
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag fredag 27.11"
+        },
+        {
+          "dato": "2027-03-01",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag mandag 1.3 (World Cup-uka i Kvitfjell)"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri dag fredag 7.5"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Følger felles Innlandet-rute med unntak: elevfri mandag 1.3.2027 og obligatorisk skoledag lørdag 6.3.2027 (World Cup i Kvitfjell). 190 skoledager."
+    },
+    {
+      "id": "sor-aurdal-2026-27",
+      "navn": "Skole- og barnehagerute 2026/27 Sør-Aurdal kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-04-16",
+      "vedtak": "Sør-Aurdal kommunestyre 16.04.2026, forskrift FOR-2026-04-16-840 (kunngjort 20.05.2026)",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2026-04-16-840",
+          "tittel": "Forskrift om skole- og feriedager 2026-2027, Sør-Aurdal kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.sor-aurdal.kommune.no/tjenester/skole-og-barnehage/skole-og-barnehagerute/skole-og-barnehagearet-2026-2027/",
+          "tittel": "Skole- og barnehagerute 2026-2027, Sør-Aurdal kommune",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: 5.–9. oktober 2026"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Juleferie: fra og med 21. desember 2026 / Første skoledag: 4. januar 2027"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: 22.–26. februar 2027"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie: 22. mars–29. mars 2027"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "planleggingsdag",
+          "beskrivelse": "Elevfri; dag til planlegging/kompetanseheving for skole"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri fredag 7. mai"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2026-11-27",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2027-06-07",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skoledatoer som felles Innlandet-rute; egen rute pga. barnehagens planleggingsdager. Barnehagene er også stengt 24.12.–1.1. (siste barnehagedag 23.12.), i påskeferien og uke 28–30. Skolens planleggingsdager 10.–14.8. ligger før skolestart."
+    },
+    {
+      "id": "sor-aurdal-2027-28",
+      "navn": "Skole- og barnehagerute 2027/28 Sør-Aurdal kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-11-12",
+      "vedtak": "Sør-Aurdal kommunestyre 12.11.2026, forskrift FOR-2026-11-12-2419 (kunngjort 19.11.2026)",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2026-11-12-2419",
+          "tittel": "Forskrift om skole- og feriedager 2027-2028, Sør-Aurdal kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.sor-aurdal.kommune.no/tjenester/skole-og-barnehage/skole-og-barnehagerute/skole-og-barnehagearet-2027-2028/",
+          "tittel": "Skole- og barnehagerute 2027-2028, Sør-Aurdal kommune",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2027-08-23",
+      "siste_skoledag": "2028-06-23",
+      "ferier": {
+        "høstferie": {
+          "fra": "2027-10-11",
+          "til": "2027-10-15",
+          "kildetekst": "Høstferie: 11.–15. oktober"
+        },
+        "juleferie": {
+          "fra": "2027-12-23",
+          "til": "2028-01-03",
+          "kildetekst": "Kommunens PDF: «Siste skoledag før jul er onsdag 22. desember» og «Elevfri mandag 3. januar. Første skoledag for elevene er tirsdag 4. januar.» Forskriften: «Juleferie: fra og med 22. desember», desember 16 skoledager."
+        },
+        "vinterferie": {
+          "fra": "2028-02-28",
+          "til": "2028-03-03",
+          "kildetekst": "Vinterferie: 28. februar–3. mars"
+        },
+        "påskeferie": {
+          "fra": "2028-04-10",
+          "til": "2028-04-17",
+          "kildetekst": "Påskeferie: 10. april–17. april"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-11-29",
+          "type": "planleggingsdag",
+          "beskrivelse": "Elevfri; dag til planlegging/kompetanseheving for skole"
+        },
+        {
+          "dato": "2028-05-26",
+          "type": "fridag",
+          "beskrivelse": "Elevfri fredag 26. mai"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2027-08-18",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2027-08-19",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2027-08-20",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2027-11-29",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        },
+        {
+          "dato": "2028-06-06",
+          "beskrivelse": "Barnehagene stengt (planlegging)"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "OBS: Forskriften i Lovdata sier «Juleferie: fra og med 22. desember», men den oppgir 16 skoledager i desember (som bare stemmer med 22.12. som skoledag), og kommunens PDF sier siste skoledag før jul er onsdag 22. desember. Juleferie er derfor satt fra 23.12. (som felles Innlandet-rute). Bør kontrolleres. Egen rute pga. barnehagens planleggingsdager. Barnehagene er også stengt uke 28–30; siste barnehagedag før jul 23.12., første etter jul 3.1. Skolens planleggingsdager 16.–20.8. ligger før skolestart."
+    },
+    {
+      "id": "vestre-slidre-2026-27",
+      "navn": "Barnehage- og skulerute 2026/27 Vestre Slidre kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-06-25",
+      "vedtak": "Kommunalsjef for helse og oppvekst 25.06.2026 etter delegert mynde, forskrift FOR-2026-06-25-1537 kap. 2 (kunngjort 09.07.2026)",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2026-06-25-1537",
+          "tittel": "Forskrift om skule- og feriedagar, permisjon, SFO, skulereglar og hovudmål, Vestre Slidre kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.vestre-slidre.kommune.no/tenester/barnehage-og-skule/barnehage-og-skuleruta-2026-2027/",
+          "tittel": "Barnehagerute og skulerute 2026/2027, Vestre Slidre kommune",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "F.o.m. måndag 5.oktober t.o.m. fredag 9. oktober | Haustferie veke 41"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-01",
+          "kildetekst": "Siste skuledag før jul er fredag 18. desember. Fyrste dag for elevane etter jul er måndag 4. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "F.o.m. måndag 22. februar t.o.m. fredag 26. februar | Vinterferie veke 8"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "F.o.m. måndag 22. mars t.o.m. måndag 29. mars | Påskeferie"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-11-27",
+          "type": "planleggingsdag",
+          "beskrivelse": "Planleggingsdag for barnehagane og skulen (elevfri)"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri / skulefri fredag 7. mai"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdag for barnehagane"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdag for barnehagane"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdag for barnehagane"
+        },
+        {
+          "dato": "2026-11-27",
+          "beskrivelse": "Planleggingsdag, barnehagane stengt"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Planleggingsdag for barnehagane, stengt"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skuledatoar som felles Innlandet-rute; eiga rute pga. planleggingsdagar i barnehagane. Barnehagane er òg stengt veke 29 og 30; siste barnehagedag før jul 23.12. Planleggingsdagar for skulen 10.–14.8. er før skulestart."
+    }
+  ],
+  "kommuner": [
+    {
+      "kommunenummer": "3401",
+      "navn": "Kongsvinger",
+      "kilde_kommune": "https://www.kongsvinger.kommune.no/barnehage-skole-utdanning/skoleruta-ferie-og-fridager",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.kongsvinger.kommune.no/barnehage-skole-utdanning/skoleruta-ferie-og-fridager",
+        "merknad": "Kommunens side lister datoene og lenker til fylkets PDF «skolerute-innlandet-2026-2027». Ingen lokal forskrift om skolerute funnet i Lovdata."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.kongsvinger.kommune.no/barnehage-skole-utdanning/skoleruta-ferie-og-fridager",
+        "merknad": "Kommunens side lister datoene for 2027/2028 (juleferie 23.12.–2.1., fridag 3.1.) og lenker til fylkets PDF."
+      }
+    },
+    {
+      "kommunenummer": "3403",
+      "navn": "Hamar",
+      "kilde_kommune": "https://www.hamar.kommune.no/skolene/skoleruta-skolens-ferie-og-fridager/skoleruta-ferie-og-fridager",
+      "2026-27": {
+        "rute": "hamar-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-02-19-2476",
+        "merknad": "Forskrift for 2025/26 og 2026/27; kommunens side gir også SFO-stengte dager."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "forslag",
+        "kilde": "https://www.hamar.kommune.no/lokaldemokrati/horing-av-skolerute-for-2027-2028",
+        "merknad": "Nettsøk viser «Høring av skolerute for 2027/2028» (høringsfrist oppgitt til 7. oktober 2026), men siden kunne ikke åpnes, så datoene er ikke kontrollert. Trolig felles Innlandet-rute 2027/28."
+      }
+    },
+    {
+      "kommunenummer": "3405",
+      "navn": "Lillehammer",
+      "kilde_kommune": "https://lillehammer.kommune.no/barnehage-og-skole/skole/ferier-og-fridager-i-skolen/",
+      "2026-27": {
+        "rute": "lillehammer-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-11-05-2654",
+        "merknad": "Forskrift fastsatt av kommunedirektøren 05.11.2024."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://lillehammer.kommune.no/barnehage-og-skole/skole/ferier-og-fridager-i-skolen/",
+        "merknad": "Kommunens side lister «Skole- og feriedager skoleåret 2027/2028» med samme datoer som felles rute. Ingen kunngjort forskrift for 2027/28 funnet."
+      }
+    },
+    {
+      "kommunenummer": "3407",
+      "navn": "Gjøvik",
+      "kilde_kommune": "https://www.gjovik.kommune.no/tjenester/barnehage-og-skole/skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-11-28-3044",
+        "merknad": "Gjøvik kommunestyre 28.11.2024, forskrift FOR-2024-11-28-3044 med samme datoer som felles rute. 27.11. «Planleggingsdag/fri for elever». SFO er stengt på skolenes planleggingsdager."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.gjovik.kommune.no/tjenester/barnehage-og-skole/skole/skoleruta/",
+        "merknad": "Kommunens side lister skoleruta 2027/2028 med samme datoer som felles rute. Ingen kunngjort forskrift for 2027/28 funnet."
+      }
+    },
+    {
+      "kommunenummer": "3411",
+      "navn": "Ringsaker",
+      "kilde_kommune": "https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/skole/ferier-og-fridager-i-skolen",
+      "2026-27": {
+        "rute": "ringsaker-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-10-23-2685",
+        "merknad": "Forskriften har tabell for 2026–2027; barnehagens planleggingsdager fra kommunens side."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/skole/ferier-og-fridager-i-skolen",
+        "merknad": "Kommunens side har «Skoleruta 2027/2028» med samme datoer som felles rute (påskeferie 10.–14.4. + 2. påskedag 17.4.). Ingen barnehagedager oppgitt for 2027/28."
+      }
+    },
+    {
+      "kommunenummer": "3412",
+      "navn": "Løten",
+      "kilde_kommune": "https://www.loten.kommune.no/barnehage-og-skole/skole/skoleruta-ferie-og-fridager/skoleruta-ferie-og-fridager",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-05-21-1761",
+        "merknad": "Løten kommunestyre 21.05.2025, forskrift FOR-2025-05-21-1761. Forskriftstabellen nevner ikke 7. mai, men oppgir 18 skoledager i mai; kommunens side og PDF har 7. mai som elevfri. Ellers samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.loten.kommune.no/getfile.php/13174894-1787822882/L%C3%B8ten%20kommune/Filer/Skole/Skolerute-2027-2028.pdf",
+        "merknad": "Kommunen publiserer «Skolerute 2027/2028» (Løten-PDF) med samme datoer som felles rute. Ingen kunngjort forskrift for 2027/28 funnet."
+      }
+    },
+    {
+      "kommunenummer": "3413",
+      "navn": "Stange",
+      "kilde_kommune": "https://www.stange.kommune.no/barnehage-og-skole/skoler/ferie-og-fridager/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.stange.kommune.no/getfile.php/13127231-1749545342/Stange%20kommune/FILER%20OG%20DOKUMENTER/Forskrifter%2C%20vedtekter%20og%20reglement/Forskrift%20om%20skole-%20og%20feriedager%202025_2026%20og%202026_2027.pdf",
+        "merknad": "Kommunens «Forskrift om skole- og feriedager 2025/2026 og 2026/2027» (publisert på kommunens side, vedtaksdato står som «[dato]»; ikke funnet i Lovdata) og Stange-PDF «Skoleruta 2026/2027» har samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "forslag",
+        "kilde": "https://www.stange.kommune.no/kunngjoringer/horing-av-skolerute-for-2027-2028",
+        "merknad": "Høringsutkast til forskrift om skole- og feriedager 2027/2028 (høringsfrist 6. desember 2026). Utkastet og «skolerute-stange-2027-2028.pdf» har samme datoer som felles rute. Ett alternativ."
+      }
+    },
+    {
+      "kommunenummer": "3414",
+      "navn": "Nord-Odal",
+      "kilde_kommune": "https://www.nord-odal.kommune.no/barnehage-skole/grunnskole/skoleruta/skoleruta",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-05-06-1159",
+        "merknad": "Nord-Odal kommunestyre 06.05.2026, sak 020/26, forskrift FOR-2026-05-06-1159 med samme datoer som felles rute. Barnehageruta finnes som egen PDF (ikke registrert her)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3415",
+      "navn": "Sør-Odal",
+      "kilde_kommune": "https://www.sor-odal.kommune.no/barnehage-skole/ferie-og-fridager-skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.sor-odal.kommune.no/getfile.php/1368281-1792047758/Sor-Odal/Barn-og-unge/Glommasvingen/Vedtatt%20skolerute%20S%C3%B8r-Odal%20kommune%202026-2027.pdf",
+        "merknad": "Lokal forskrift om skole- og feriedager 2026-2027, fastsatt av kommunestyret 12.02.2026 (ikke funnet i Lovdata). Samme datoer som felles rute (juleferie oppgitt 21.12.2026–3.1.2027 inkl. helg). 190 skoledager."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3416",
+      "navn": "Eidskog",
+      "kilde_kommune": "https://www.eidskog.kommune.no/tjenester/barnehage-skole-og-familie/skole/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.eidskog.kommune.no/tjenester/barnehage-skole-og-familie/skole/",
+        "merknad": "Kommunens skoleside lenker til fylkets PDF «skolerute-innlandet-2026-2027» som skoleruta. Ingen lokal forskrift om skolerute funnet i Lovdata."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3417",
+      "navn": "Grue",
+      "kilde_kommune": "https://www.grue.kommune.no/oppvekst/skole/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.grue.kommune.no/getfile.php/13173464-1786617595/grue-kommune/filer/politikk-organisasjon/Skolerute%20Innlandet%202026-2027.pdf",
+        "merknad": "Grue barne- og ungdomsskoles side publiserer «Skoleruta 2026/2027» = fylkets PDF (identisk fil). Ingen kunngjort forskrift for 2026/27 funnet."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3418",
+      "navn": "Åsnes",
+      "kilde_kommune": "https://www.asnes.kommune.no/tjenester/barn-og-utdanning/skoler/skoleruten-ferie-og-fridager/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-09-01-3078",
+        "merknad": "Utvalg for oppvekst 01.09.2025 etter delegert myndighet, forskrift FOR-2025-09-01-3078 (kunngjort 21.05.2026), samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.asnes.kommune.no/tjenester/barn-og-utdanning/skoler/skoleruten-ferie-og-fridager/skolerute-2027-2028/",
+        "merknad": "Kommunen publiserer «Skolerute 2027-2028 for Innlandet» (KS-versjonen). Ingen kunngjort forskrift for 2027/28 funnet."
+      }
+    },
+    {
+      "kommunenummer": "3419",
+      "navn": "Våler",
+      "kilde_kommune": "https://www.vaaler-he.kommune.no/barnehage-skole-oppvekst/valer-barne-og-ungdomsskole/skolerute-og-soke-fri-fra-skolen/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-04-07-629",
+        "merknad": "Våler kommunestyre 07.04.2025, forskrift FOR-2025-04-07-629 for 2025/26 og 2026/27, samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3420",
+      "navn": "Elverum",
+      "kilde_kommune": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/skole/skoleruta/",
+        "merknad": "Forskrift FOR-2024-06-20-1687 § 3-1: skoleeier fastsetter skolerute «som hovedregel i samsvar med» fylkeskommunens rute og publiserer den på nettsiden. Kommunens side/PDF 2026/2027 har samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.elverum.kommune.no/_f/p1/i48f30aee-51bf-4e02-a216-f4b916ac89d3/skolerute-for-elverum-202728.pdf",
+        "merknad": "Kommunens side lister 2027/2028 med samme datoer som felles rute."
+      }
+    },
+    {
+      "kommunenummer": "3421",
+      "navn": "Trysil",
+      "kilde_kommune": "https://www.trysil.kommune.no/tjenester/barn-og-unge/skole/skoleruta/",
+      "2026-27": {
+        "rute": "trysil-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-12-16-3373",
+        "merknad": "Forskrift for 2026–2027; SFO- og barnehagedager fra kommunens side."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3422",
+      "navn": "Åmot",
+      "kilde_kommune": "https://www.amot.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.amot.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+        "merknad": "Forskrift FOR-2024-06-26-3806 § 3-1: skoleruta fastsettes som hovedregel i samsvar med fylkeskommunens rute og publiseres på kommunens side. Siden har samme datoer (27.11. og 7.5. elevfri/planleggingsdag: skole stengt, SFO åpent; 27.11. står med årstall 2025, åpenbar skrivefeil)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.amot.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+        "merknad": "Samme datoer som felles rute; siden skriver påskeferie «Mandag 10.03–mandag 17.03 2028», åpenbart skrivefeil for april (10.3. og 17.3.2028 er fredager). 29.11., 3.1. og 26.5.: skole stengt, SFO åpent."
+      }
+    },
+    {
+      "kommunenummer": "3423",
+      "navn": "Stor-Elvdal",
+      "kilde_kommune": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/skole/ferie-fri-og-planleggingsdager-skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.stor-elvdal.kommune.no/_f/p1/id8870563-d1a1-47d5-ad01-e3d665df71fc/skolerute-2026-2027-stor-elvdal-kommune.pdf",
+        "merknad": "«Skolerute 2026/2027 - Stor-Elvdal kommune» med samme datoer som felles rute. Ingen lokal forskrift om skolerute funnet i Lovdata."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/skole/ferie-fri-og-planleggingsdager-skoleruta/",
+        "merknad": "Kommunens side: «Skoleruta for skoleåret 2027/2028 legges ut så fort den er klar.»"
+      }
+    },
+    {
+      "kommunenummer": "3424",
+      "navn": "Rendalen",
+      "kilde_kommune": "https://www.rendalen.kommune.no/tjenester/oppvekst/skolene-i-rendalen/informasjon-skole/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.rendalen.kommune.no/_f/p1/i152a4142-1334-4ce3-8e4f-46ee0db4f5a8/skoleruta-26-27-ihh-til-no-fylket.pdf",
+        "merknad": "«Skoleruta 26/27 for skolene i Rendalen kommune, tilpasset kommunene i N.Ø. og fylket» – samme elevdatoer som felles rute (Kd = kompetansedager for ansatte på elevfrie dager/i sommerferien). Merk: egen ordning med fri enkelte onsdager for 3.–7. trinn ved Fagertun og Berger skole (eget dokument «Skolegang på onsdager 2026/27»). Ingen lokal forskrift om skolerute funnet."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.rendalen.kommune.no/_f/p1/i31fb3f0b-2afc-432a-ade0-f96516a03df5/skoleruta-2027-2028.pdf",
+        "merknad": "«Skoleruta 27/28» med samme datoer som felles rute (påskedagene står med skrivefeil «15 Pf 16 Pf» for 13. og 14. april)."
+      }
+    },
+    {
+      "kommunenummer": "3425",
+      "navn": "Engerdal",
+      "kilde_kommune": "https://www.engerdal.kommune.no/ebus/tjenester/skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.engerdal.kommune.no/ebus/tjenester/skole/skoleruta/",
+        "merknad": "Forskrift FOR-2026-05-27-930: skoleruta fastsettes av kommunedirektøren hvert år ut fra arbeidsgruppas forslag. Kommunens skoleside publiserer «Skolerute Innlandet 2026-2027» (identisk med fylkets PDF)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.engerdal.kommune.no/ebus/tjenester/skole/skoleruta/",
+        "merknad": "Kommunens skoleside publiserer «Skolerute Innlandet 2027-2028» (identisk med fylkets PDF)."
+      }
+    },
+    {
+      "kommunenummer": "3426",
+      "navn": "Tolga",
+      "kilde_kommune": "https://www.tolga.kommune.no/tjenester/skole-og-barnehage/skole/tolga-skole/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.tolga.kommune.no/_f/p1/iead743cb-33b9-42d4-9f5b-608302657440/skolerute-innlandet-2026-2027.pdf",
+        "merknad": "Forskrift FOR-2025-03-20-521: kommunedirektøren fastsetter skoleruta hvert år ut fra Innlandets felles forslag; lik for alle skoler. Kommunen publiserer fylkets PDF (identisk fil)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.tolga.kommune.no/_f/p1/i80fa3478-a276-406e-8e27-2e921a0801ea/skolerute-2027-2028-for-innlandet.pdf",
+        "merknad": "Kommunen publiserer «Skolerute 2027-2028 for Innlandet» (KS)."
+      }
+    },
+    {
+      "kommunenummer": "3427",
+      "navn": "Tynset",
+      "kilde_kommune": "https://www.tynset.kommune.no/tjenester/oppvekst/skole/tynset-barneskole/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.tynset.kommune.no/_f/p1/iaa3ec1f7-7051-4a9e-9ff5-38b3f4aa631b/skolerute-2026-2027-innlandet-002.pdf",
+        "merknad": "Forskrift FOR-2025-03-04-1460: kommunedirektøren fastsetter skoleruta hvert år ut fra Innlandets felles forslag. Kommunen publiserer «Skolerute 2026/2027 - Innlandet» (KS) med samme elevdatoer (KD = kompetansedager 12.–14.8. og 21.6., utenfor elevåret)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.tynset.kommune.no/_f/p1/i27ce064f-8847-4dc8-b0bc-ee7b1c2998e3/skolerute-2027-2028-for-innlandet.pdf",
+        "merknad": "«Skolerute 2027-2028 Innlandet/Nord-Østerdal» (KS): samme elevdatoer; 29.11., 3.1. og 26.5. er merket KD (kompetansedag, elevfri)."
+      }
+    },
+    {
+      "kommunenummer": "3428",
+      "navn": "Alvdal",
+      "kilde_kommune": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/skole/skoleruta/",
+        "merknad": "Forskrift FOR-2025-02-20-280: kommunedirektøren fastsetter skoleruta hvert år ut fra Innlandets felles forslag. Skolerutesiden lenker til samme Innlandet/KS-PDF som Tynset (skolerute-2026-2027-innlandet)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/skole/skoleruta/",
+        "merknad": "Skolerutesiden lenker til «Skolerute 2027-2028 for Innlandet» (samme fil som Tynset, Nord-Østerdal-versjon)."
+      }
+    },
+    {
+      "kommunenummer": "3429",
+      "navn": "Folldal",
+      "kilde_kommune": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.folldal.kommune.no/_f/p1/i1652ec08-8bcd-48a0-b397-64a71bce1995/skolerute-2026-2027-folldal-kommune.pdf",
+        "merknad": "«Folldal skole følger skoleruta til Innlandet». Forskrift FOR-2025-02-06-244: kommunedirektøren fastsetter. PDF «Skolerute 2026/2027- Folldal kommune» har samme datoer."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.folldal.kommune.no/_f/p1/i486b90e8-1e14-4952-9be4-e6d6bd85a0f1/skolerute-2027-2028-folldal-kommune.pdf",
+        "merknad": "«Skolerute 2027-2028 Folldal kommune»: samme datoer (29.11., 3.1., 26.5. merket KD)."
+      }
+    },
+    {
+      "kommunenummer": "3430",
+      "navn": "Os",
+      "kilde_kommune": "https://www.os.kommune.no/tjenester/oppvekst/skole/ferie-og-fridager-i-skolen/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.os.kommune.no/tjenester/oppvekst/skole/ferie-og-fridager-i-skolen/",
+        "merknad": "Forskrift FOR-2025-01-30-151: kommunedirektøren fastsetter skoleruta hvert år ut fra Innlandets felles forslag. Kommunens side lister 2026/2027 med samme datoer. Seks planleggingsdager, SFO stengt da; datoene varsles separat (ikke oppgitt)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3431",
+      "navn": "Dovre",
+      "kilde_kommune": "https://www.dovre.kommune.no/tjenester/barnehage-og-skule/skuleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.dovre.kommune.no/tjenester/barnehage-og-skule/skuleruta/",
+        "merknad": "Skulerutesida lenker til fylkets PDF «skolerute-innlandet-2026-2027» og seier at ruta gjeld alle skulane i Innlandet. Forskrift FOR-2025-02-17-358 er ein rammeforskrift (start/slutt avklarast med fylkeskommunen)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3432",
+      "navn": "Lesja",
+      "kilde_kommune": "https://www.lesja.kommune.no/tjenester/barnehage-og-skole/skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.lesja.kommune.no/tjenester/barnehage-og-skole/skole/skoleruta/",
+        "merknad": "Kommunens side lister skuleruta 2026/2027 med same datoar som felles rute. Forskrift FOR-2025-11-06-2238: kommunestyret fastset ruta kvart år (vedtaket for 2026/27 ikkje funne)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3433",
+      "navn": "Skjåk",
+      "kilde_kommune": "https://www.skjaak.kommune.no/barnehage-og-skule/skule/ferie-fridagar-og-dagsplan/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.skjaak.kommune.no/_f/p128/iee9f9ecd-c080-4aff-9e5b-1336bbf6266b/skolerute-innlandet-2026-2027.pdf",
+        "merknad": "Skulen følgjer felles skulerute for Innlandet fylkeskommune; kommunen publiserer «skolerute-innlandet-2026-2027». Forskrift FOR-2025-05-22-887 er rammeforskrift."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3434",
+      "navn": "Lom",
+      "kilde_kommune": "https://www.lom.kommune.no/barnehage-og-skule/skuleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.lom.kommune.no/barnehage-og-skule/skuleruta/",
+        "merknad": "Kommunens side lister skuleruta 2026/2027 med same datoar som felles rute. Forskrift FOR-2024-11-05-2732 er rammeforskrift (start/slutt avklarast med Innlandet fylkeskommune)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3435",
+      "navn": "Vågå",
+      "kilde_kommune": "https://www.vaga.kommune.no/barnehage-og-skule/barneskule/skuleruta-2/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.vaga.kommune.no/barnehage-og-skule/barneskule/skuleruta-2/",
+        "merknad": "Kommunens side lister skulekalender 2026/2027 med same datoar som felles rute. Ingen lokal forskrift om skulerute funnen i Lovdata."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3436",
+      "navn": "Nord-Fron",
+      "kilde_kommune": "https://www.nord-fron.kommune.no/tjenester/skole-og-barnehage/skole/skolerute/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.nord-fron.kommune.no/tjenester/skole-og-barnehage/skole/skolerute/",
+        "merknad": "Forskrift FOR-2024-06-13-1430: kommunen følgjer Innlandet fylkeskommune sitt felles prinsipp; kommunedirektøren kan gjere mindre justeringar. Kommunens side lister 2026/2027 med same datoar."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.nord-fron.kommune.no/tjenester/skole-og-barnehage/skole/skolerute/",
+        "merknad": "Kommunens side lister 2027/2028 med same datoar som felles rute (juleferie 23.12.2027–3.1.2028)."
+      }
+    },
+    {
+      "kommunenummer": "3437",
+      "navn": "Sel",
+      "kilde_kommune": "https://www.sel.kommune.no/tjenester/skole-og-barnehage/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.sel.kommune.no/tjenester/skole-og-barnehage/skoleruta/",
+        "merknad": "«Skoleruta i Sel følger skoleruta for den videregående skolen i Nord-Gudbrandsdal, som vedtas av fylkesopplæringssjefen.» Siden lister 2026-27 med samme datoer. Forskrift FOR-2024-12-16-3549 sier kommunestyret fastsetter ruta hvert år (vedtak ikke funnet)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "uklart",
+        "kilde": "https://www.sel.kommune.no/tjenester/skole-og-barnehage/skoleruta/",
+        "merknad": "«Skoleruta for 2027/28 og kalenderoppsett finner du på Innlandet fylkeskommune sine sider.» Kommunen viser altså til fylkets rute, men et kommunestyrevedtak for 2027/28 (jf. forskriften) er ikke funnet."
+      }
+    },
+    {
+      "kommunenummer": "3438",
+      "navn": "Sør-Fron",
+      "kilde_kommune": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/grunnskule/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-08-27-2079",
+        "merknad": "Forskrift FOR-2024-08-27-2079 § 2-2: «Sør-Fron kommune følgjer felles skulerute for Innlandet fylke»; endeleg rute fastsetjast administrativt 1. oktober. Grunnskulesida lenkjer til fylkets PDF 2026/2027."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "uklart",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-08-27-2079",
+        "merknad": "Forskrifta seier kommunen følgjer felles skulerute for Innlandet, men den administrativt fastsette ruta for 2027/28 er ikkje publisert på kommunens side."
+      }
+    },
+    {
+      "kommunenummer": "3439",
+      "navn": "Ringebu",
+      "kilde_kommune": "https://www.ringebu.kommune.no/barnehage-og-skole/skole/skolerute/",
+      "2026-27": {
+        "rute": "ringebu-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-06-09-1419",
+        "merknad": "Følger fylkets rute med World Cup-unntak (elevfri 1.3.2027, skoledag lørdag 6.3.2027)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Forskrift FOR-2026-06-09-1419 sier skolene følger fylkets rute med World Cup-unntak, men kommunen har ikke publisert 2027/28 (datoen for World Cup-unntaket er ikke kjent)."
+      }
+    },
+    {
+      "kommunenummer": "3440",
+      "navn": "Øyer",
+      "kilde_kommune": "https://oyer.kommune.no/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-06-20-1425",
+        "merknad": "Forskrift FOR-2024-06-20-1425 § 4-3 (gjelder inntil videre): «Skolene i Øyer kommune følger skoleruta som vedtas av Innlandet fylkeskommune.» Kommunens side lister 2026/2027 og lenker til fylkets PDF. SFO stengt på elevfrie dager. Seks planleggingsdager per skole (datoer ikke oppgitt)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-06-20-1425",
+        "merknad": "Samme forskrift (inntil videre); kommunens side lister 2027/2028 med samme datoer og lenker til fylkets PDF."
+      }
+    },
+    {
+      "kommunenummer": "3441",
+      "navn": "Gausdal",
+      "kilde_kommune": "https://gausdal.kommune.no/barnehage-og-skole/skole/skoleruta/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://gausdal.kommune.no/barnehage-og-skole/skole/skoleruta/",
+        "merknad": "Siden sier skoleruta er fastsatt av Innlandet fylkeskommune og KS og vedtatt av kommunestyret i Gausdal; datoene er like felles rute. Lovdata-forskriften FOR-2024-06-20-1562 dekker bare 2024–2025."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://gausdal.kommune.no/barnehage-og-skole/skole/skoleruta/",
+        "merknad": "Siden lister 2027/2028 med samme datoer som felles rute."
+      }
+    },
+    {
+      "kommunenummer": "3442",
+      "navn": "Østre Toten",
+      "kilde_kommune": "https://www.ototen.no/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-10-02-2578",
+        "merknad": "Østre Toten kommunestyre 02.10.2024, forskrift FOR-2024-10-02-2578 § 3 for 2026–2027: samme datoer som felles rute (27.11. og 7.5. «Elevfri (planleggingsdag)»). Siste skoledag står ikke i forskriften."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.ototen.no/_f/p1/ib2726264-0982-47b6-a5c5-1a7a0c630c14/skolerute-2027-2028-for-innlandet.pdf",
+        "merknad": "Kommunen publiserer «Skolerute 2027-2028 for Innlandet» (KS, identisk fil). Skolerutesiden kunne ikke åpnes (404)."
+      }
+    },
+    {
+      "kommunenummer": "3443",
+      "navn": "Vestre Toten",
+      "kilde_kommune": "https://vestre-toten.kommune.no/barnehage-skole-og-ppt/skole-og-sfo/skolerute/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-08-20-3810",
+        "merknad": "Oppvekst- og velferdsutvalget 20.08.2024, forskrift FOR-2024-08-20-3810 (kunngjort 11.05.2026), samme datoer som felles rute. Planleggingsdager for personalet fastsettes i egen protokoll."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3446",
+      "navn": "Gran",
+      "kilde_kommune": "https://www.gran.kommune.no/tjenester/skole-og-sfo/skole---nyttig-informasjon/skolerute",
+      "2026-27": {
+        "rute": "gran-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-12-19-3568",
+        "merknad": "Høstferie uke 40 (avvik fra felles rute)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet. Gran har hatt høstferie i uke 40 (ikke uke 41), så felles Innlandet-rute kan ikke antas."
+      }
+    },
+    {
+      "kommunenummer": "3447",
+      "navn": "Søndre Land",
+      "kilde_kommune": "https://www.sondre-land.kommune.no/publisert-innhold/barnehage-og-skole/infosider-skoler/skoleruta-2026-2027/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-10-14-2646",
+        "merknad": "Søndre Land kommunestyre 14.10.2024, forskrift FOR-2024-10-14-2646 (2024–2027), samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3448",
+      "navn": "Nordre Land",
+      "kilde_kommune": "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/skole/skoleruta",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-09-26-2402",
+        "merknad": "Nordre Land kommunestyre 26.09.2024, forskrift FOR-2024-09-26-2402 (2024–2027), samme datoer som felles rute."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/skole/skoleruta",
+        "merknad": "Kommunens side lister 2027/2028 med samme datoer som felles rute. Ingen kunngjort forskrift for 2027/28 funnet."
+      }
+    },
+    {
+      "kommunenummer": "3449",
+      "navn": "Sør-Aurdal",
+      "kilde_kommune": "https://www.sor-aurdal.kommune.no/tjenester/skole-og-barnehage/skole-og-barnehagerute/",
+      "2026-27": {
+        "rute": "sor-aurdal-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-04-16-840",
+        "merknad": "Egen rute pga. barnehagedager; skoledatoer som felles rute."
+      },
+      "2027-28": {
+        "rute": "sor-aurdal-2027-28",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-11-12-2419",
+        "merknad": "Egen rute pga. barnehagedager. OBS: forskriften sier juleferie fra og med 22.12., kommunens PDF og dagtallet sier siste skoledag 22.12."
+      }
+    },
+    {
+      "kommunenummer": "3450",
+      "navn": "Etnedal",
+      "kilde_kommune": "https://www.etnedal.kommune.no/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-04-24-655",
+        "merknad": "Kommunedirektøren 24.04.2026 etter delegert myndighet, forskrift FOR-2026-04-24-655: samme datoer som felles rute (høstferie uke 41, vinterferie uke 8). Kommunen har også PDF «skulerute 2026/2027»."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-09-25-1943",
+        "merknad": "Kommunedirektøren 25.09.2026, forskrift FOR-2026-09-25-1943: samme datoer som felles rute (juleferie 23.12.–3.1., vinterferie uke 9, påske 10.–17.4., fridager 29.11. og 26.5.)."
+      }
+    },
+    {
+      "kommunenummer": "3451",
+      "navn": "Nord-Aurdal",
+      "kilde_kommune": "https://www.nord-aurdal.kommune.no/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-09-12-2216",
+        "merknad": "Nord-Aurdal kommunestyre 12.09.2024, forskrift FOR-2024-09-12-2216: samme datoer som felles rute (27.11. og 7.5. elevfri planleggingsdag)."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-05-21-1329",
+        "merknad": "Nord-Aurdal kommunestyre 21.05.2026, forskrift FOR-2026-05-21-1329: samme datoer som felles rute (juleferie 23.–31.12. + elevfri 3.1.)."
+      }
+    },
+    {
+      "kommunenummer": "3452",
+      "navn": "Vestre Slidre",
+      "kilde_kommune": "https://www.vestre-slidre.kommune.no/tenester/barnehage-og-skule/",
+      "2026-27": {
+        "rute": "vestre-slidre-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-06-25-1537",
+        "merknad": "Eiga rute pga. barnehagedagar; skuledatoar som felles rute."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "3453",
+      "navn": "Øystre Slidre",
+      "kilde_kommune": "https://www.oystre-slidre.kommune.no/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-04-03-611",
+        "merknad": "Øystre Slidre kommunestyre 03.04.2025, forskrift FOR-2025-04-03-611: «Det er praksis at Øystre Slidre kommune følgjer felles skulerute for Innlandet»; same datoar, 190 skuledagar."
+      },
+      "2027-28": {
+        "rute": "innlandet-felles-2027-28",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-11-12-2355",
+        "merknad": "Øystre Slidre kommunestyre 12.11.2026, forskrift FOR-2026-11-12-2355 (kunngjort 13.11.2026): same datoar som felles rute, 190 skuledagar."
+      }
+    },
+    {
+      "kommunenummer": "3454",
+      "navn": "Vang",
+      "kilde_kommune": "https://www.vang.kommune.no/",
+      "2026-27": {
+        "rute": "innlandet-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-04-01-565",
+        "merknad": "Kommunalsjef for utdanning og kultur 01.04.2026 etter delegert mynde, forskrift FOR-2026-04-01-565: same datoar som felles rute, 190 skuledagar."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen rute for 2027/28 funnet på kommunens nettside eller i Lovdata. Trolig felles skolerute for Innlandet 2027/28 (innlandet-felles-2027-28), men ikke bekreftet av kommunen."
+      }
+    }
+  ],
+  "notater": "Felles skolerute for Innlandet finnes for 2026/27 (fylkets PDF; samme datoer kunngjort som vgs-forskrift FOR-2026-06-16-1160) og 2027/28 (fylkets PDF og KS-versjon). Lovdatas register over lokale forskrifter ble gått gjennom for alle 46 kommuner (filter per kommune); 38 kommuner har en lokal forskrift om skolerute (med datoer, henvisning til fylkets rute eller rammeforskrift); 8 har ingen (Kongsvinger, Stange, Sør-Odal, Eidskog, Grue, Stor-Elvdal, Rendalen, Vågå). Avvik: Gran har høstferie uke 40 (2026/27); Ringebu har elevfri 1.3.2027 og lørdagsskole 6.3.2027 (World Cup Kvitfjell). Egne ruter ellers kun pga. publiserte SFO-/barnehagedager (Hamar, Lillehammer, Ringsaker, Trysil, Sør-Aurdal, Vestre Slidre) – skoledatoene er de samme som felles rute. Usikkert: Sør-Aurdal 2027/28 juleferie (forskriften sier fra 22.12., PDF og dagtall sier 23.12.); Hamar 2027/28 høring kunne ikke åpnes; flere rammeforskrifter (Nord-Østerdal, Nord-Gudbrandsdal) uten eget vedtak per år – der er status satt til vedtatt når kommunen publiserer ruta uten forbehold. Barnehageruter er ikke systematisk samlet inn (bare der de sto sammen med skoleruta). Fylkets 2027/28-PDF har feil dagtall i mai (18, skal være 19). Lovdatas søk blokkerte automatiske forespørsler; registersiden og dokumentsidene fungerte."
+}

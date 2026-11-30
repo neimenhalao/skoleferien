@@ -1,0 +1,1589 @@
+{
+  "gruppe": "hordaland",
+  "rolle": "uttrekk",
+  "dato": "2026-11-30",
+  "ruter": [
+    {
+      "id": "bergen-2026-27",
+      "navn": "Veiledende skolerute for Bergen kommune 2026/27",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Bergen kommune (Etat for skole) som veiledende skolerute; vedtaksorgan/dato ikke oppgitt på siden",
+      "kilder": [
+        {"url": "https://www.bergen.kommune.no/omkommunen/avdelinger/etat-for-skole/ferie-og-fridager", "tittel": "Ferie og fridager – Etat for skole, Bergen kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.bergen.kommune.no/innbyggerhjelpen/barnehage-og-skole/grunnskole/permisjon-og-ferie/ferie-og-fridager-for-barnehager-og-skoler-skoleruten", "tittel": "Ferie og fridager for barnehager og skoler (skoleruten)", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-14",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "05.10. - 09.10. Høstferie for skolene"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "23.12. - 31.12. Juleferie ... Friday 01.01. Fridag"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "01.03. - 05.03. Vinterferie for skolene"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.03. - 29.03. Påskeferie"}
+      },
+      "andre_fridager": [],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": true,
+      "skoledager": null,
+      "merknad": "Bergen kaller ruta veiledende: «Alle skoler har sin egen skolerute» og hver barnehage/skole kan legge planleggingsdagene til andre datoer. Den veiledende ruta har planleggingsdager (elevfri, SFO og barnehager stengt) 13.08 (før skolestart), 07.09, 06.11.2026, 29.01, 07.05 og 28.05.2027 – ikke samlet inn som felles fridager fordi de kan avvike per skole."
+    },
+    {
+      "id": "bergen-2027-28",
+      "navn": "Veiledende skolerute for Bergen kommune 2027/28",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Bergen kommune (Etat for skole) som veiledende skolerute; vedtaksorgan/dato ikke oppgitt på siden",
+      "kilder": [
+        {"url": "https://www.bergen.kommune.no/omkommunen/avdelinger/etat-for-skole/ferie-og-fridager", "tittel": "Ferie og fridager – Etat for skole, Bergen kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-16",
+      "siste_skoledag": "2028-06-20",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "11.10. - 15.10. Høstferie for skolene"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "22.12. - 31.12. Juleferie"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "28.02. - 03.03. Vinterferie for skolene"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "10.04. - 17.04. Påskeferie"}
+      },
+      "andre_fridager": [],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": true,
+      "skoledager": null,
+      "merknad": "Veiledende; hver skole har egen rute (klar 1. februar 2027). Veiledende planleggingsdager: 12.08 (skole), 13.08 (før skolestart), 13.09, 05.11.2027, 28.01 og 26.05.2028."
+    },
+    {
+      "id": "oygarden-2026-27",
+      "navn": "Skulerute 2026–2027 Øygarden kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Øygarden kommune som gjeldande skulerute; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.oygarden.kommune.no/tjenester/skule-og-sfo/skule/ferie-og-fridagar/ferie-og-fridagar-i-skulen/", "tittel": "Ferie og fridagar i skulen – Øygarden kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.oygarden.kommune.no/_f/p1/idcda8011-6fe1-4fd7-8c30-71c1bcfe0b0d/skulerute-2026-2027.pdf", "tittel": "Skulerute 2026–2027 Øygarden kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "05.10 - 09.10 Haustferie"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "21.12 - 01.01 Juleferie"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "01.03 - 05.03 Vinterferie"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.03 - 29.03 Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag - elevfri (skule og barnehage, SFO stengt)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag - elevfri (skule og barnehage, SFO stengt)"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage. Elevfri (skule, barnehage og SFO stengt)"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag skule (SFO stengt)"},
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag skule (SFO stengt)"},
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag skule (SFO stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag, SFO stengt"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag, SFO stengt"},
+        {"dato": "2027-05-07", "beskrivelse": "Elevfri, SFO stengt"},
+        {"dato": "2027-06-18", "beskrivelse": "Planleggingsdag - elevfri, SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-17", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag, barnehage stengt"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag, barnehage stengt"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2027-06-18", "beskrivelse": "Planleggingsdag, barnehage stengt"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Planleggingsdagar skule 10.–12.08 før skulestart, og fredag 18.06.2027 er elevfri planleggingsdag etter siste skuledag 17.06. Plassering av planleggingsdagar kan endrast etter vedtak i samarbeidsutval/driftsstyre; oppstart og avslutning kan ikkje endrast lokalt. Vinterferie veke 9 stadfesta."
+    },
+    {
+      "id": "oygarden-2027-28",
+      "navn": "Skule- og barnehagerute 2027–2028 Øygarden kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Øygarden kommune som gjeldande skulerute; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.oygarden.kommune.no/tjenester/skule-og-sfo/skule/ferie-og-fridagar/ferie-og-fridagar-i-skulen/", "tittel": "Ferie og fridagar i skulen – Øygarden kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.oygarden.kommune.no/_f/p1/i84a2bef7-2031-4520-8ad7-73474a3de8aa/skulerute-2027-2028.pdf", "tittel": "Skule- og barnehagerute 2027–2028 Øygarden kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-16",
+      "siste_skoledag": "2028-06-20",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "11.10 - 15.10 Haustferie"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "22.12 - 31.12 Juleferie"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "28.2 - 03.03 Vinterferie"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "10.04 - 17.04 Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-09-13", "type": "planleggingsdag", "beskrivelse": "Valdag, planleggingsdag. Skule og SFO stengt"},
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag. Skule og SFO er stengt"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag. Skule og SFO er stengt"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Elevfri. Skule og SFO er stengt"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2027-08-11", "beskrivelse": "Planleggingsdag. Skule og SFO stengt"},
+        {"dato": "2027-08-12", "beskrivelse": "Planleggingsdag. Skule og SFO stengt"},
+        {"dato": "2027-08-13", "beskrivelse": "Planleggingsdag. Skule og SFO stengt"},
+        {"dato": "2027-09-13", "beskrivelse": "Valdag, planleggingsdag. SFO stengt"},
+        {"dato": "2027-11-05", "beskrivelse": "Planleggingsdag. SFO stengt"},
+        {"dato": "2028-01-28", "beskrivelse": "Planleggingsdag. SFO stengt"},
+        {"dato": "2028-05-26", "beskrivelse": "Elevfri. SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2027-08-16", "beskrivelse": "Planleggingsdag. Kommunale barnehagar stengt"},
+        {"dato": "2027-11-05", "beskrivelse": "Planleggingsdag. Kommunale barnehagar stengt"},
+        {"dato": "2028-01-28", "beskrivelse": "Planleggingsdag. Kommunale barnehagar stengt"},
+        {"dato": "2028-05-26", "beskrivelse": "Planleggingsdag. Kommunale barnehagar stengt"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Planleggingsdagar skule 11.–13.08.2027 før skulestart. Planleggingsdagar kan flyttast etter vedtak i samarbeidsutval/driftsstyre."
+    },
+    {
+      "id": "stord-2026-27",
+      "navn": "Forskrift om skule- og feriedagar 2026-2027, Stord kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2025-07-01",
+      "vedtak": "Fastsett av kommunedirektøren 30.06.2025 (FOR-2025-06-30-1390), kunngjort 01.07.2025",
+      "kilder": [
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2025-06-30-1390", "tittel": "Forskrift om skule- og feriedagar 2026–2027, Stord kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"},
+        {"url": "https://www.stord.kommune.no/tenester/barnehage-skule-og-familie/skule-og-utdanning/skuleruta", "tittel": "Skuleruta – Stord kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://stord.kommune.no/download/18.195cfe92198cad547c513044/1771626994991/Skulerute%20Stord%202026_2027.pdf", "tittel": "Skulerute skuleåret 2026/2027 for grunnskulane i Stord kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "5.oktober-9.oktober: haustferie"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "18.desember: Siste skuledag før juleferie / 4.januar: første skuledag etter juleferie"},
+        "vinterferie": {"fra": "2027-02-15", "til": "2027-02-19", "kildetekst": "15.februar-19. februar: vinterferie"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.-29.mars: påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Elevfri dag / interkommunal planleggingsdag"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Elevfri dag / interkommunal planleggingsdag"},
+        {"dato": "2027-04-12", "type": "planleggingsdag", "beskrivelse": "Elevfri dag / planleggingsdag"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "10.–12. august 2026 elevfri/planleggingsdagar før skulestart. Vinterferie i veke 7 (ikkje veke 8/9 som nabokommunane). Skulen kan i særlege tilfelle gjere unntak etter drøfting i SU."
+    },
+    {
+      "id": "stord-2027-28",
+      "navn": "Forskrift om skule- og feriedagar 2027-2028, Stord kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": "2026-06-12",
+      "vedtak": "Fastsett av kommunedirektøren 12.06.2026; Lovdata-kunngjering ikkje funnen",
+      "kilder": [
+        {"url": "https://stord.kommune.no/download/18.7a75d0c31a1a177426e13e0/1793974824423/Forskrift%20om%20skule-%20og%20feriedagar%202027-2028,%20Stord%20kommune.pdf", "tittel": "Forskrift om skule- og feriedagar 2027-2028, Stord kommune", "type": "pdf", "hentet": "2026-11-30"},
+        {"url": "https://stord.kommune.no/download/18.58a6bdf719ed47b3e9b817f/1782388817317/skulerute%202027-28.pdf", "tittel": "Skulerute 2027-28 (tabell)", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-19",
+      "siste_skoledag": "2028-06-23",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "11. til 15.10. Haustferie"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "21.12 Siste skuledag for elevane før jul / 3.1 Første skuledag for elevane etter jul"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "28.2 til 29.2 Vinterferie / 1.3 til 3.3 Vinterferie"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "10. til 17.4 Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Elevfri dag / planleggingsdag"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Elevfri dag / interkommunal planleggingsdag"},
+        {"dato": "2028-05-02", "type": "planleggingsdag", "beskrivelse": "Elevfri dag / planleggingsdag"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "16.–18.8.2027 elevfri/planleggingsdagar før skulestart. Siste skuledag fredag 23.06.2028 (seinare enn nabokommunane)."
+    },
+    {
+      "id": "bjornafjorden-2026-27",
+      "navn": "Forskrift om barnehage- og skulerute skuleåret 2026–2027, Bjørnafjorden kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": "2026-02-19",
+      "vedtak": "Vedtatt av kommunestyret i Bjørnafjorden 19.02.2026 (ref. 20/2236)",
+      "kilder": [
+        {"url": "https://bjornafjorden.kommune.no/_f/p1/i7c1f8e93-a641-47d8-93cc-4441a72a7208/vedtatt-forskrift-om-barnehage-og-skulerute-2026-2027-bjornafjorden-kommune.pdf", "tittel": "Vedtatt forskrift om barnehage- og skulerute 2026–2027 Bjørnafjorden kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-19",
+      "siste_skoledag": "2027-06-22",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "5.10–9.10 Haustferie for skulane"},
+        "juleferie": {"fra": "2026-12-22", "til": "2027-01-01", "kildetekst": "22.12–31.12 Juleferie ... Måndag 4.1 Første skuledag etter juleferie"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "1.3– 5.3 Vinterferie"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.3–29.3 Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag. Elevfri, SFO og barnehagar stengt"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag. Elevfri, barnehagar og SFO stengt"},
+        {"dato": "2027-05-28", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag. Elevfri, SFO stengt, barnehage open"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-17", "beskrivelse": "Utviklingsdag. SFO og barnehagar stengt"},
+        {"dato": "2026-08-18", "beskrivelse": "Utviklingsdag. SFO og barnehagar stengt"},
+        {"dato": "2026-11-06", "beskrivelse": "Utviklingsdag. SFO stengt"},
+        {"dato": "2027-05-07", "beskrivelse": "Utviklingsdag. SFO stengt"},
+        {"dato": "2027-05-28", "beskrivelse": "Utviklingsdag. SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-17", "beskrivelse": "Utviklingsdag. Barnehagar stengt"},
+        {"dato": "2026-08-18", "beskrivelse": "Utviklingsdag. Barnehagar stengt"},
+        {"dato": "2026-11-06", "beskrivelse": "Utviklingsdag. Barnehagar stengt"},
+        {"dato": "2027-01-04", "beskrivelse": "Utviklingsdag barnehage. Barnehage stengt"},
+        {"dato": "2027-05-07", "beskrivelse": "Utviklingsdag. Barnehagar stengt"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Utviklingsdagar 14., 17. og 18.08.2026 før skulestart (14.08 med ferie-SFO open). Skulen kan søkje fagsjef om mindre endringar. Lovdata-kunngjering ikkje stadfesta."
+    },
+    {
+      "id": "bjornafjorden-2027-28",
+      "navn": "Framlegg til forskrift om barnehage- og skulerute 2027–2028, Bjørnafjorden kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "forslag",
+      "statusdato": null,
+      "vedtak": "Framlegg; «Planlagd vedtatt av Bjørnafjorden kommunestyre 17.09.2026». Endeleg vedtak ikkje stadfesta.",
+      "kilder": [
+        {"url": "https://bjornafjorden.kommune.no/_f/p1/idd9ac4b7-569d-47fb-b4eb-0749e13549d6/framlegg-til-forskrift-om-barnehage-og-skulerute-2027-2028-bjornafjorden-kommune1.pdf", "tittel": "Framlegg til forskrift om barnehage- og skulerute 2027–2028 Bjørnafjorden kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-18",
+      "siste_skoledag": "2028-06-21",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Måndag 11.10–fredag 15.10 Haustferie for skulane"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Onsd. 22.12–31.12 Juleferie"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Mandag 28.2–tysdag 29.2 Vinterferie / Onsdag 1.3– fredag 3.3 Vinterferie"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Måndag 10.4–måndag 17.4 Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag skule og barnehage. Elevfri, SFO og barnehagar stengt"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag skule. Elevfri, barnehage open"},
+        {"dato": "2028-05-26", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag skule og barnehage. Elevfri, SFO og barnehagar stengt"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2027-08-16", "beskrivelse": "Utviklingsdag. SFO og barnehagar stengt"},
+        {"dato": "2027-08-17", "beskrivelse": "Utviklingsdag. SFO og barnehagar stengt"},
+        {"dato": "2027-11-05", "beskrivelse": "Utviklingsdag. SFO stengt"},
+        {"dato": "2028-05-26", "beskrivelse": "Utviklingsdag. SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2027-08-16", "beskrivelse": "Utviklingsdag skule og barnehage"},
+        {"dato": "2027-08-17", "beskrivelse": "Utviklingsdag skule og barnehage"},
+        {"dato": "2027-11-05", "beskrivelse": "Utviklingsdag skule og barnehage"},
+        {"dato": "2028-01-03", "beskrivelse": "Utviklingsdag barnehage. Barnehage stengt"},
+        {"dato": "2028-05-26", "beskrivelse": "Utviklingsdag skule og barnehage"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Framlegg. Utviklingsdagar 13., 16. og 17.08.2027 før skulestart. Kommunestyrevedtak (planlagt 17.09.2026) ikkje stadfesta i kjeldene som er lesne."
+    },
+    {
+      "id": "askoy-2026-27",
+      "navn": "Forskrift om skole- og feriedager 2026–2027 (skolerute), Askøy kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-02-09",
+      "vedtak": "Fastsatt av skolesjefen i Askøy kommune (delegert) 24.09.2025, FOR-2025-09-24-3024, kunngjort 09.02.2026",
+      "kilder": [
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2025-09-24-3024", "tittel": "Forskrift om skole- og feriedager 2026–2027 (skolerute), Askøy kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"},
+        {"url": "https://www.askoy.kommune.no/tjenester/skole-og-sfo/skolerutene", "tittel": "Barnehage- og skoleruten – Askøy kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Høstferie i skolen. SFO er åpen. (05.10–09.10.2026)"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "Juleferie i skolen 23.12.2026–03.01.2027; første skoledag etter juleferien 04.01.2027"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Vinterferie i skolen. SFO er åpen. (01.03–05.03.2027)"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie i skolen 22.03–29.03.2027"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-09-14", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag for barnehage, skole og SFO"},
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag for barnehage, skole og SFO"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag. Barnehage, skole og SFO er stengt"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag i barnehagen og elevfri dag. Barnehage, skole og SFO stengt"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag. Skole og SFO er stengt"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag. Skole og SFO er stengt"},
+        {"dato": "2026-09-14", "beskrivelse": "Planleggingsdag for barnehage, skole og SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag for barnehage, skole og SFO"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag. SFO stengt"},
+        {"dato": "2027-05-07", "beskrivelse": "Elevfri dag. SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-09-14", "beskrivelse": "Planleggingsdag for barnehage, skole og SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag for barnehage, skole og SFO"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag. Barnehage stengt"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag i barnehagen"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag i barnehagen"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdag skole 12.08 (SFO åpen) og 13.–14.08.2026 (SFO stengt) før skolestart. Enkeltskoler kan gjøre mindre justeringer etter behandling i SU, godkjent av skolesjefen. Datoer kontrollert mot kommunens ICS-fil."
+    },
+    {
+      "id": "askoy-2027-28",
+      "navn": "Skolerute 2027/2028 Askøy kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Askøy kommune som skolerute 2027/2028; vedtaksdato/Lovdata ikke funnet",
+      "kilder": [
+        {"url": "https://www.askoy.kommune.no/tjenester/skole-og-sfo/skolerutene", "tittel": "Barnehage- og skoleruten – Askøy kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.askoy.kommune.no/images/Kalender/skolerute-2027-2028_1.ics", "tittel": "Kalenderfil skolerute 2027-2028", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-16",
+      "siste_skoledag": "2028-06-20",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Høstferie i skolen. SFO er åpen. (11.10–15.10.2027)"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Juleferie i skolen 22.12.2027–02.01.2028; første skoledag etter juleferien 03.01.2028"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Vinterferie i skolen. SFO er åpen. (28.02–03.03.2028)"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Påskeferie i skolen 10.04–17.04.2028"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-09-13", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag. Barnehage, skole og SFO er stengt"},
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag. Barnehage, skole og SFO er stengt"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag. Barnehage, skole og SFO er stengt"},
+        {"dato": "2028-05-26", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag i barnehagen og elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2027-08-12", "beskrivelse": "Planleggingsdag. Skole og SFO er stengt"},
+        {"dato": "2027-08-13", "beskrivelse": "Planleggingsdag. Skole og SFO er stengt"},
+        {"dato": "2027-09-13", "beskrivelse": "Planleggingsdag. SFO stengt"},
+        {"dato": "2027-11-05", "beskrivelse": "Planleggingsdag. SFO stengt"},
+        {"dato": "2028-01-28", "beskrivelse": "Planleggingsdag. SFO stengt"},
+        {"dato": "2028-05-26", "beskrivelse": "Elevfri dag. SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2027-09-13", "beskrivelse": "Planleggingsdag. Barnehage stengt"},
+        {"dato": "2027-11-05", "beskrivelse": "Planleggingsdag. Barnehage stengt"},
+        {"dato": "2028-01-28", "beskrivelse": "Planleggingsdag. Barnehage stengt"},
+        {"dato": "2028-03-17", "beskrivelse": "Planleggingsdag i barnehagen. Barnehagen er stengt"},
+        {"dato": "2028-05-26", "beskrivelse": "Planleggingsdag i barnehagen"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Planleggingsdag skole 11.08 (SFO åpen) og 12.–13.08.2027 (SFO stengt) før skolestart. Kommunen tar forbehold om at det kan komme endringer."
+    },
+    {
+      "id": "ullensvang-2026-27",
+      "navn": "Forskrift om skole- og feriedagar 2026–2027, Ullensvang kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2025-10-23",
+      "vedtak": "Fastsett av Ullensvang kommunestyre 20.10.2025 (FOR-2025-10-20-2077), kunngjort 23.10.2025",
+      "kilder": [
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2025-10-20-2077", "tittel": "Forskrift om skole- og feriedagar 2026–2027, Ullensvang kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"},
+        {"url": "https://ullensvang.kommune.no/tenester/oppvekst-og-utdanning/skule/skule-og-feriedagar/", "tittel": "Skule- og feriedagar – Ullensvang kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-24",
+      "siste_skoledag": "2027-06-23",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie 5. oktober–9. oktober 2026."},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-04", "kildetekst": "Juleferie frå og med 23. desember. / Første skoledag etter juleferie: 5. januar 2027."},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Vinterferie 1.–5. mars 2027."},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie 22.–29. mars 2027."}
+      },
+      "andre_fridager": [
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Fri 7. mai 2027"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Skulestart måndag 24.08 og siste skuledag 23.06 – seinare enn nabokommunane. Kommunen si nettside nemner planleggingsdagar 17.–21.08.2026 før skulestart. 4. januar 2027 er ikkje skuledag (første skuledag etter jul er 5.1). Ingen lokale variasjonar."
+    },
+    {
+      "id": "ullensvang-2027-28",
+      "navn": "Forskrift om skule- og feriedagar 2027-2028, Ullensvang kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": "2026-11-11",
+      "vedtak": "Fastsett av kommunestyret i Ullensvang 11.11.2026; Lovdata-kunngjering ikkje funnen",
+      "kilder": [
+        {"url": "https://ullensvang.kommune.no/_f/p1/i998e69da-43d4-4e1e-9a12-8a2ef3325d78/forskrift_om_skule_og_feriedagar_2027_2028_1875842_1_a_2789945.pdf", "tittel": "Forskrift om skule- og feriedagar 2027-2028, Ullensvang kommune", "type": "pdf", "hentet": "2026-11-30"},
+        {"url": "https://ullensvang.kommune.no/tenester/oppvekst-og-utdanning/skule/skule-og-feriedagar/", "tittel": "Skule- og feriedagar – Ullensvang kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-16",
+      "siste_skoledag": "2028-06-20",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "11.-15. oktober: Haustferie, veke 41"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "22. - 31. desember: Juleferie"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "28. februar - 03. mars: Vinterferie, veke 9"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "10. - 17. april: Påskeferie, veke 15"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-15", "type": "planleggingsdag", "beskrivelse": "Regional planleggingsdag"},
+        {"dato": "2028-01-03", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag"},
+        {"dato": "2028-03-10", "type": "planleggingsdag", "beskrivelse": "Regional planleggingsdag"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdagar 11.–13. august 2027 før skulestart. Regionale planleggingsdagar felles med Hardanger og Voss kompetanseregion."
+    },
+    {
+      "id": "voss-2026-27",
+      "navn": "Barnehage- og skuleruta 2026/2027, Voss herad",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Voss herad som gjeldande barnehage- og skulerute; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://voss.herad.no/tenester/barn-og-familie/vossaskulen/barnehage-og-skuleruta/", "tittel": "Barnehage- og skuleruta – Voss herad", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://voss.herad.no/tenester/barn-og-familie/vossaskulen/barnehage-og-skuleruta/barnehage-og-skuleruta-2026-2027/", "tittel": "Barnehage- og skuleruta 2026/2027 (PDF)", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Veke 41: Haustferie"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "23. des: Skular stengt til 4. januar. / 4. januar: Planleggingsdag (barnehage og skule)"},
+        "vinterferie": {"fra": "2027-02-22", "til": "2027-02-26", "kildetekst": "Veke 8: Vinterferie (skular stengd)."},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.-29. mars: Påske. Skular og SFO er stengt frå og med 22. til og med 29. mars."}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage og skule)"},
+        {"dato": "2027-01-04", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage og skule)"},
+        {"dato": "2027-03-12", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage og skule)"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elevfri dag. Skular stengt, barnehagar opne. Det er Utvida-SFO 7. mai."}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2027-01-04", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag skule og SFO"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2027-01-04", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag barnehage"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Vinterferie veke 8. Planleggingsdagar 12.–14.08 før skulestart. SFO-/barnehage-dagar lesne frå fargekodar og ringar i kalenderen."
+    },
+    {
+      "id": "kvinnherad-2026-27",
+      "navn": "Skuleruta for skuleåret 2026-2027, Kvinnherad kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Kvinnherad kommune; sida viser til forskrift i Lovdata, men Lovdata-lenkja er ikkje funnen/stadfesta",
+      "kilder": [
+        {"url": "https://www.kvinnherad.kommune.no/tenester/barnehage-og-skule/grunnskule/skulerute", "tittel": "Skulerute – Kvinnherad kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.kvinnherad.kommune.no/download/18.655b934a19913a9d0231f6d/1757412163641/Skulerute%20skule%C3%A5ret%202026-2027%20-%20Kvinnherad%20kommune1.pdf", "tittel": "Skuleruta for skuleåret 2026-2027", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-19",
+      "siste_skoledag": "2027-06-22",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie i veke 41(5.-9. oktober)"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "Elevfrie dagar: 23.12.26-01.01.27"},
+        "vinterferie": {"fra": "2027-02-22", "til": "2027-02-26", "kildetekst": "vinterferie i veke 8 (22.-26. februar)"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.03.27-29.03.27"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-30", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2027-01-29", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2027-05-18", "type": "fridag", "beskrivelse": "Elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-17", "beskrivelse": "SFO stengt, jf. vedtekter for SFO"},
+        {"dato": "2026-08-18", "beskrivelse": "SFO stengt, jf. vedtekter for SFO"}
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Vinterferie veke 8. SFO følgjer skuleåret og er stengt når det er skulefri. Fagdagar for kommunale barnehagar er sett per barnehage (felles for alle: 17.08, 30.11.2026, 29.01 og 07.05.2027; enkelte også 18.08 eller 18.05) – ikkje samla inn."
+    },
+    {
+      "id": "kvinnherad-2027-28",
+      "navn": "Skulerute skuleåret 27/28, Kvinnherad kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Kvinnherad kommune som skulerute 2027/28; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.kvinnherad.kommune.no/tenester/barnehage-og-skule/grunnskule/skulerute", "tittel": "Skulerute – Kvinnherad kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.kvinnherad.kommune.no/download/18.547c869d19ed43224a45aa3/1782734009426/Skulerute%20-%20skule%C3%A5ret%202027-28.pdf", "tittel": "Skulerute skuleåret 27/28", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-18",
+      "siste_skoledag": "2028-06-21",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Haustferie: 11.-15. oktober"},
+        "juleferie": {"fra": "2027-12-23", "til": "2027-12-31", "kildetekst": "Elevfrie dagar: 23. desember-2. januar / 3. Oppstart etter juleferie"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "vinterferie 28. februar-3. mars"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "10. -17. april"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2028-01-28", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2028-06-06", "type": "fridag", "beskrivelse": "Elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Siste skuledag før jul er onsdag 22.12.2027."
+    },
+    {
+      "id": "kvam-2026-27",
+      "navn": "Barnehage- og skuleruta 2026/2027, Kvam herad",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Kvam herad som gjeldande barnehage- og skulerute; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.kvam.no/tenester/barn-ungdom-og-familie/skule/skulerute/", "tittel": "Skulerute – Kvam herad", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.kvam.no/_f/p1/i0456d10f-c8ef-4798-9a11-4a8db36f7683/barnehage-og-skulerute-2026-27-kvam-herad-kalenderversjon.pdf", "tittel": "Barnehage- og skuleruta 2026/2027 (kalenderversjon)", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Veke 41: Haustferie grunnskule"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "22.desember siste skuledag før jul / 4.januar planleggingsdag"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Veke 9: Vinterferie"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie. Bhg stengt 22. - 24.03"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage, skule og SFO)"},
+        {"dato": "2027-01-04", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage, skule og SFO)"},
+        {"dato": "2027-03-12", "type": "planleggingsdag", "beskrivelse": "Regional planleggingsdag (barnehage, skule og SFO)"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elevfridag, barnehagen stengt"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-01-04", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-03", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-08-04", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-09-14", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-01-04", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehage (barnehagen stengt)"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Vinterferie veke 9. Planleggingsdagar skule 12.–14.08 før skulestart. 6.11 og 12.3 er felles planleggingsdagar i regionen."
+    },
+    {
+      "id": "kvam-2027-28",
+      "navn": "Skule- og barnehagerute Kvam 2027-28",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Kvam herad som skule- og barnehagerute 2027/28; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.kvam.no/tenester/barn-ungdom-og-familie/skule/skulerute/", "tittel": "Skulerute – Kvam herad", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.kvam.no/_f/p1/i018bd4db-d6f0-41a7-96fa-0cd819f83502/barnehage-og-skuleruta-27-28.pdf", "tittel": "Skule- og barnehagerute Kvam 2027-28", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-16",
+      "siste_skoledag": "2028-06-20",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Haustferie i skulen 11. - 15. oktober"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Juleferie skule - 22. - 31. desember"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Vinterferie 28.feb - 03.mars"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Påskeferie 10. - 17. april"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-15", "type": "planleggingsdag", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-01-03", "type": "planleggingsdag", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-03-10", "type": "planleggingsdag", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Elevfri dag. Barnehage planl.dag"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2027-08-11", "beskrivelse": "Planl.dag skule (elevfri, SFO stengt)"},
+        {"dato": "2027-08-12", "beskrivelse": "Planl.dag skule (elevfri, SFO stengt)"},
+        {"dato": "2027-08-13", "beskrivelse": "Planl.dag skule (elevfri, SFO stengt)"},
+        {"dato": "2027-11-15", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-01-03", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-03-10", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-05-26", "beskrivelse": "Elevfri dag (SFO stengt)"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2027-08-09", "beskrivelse": "Planl.dag barnehage"},
+        {"dato": "2027-08-10", "beskrivelse": "Planl.dag barnehage"},
+        {"dato": "2027-09-17", "beskrivelse": "Planl.dag barnehage"},
+        {"dato": "2027-11-15", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-01-03", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-03-10", "beskrivelse": "Planl.dag barnehage og skule"},
+        {"dato": "2028-05-26", "beskrivelse": "Barnehage planl.dag"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Planleggingsdagar skule 11.–13.08.2027 før skulestart. SFO-dagar etter fargekoden «Elevfrie dagar i grunnskulen. SFO stengt»."
+    },
+    {
+      "id": "eidfjord-2026-27",
+      "navn": "Forskrift om skule- og feriedagar 2026–2027, Eidfjord kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-02-06",
+      "vedtak": "Fastsett av Eidfjord kommunestyre 02.02.2026 (FOR-2026-02-02-153), kunngjort 06.02.2026",
+      "kilder": [
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2026-02-02-153", "tittel": "Forskrift om skule- og feriedagar 2026–2027, Eidfjord kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"},
+        {"url": "https://www.eidfjord.kommune.no/tenester/oppvekst-og-utdanning/skuleruta-ferie-og-fridagar/", "tittel": "Skuleruta – ferie og fridagar, Eidfjord kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "5. oktober–9. oktober: Haustferie veke 41"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "23. desember–4. januar: Juleferie (skule og SFO) ... 4. januar: Fyrste dag etter juleferie"},
+        "vinterferie": {"fra": "2027-02-22", "til": "2027-02-26", "kildetekst": "22. februar–26. februar: Vinterferie veke 8 (skule)"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.–29. mars: Påskeferie veke 12"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage, skule og SFO)"},
+        {"dato": "2027-03-12", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage, skule og SFO)"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elev fri dag (skule) og planleggingsdag barnehage"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag barnehage, skule og SFO"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehage"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Forskrifta seier både «23. desember–4. januar: Juleferie» og «4. januar: Fyrste dag etter juleferie»; tabellen (20 skuledagar i januar) tilseier at 4.1.2027 er skuledag, difor er juleferie sett til 23.12–1.1. Siste skuledag 17.06, 18.06 er planleggingsdag (skule). Kommunesida nemner i tillegg planleggingsdag skule 11.08.2026. Ruta byggjer på framlegg frå Hardanger og Voss kompetanseregion."
+    },
+    {
+      "id": "ulvik-2026-27",
+      "navn": "Barnehage og skulerute 2026/2027, Ulvik herad",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Ulvik herad som gjeldande barnehage- og skulerute (publisert 30.01.2026, sist endra 21.09.2026); vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.ulvik.kommune.no/tenester/oppvekst/skule-og-barnehagerute/", "tittel": "Barnehage- og skulerute – Ulvik herad", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "05.10. - 09.10. Open Stengt Open Haustferie"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "22.12 Open Siste skuledag Open / 24.12 – 04. 01 Stengt Stengt Stengt Jul og romjul / 04.01 Open Stengt Stengt Planleggingsdag"},
+        "vinterferie": {"fra": "2027-02-22", "til": "2027-02-26", "kildetekst": "22.02 - 26.02 Open Stengt Open Vinterferie"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.03. –29. 03 Stengt Stengt Delvis Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage, skule og SFO stengt)"},
+        {"dato": "2027-01-04", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (skule og SFO stengt)"},
+        {"dato": "2027-03-12", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (barnehage, skule og SFO stengt)"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elevfri dag (SFO open)"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdagar, SFO stengt"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdagar, SFO stengt"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdagar, SFO stengt"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag, SFO stengt"},
+        {"dato": "2027-01-04", "beskrivelse": "Planleggingsdag, SFO stengt"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag, SFO stengt"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdagar, barnehage stengt"},
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdagar, barnehage stengt"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdagar, barnehage stengt"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag, barnehage stengt"},
+        {"dato": "2027-03-12", "beskrivelse": "Planleggingsdag, barnehage stengt"},
+        {"dato": "2027-05-07", "beskrivelse": "Elevfri dag, barnehage stengt"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Vinterferie veke 8. 23.12 er ikkje nemnd eksplisitt, men 22.12 er siste skuledag før jul. Tabellen er inkonsekvent for barnehagen 4.1 (både «stengt 24.12–04.01» og «04.01 Open»)."
+    },
+    {
+      "id": "etne-2026-27",
+      "navn": "Skuleruta 2026/2027, Etne kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Etne kommune 06.10.2025 som skuleruta 2026/2027; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.etne.kommune.no/barn-og-unge/skule/skuleruta/skuleruta-2026-2027/", "tittel": "Skuleruta 2026/2027 – Etne kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "5.-9. oktober veke 41 Haustferie"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "18. desember Siste skuledag før juleferien / 4. januar Oppstart etter ferien"},
+        "vinterferie": {"fra": "2027-02-15", "til": "2027-02-19", "kildetekst": "15.-19. februar veke 7 Vinterferie"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.-29. mars Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-13", "type": "planleggingsdag", "beskrivelse": "Elevfri / utviklingsdag for tilsette"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Elevfri / utviklingsdag for tilsette"},
+        {"dato": "2027-04-16", "type": "planleggingsdag", "beskrivelse": "Elevfri / utviklingsdag for tilsette"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Fri"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Utviklingsdagar for tilsette 10.–12. august 2026 før skulestart. Vinterferie veke 7. Elevfri dag i november er 13.11 (ikkje 6.11 som i nabokommunane)."
+    },
+    {
+      "id": "etne-2027-28",
+      "navn": "Skuleruta 2027/2028, Etne kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Etne kommune 27.05.2026 som skuleruta 2027/2028; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.etne.kommune.no/barn-og-unge/skule/skuleruta/skuleruta-2027-2028/", "tittel": "Skuleruta 2027/2028 – Etne kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-19",
+      "siste_skoledag": "2028-06-22",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "11.-15. oktober veke 41 Haustferie"},
+        "juleferie": {"fra": "2027-12-23", "til": "2027-12-31", "kildetekst": "Onsdag 22. desember Siste skuledag før juleferien / Måndag 3. januar Oppstart etter ferien"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "28. – 29. februar veke 9 Vinterferie / 1.-3. mars veke 9 Vinterferie"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "10.-17. april Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-15", "type": "planleggingsdag", "beskrivelse": "Elevfri / utviklingsdag for tilsette"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Elevfri / utviklingsdag for tilsette"},
+        {"dato": "2028-05-02", "type": "planleggingsdag", "beskrivelse": "Elevfri / utviklingsdag for tilsette"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Fridag for skulane"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Utviklingsdagar for tilsette 16.–18. august 2027 før skulestart."
+    },
+    {
+      "id": "sveio-2026-27",
+      "navn": "Skulerute 2026/2027 for grunnskulen i Sveio",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Sveio kommune som skuleruta 2026/2027 (fastsett etter kommunen si forskrift og rutine for skulerute); vedtaksdato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.sveio.kommune.no/artikkel/skuleruta-1729230567030", "tittel": "Skuleruta – Sveio kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/285eee74-15a0-495b-9e7c-ed435a235dfc.pdf", "tittel": "Skulerute 2026/2027 for grunnskulen i Sveio", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie i veke 41 (05.10.- 09.10.)"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Siste skuledag før jul fredag 18. desember / Juleferie (19.12-03.01.)"},
+        "vinterferie": {"fra": "2027-02-15", "til": "2027-02-19", "kildetekst": "Vinterferie veke 7 (15.-19.02)"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie (22.03 - 29.03.)"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-09-21", "type": "planleggingsdag", "beskrivelse": "Elevfri (utviklingsdag for tilsette)"},
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Elevfri (utviklingsdag for tilsette)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Elevfri (utviklingsdag for tilsette)"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Fridag for skulane"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "10.–12. august 2026 førebuing til nytt skuleår (før skulestart). Vinterferie veke 7."
+    },
+    {
+      "id": "sveio-2027-28",
+      "navn": "Skulerute 2027/2028 for grunnskulen i Sveio",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Var på høyring januar 2026 (frist 1.2.2026); endeleg versjon publisert på kommunen si skulerute-side. Vedtaksdato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.sveio.kommune.no/artikkel/skuleruta-1729230567030", "tittel": "Skuleruta – Sveio kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/9b42ea00-9f53-4794-92f6-7960b7440273.pdf", "tittel": "Skulerute 2027/2028 for grunnskulen i Sveio", "type": "pdf", "hentet": "2026-11-30"},
+        {"url": "https://www.sveio.kommune.no/artikkel/skulerute-for-20272028-er-ute-til-hoeyring", "tittel": "Skulerute for 2027/2028 er ute til høyring", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-19",
+      "siste_skoledag": "2028-06-23",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Haustferie i veke 41 (11.10.- 15.10.)"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Siste skuledag før jul tysdag 21. desember / Måndag 03. Januar Planleggingsdag / Første skuledag etter nyttår tysdag 4. januar"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Vinterferie veke 9 (28.02.-29.02.) / Vinterferie veke 9 (01.-03.03.)"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Påskeferie (10.04 - 17.04.)"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag"},
+        {"dato": "2028-01-03", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Fridag for skulane"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "16.–18. august 2027 førebuing til nytt skuleår. Den endelege ruta skil seg frå høyringsutkastet (utkastet hadde planleggingsdag 20.09.2027, siste skuledag før jul 22.12, oppstart 3.1 og siste skuledag 22.06.2028)."
+    },
+    {
+      "id": "bomlo-2026-27",
+      "navn": "Skuleruta 2026/2027 for grunnskulen i Bømlo",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Fastsett av kommunedirektøren etter Forskrift om skulerute for Bømlo-skulen (FOR-2025-02-10-992, § 3); publisert på kommunen si nettside",
+      "kilder": [
+        {"url": "https://www.bomlo.kommune.no/tenester/barnehage-og-skule/skuleruta-ferie-og-fridagar/", "tittel": "Skuleruta, ferie og fridagar – Bømlo kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2025-02-10-992", "tittel": "Forskrift om skulerute for Bømlo-skulen, Bømlo kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie : 05.-09.10."},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Juleferie : 21.12.-03.01."},
+        "vinterferie": {"fra": "2027-02-15", "til": "2027-02-19", "kildetekst": "Vinterferie : 15.02.-19.02."},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie : 22.03.-29.03."}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "fridag", "beskrivelse": "Fridag"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Fridag (planleggingsdag; Meling skule har vanleg skuledag denne dagen)"},
+        {"dato": "2027-04-12", "type": "fridag", "beskrivelse": "Fridag"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Fridag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Unntak: Meling skule har vanleg skuledag fredag 29.01.2027 og elevfri dag tysdag 13.04.2027 i staden (vedteke i SU). Vinterferie veke 7."
+    },
+    {
+      "id": "bomlo-2027-28",
+      "navn": "Skuleruta 2027/2028 for grunnskulen i Bømlo",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Fastsett av kommunedirektøren etter Forskrift om skulerute for Bømlo-skulen (FOR-2025-02-10-992, § 3); publisert på kommunen si nettside",
+      "kilder": [
+        {"url": "https://www.bomlo.kommune.no/tenester/barnehage-og-skule/skuleruta-ferie-og-fridagar/", "tittel": "Skuleruta, ferie og fridagar – Bømlo kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-19",
+      "siste_skoledag": "2028-06-23",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Haustferie : 11.10-15.10."},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Juleferie : 22.12.-02.01."},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Vinterferie : 28.02.-03.03."},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Påskeferie : 10.04.-17.04."}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "fridag", "beskrivelse": "Fridag"},
+        {"dato": "2028-01-28", "type": "fridag", "beskrivelse": "Fridag"},
+        {"dato": "2028-05-02", "type": "fridag", "beskrivelse": "Fridag"},
+        {"dato": "2028-05-26", "type": "fridag", "beskrivelse": "Fridag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Same datoar som Stord 2027/28 (Sunnhordland-samordning)."
+    },
+    {
+      "id": "fitjar-2026-27",
+      "navn": "Skulerute 2026/2027 for grunnskulen i Fitjar kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Fitjar kommune som skulerute 2026/2027; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.fitjar.kommune.no/tenester/barn-skule-og-familie/skulerute", "tittel": "Skulerute – Fitjar kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://www.fitjar.kommune.no/download/18.62111e3a1a0862e4ef31a80/1789109802334/Skulerute%20-%202026-2027.pdf", "tittel": "Skulerute 2026/2027 for grunnskulen i Fitjar kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie i veke 41 (05.10.- 09.10.)"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Siste skuledag før jul fredag 18. desember / Første skuledag etter nyttår måndag 4. januar"},
+        "vinterferie": {"fra": "2027-02-15", "til": "2027-02-19", "kildetekst": "Vinterferie 15.-19.februar"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie (22.03 - 29.03.)"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2027-01-29", "type": "fridag", "beskrivelse": "Elevfri"},
+        {"dato": "2027-04-12", "type": "fridag", "beskrivelse": "Elevfri dag"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Elevfri dag"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Elevfrie dagar / kommunale planleggingsdagar 10.–12. august 2026 før skulestart. Same datoar som Stord."
+    },
+    {
+      "id": "tysnes-2026-27",
+      "navn": "Skule/barnehagerute og feriedagar 2026-2027, Tysnes kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Fastsett av kommunedirektøren etter delegering i Forskrift om skule- og feriedagar, Tysnes kommune (FOR-2024-12-17-3451, § 4); publisert 04.02.2026",
+      "kilder": [
+        {"url": "https://www.tysnes.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage", "tittel": "Ferie og fridagar i skule og barnehage – Tysnes kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/e96476b0-fc78-41c5-afba-48a7f6dd86a6.pdf", "tittel": "Skule/barnehagerute og feriedagar 2026-2027 Tysnes kommune", "type": "pdf", "hentet": "2026-11-30"},
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2024-12-17-3451", "tittel": "Forskrift om skule- og feriedagar, Tysnes kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Måndag 5.- fredag 9.10: Haustferie i skulane."},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "Tysdag 22.12: Siste skuledag før jul. Juleferie frå og med 23.12. / Måndag 4.1: Planleggingsdag ... Tysdag 5.1: Første skuledag etter juleferie."},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Måndag 1.- fredag 5.3: Vinterferie i skulane."},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Måndag 22.-måndag 29.3: Påskeferie i skulane."}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag i skule og barnehage"},
+        {"dato": "2027-01-04", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag i skule og barnehage"},
+        {"dato": "2027-02-01", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag skule"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Planleggingsdag i barnehage, og elevfri dag i skule"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-12", "beskrivelse": "Skulane/SFO har planleggingsdagar"},
+        {"dato": "2026-08-13", "beskrivelse": "Skulane/SFO har planleggingsdagar"},
+        {"dato": "2026-08-14", "beskrivelse": "Skulane/SFO har planleggingsdagar"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-13", "beskrivelse": "Barnehagane har planleggingsdagar"},
+        {"dato": "2026-08-14", "beskrivelse": "Barnehagane har planleggingsdagar"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag i skule og barnehage"},
+        {"dato": "2027-01-04", "beskrivelse": "Planleggingsdag i skule og barnehage"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag i barnehage"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Vinterferie veke 9. Første skuledag etter jul er tysdag 5.1 (4.1 planleggingsdag)."
+    },
+    {
+      "id": "austevoll-2026-27",
+      "navn": "Ferie og fridagar for skuleåret 2026-2027, Austevoll kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Lokal forskrift vedteken i levekårsutvalet (dato ikkje oppgitt for 2026-27)",
+      "kilder": [
+        {"url": "https://www.austevoll.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage", "tittel": "Ferie og fridagar i skule og barnehage – Austevoll kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/3c5605f5-13dc-4fcf-8729-098390de3503.pdf", "tittel": "Ferie og fridagar for skuleåret 2026-2027, Austevoll kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie 5.- 9.oktober (gjeld ikkje SFO og barnehagar)"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "22. des siste skuledag før juleferie / 4. januar første skuledag etter juleferie"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Vinterferie 1.-5. mars (Gjeld ikkje SFO og barnehagar)"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie 22.-29.mars SFO stengt"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "7. mai fridag"},
+        {"dato": "2027-06-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage og skule"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-13", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-08-14", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2027-06-07", "beskrivelse": "Planleggingsdag barnehage og skule"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdagar skule 12.–14. august 2026 før skulestart. Usikkert: elevdagstabellen (mai 17, juni 14) stemmer ikkje med kalenderen; kalenderteksten «Planleggingsdag 7. juni barnehage og skule» er brukt. Planleggingsdagar kan flyttast etter vedtak i samarbeidsutvalet."
+    },
+    {
+      "id": "austevoll-2027-28",
+      "navn": "Skule- og barnehagerute 2027-2028, Austevoll kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": "2026-10-21",
+      "vedtak": "Vedteke i levekårsutvalet 21.10.2026",
+      "kilder": [
+        {"url": "https://www.austevoll.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage", "tittel": "Ferie og fridagar i skule og barnehage – Austevoll kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/8ac96cdd-f71f-46d1-bdbf-c41875cc650d_202611191513343717.pdf", "tittel": "Skule- og barnehagerute 2027-2028 Austevoll kommune (vedteken oktober 2026)", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-19",
+      "siste_skoledag": "2028-06-22",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Haustferie 11.10-15.10.oktober (gjeld ikkje SFO og barnehagar)"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Juleferie 22.12-31.12 / Oppstart etter juleferie 03.01"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Vinterferie 28.02-03.03 (Gjeld ikkje SFO og barnehagar)"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Påskeferie 10.04-17.04"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2028-05-26", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehage og skule"}
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {"dato": "2027-08-16", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2027-08-17", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2027-11-05", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2028-01-28", "beskrivelse": "Planleggingsdag barnehage og skule"},
+        {"dato": "2028-05-26", "beskrivelse": "Planleggingsdag barnehage og skule"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdagar skule 16.–18.08.2027 før skulestart."
+    },
+    {
+      "id": "samnanger-2026-27",
+      "navn": "Forskrift om barnehage- og skulerute 2026-2027, Samnanger kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": "2026-03-05",
+      "vedtak": "Vedteke av kommunestyret i Samnanger 05.03.2026",
+      "kilder": [
+        {"url": "https://www.samnanger.kommune.no/artikkel/ferie-heilagdager", "tittel": "Feriar, heilagdagar og utviklingsdagar – Samnanger kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/ae90409d-95f5-4e43-91a0-37c2d540decd.pdf", "tittel": "Forskrift om barnehage- og skulerute 2026-2027 vedteke 05.03.2026", "type": "pdf", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/adf474f2-84c8-4be9-81a7-fba04d8c1c84.pdf", "tittel": "Barnehage- og skulerute 2026-2027 vedteke 05.03.2026", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Måndag 5. – fredag 9. oktober Haustferie for skulane"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Måndag 21. - 31. desember Juleferie / Fredag 1. januar Offentleg høgtidsdag"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Måndag 1. – fredag 5. mars Vinterferie skule"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Måndag 22. – måndag 29. mars Påskeferie skule"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag. Elevfri, BHG og SFO stengd"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag. Elevfri, BHG og SFO stengd"},
+        {"dato": "2027-05-07", "type": "fridag", "beskrivelse": "Utviklingsdag bhg / elevfri dag skule"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-10", "beskrivelse": "Utviklingsdag skule. SFO stengd"},
+        {"dato": "2026-08-11", "beskrivelse": "Utviklingsdag skule. SFO stengd"},
+        {"dato": "2026-08-12", "beskrivelse": "Utviklingsdag skule. SFO stengd"},
+        {"dato": "2026-11-06", "beskrivelse": "Utviklingsdag. SFO stengd"},
+        {"dato": "2027-01-29", "beskrivelse": "Utviklingsdag. SFO stengd"},
+        {"dato": "2027-05-07", "beskrivelse": "SFO stengd"},
+        {"dato": "2027-06-18", "beskrivelse": "Utviklingsdag. SFO stengd"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-03", "beskrivelse": "Utviklingsdag barnehage"},
+        {"dato": "2026-11-06", "beskrivelse": "Utviklingsdag. BHG stengd"},
+        {"dato": "2027-01-29", "beskrivelse": "Utviklingsdag. BHG stengd"},
+        {"dato": "2027-05-07", "beskrivelse": "Utviklingsdag bhg"},
+        {"dato": "2027-06-18", "beskrivelse": "Utviklingsdag. BHG stengd"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Utviklingsdagar skule 10.–12.08.2026 før skulestart og fredag 18.06.2027 etter siste skuledag."
+    },
+    {
+      "id": "samnanger-2027-28",
+      "navn": "Framlegg til forskrift om skulerute for 2027-2028 i Samnanger kommune",
+      "skoleår": "2027-28",
+      "type": "kommune",
+      "status": "forslag",
+      "statusdato": null,
+      "vedtak": "Høyringsframlegg (høyringsfrist 30.11.2026, sak 2026/1176); skal handsamast i kommunestyret 10.12.2026",
+      "kilder": [
+        {"url": "https://www.samnanger.kommune.no/artikkel/hoeyring---sei-di-meining-om-framlegg-til-forskrift-om-skulerute-for-2027---2028-i-samnanger-kommune-med-oversikt-over-barnehage--og-sfo-rute", "tittel": "Høyring – framlegg til forskrift om skulerute for 2027/2028", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/c6b04c81-a26e-4c2b-af37-28dc8603c63d.pdf", "tittel": "Framlegg til forskrift om skulerute for 2027-2028 i Samnanger kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2027-08-19",
+      "siste_skoledag": "2028-06-22",
+      "ferier": {
+        "høstferie": {"fra": "2027-10-11", "til": "2027-10-15", "kildetekst": "Måndag 11.10 – fredag 15.10 Haustferie skule"},
+        "juleferie": {"fra": "2027-12-22", "til": "2027-12-31", "kildetekst": "Onsdag 22.12 - 31.12 Juleferie skule"},
+        "vinterferie": {"fra": "2028-02-28", "til": "2028-03-03", "kildetekst": "Måndag 28.02 – tysdag 29.02 Vinterferie skule / Onsdag 01.03 – fredag 03.03 Vinterferie skule"},
+        "påskeferie": {"fra": "2028-04-10", "til": "2028-04-17", "kildetekst": "Måndag 10.04 – måndag 17.04 Påskeferie skule"}
+      },
+      "andre_fridager": [
+        {"dato": "2027-11-05", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag. Elevfri, BHG og SFO stengd"},
+        {"dato": "2028-01-28", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag BHG og skule"},
+        {"dato": "2028-05-26", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag BHG og skule"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2027-08-16", "beskrivelse": "Utviklingsdag for skulen. SFO stengd"},
+        {"dato": "2027-08-17", "beskrivelse": "Utviklingsdag for skulen. SFO stengd"},
+        {"dato": "2027-08-18", "beskrivelse": "Utviklingsdag for skulen. SFO stengd"},
+        {"dato": "2027-11-05", "beskrivelse": "Utviklingsdag. SFO stengd"},
+        {"dato": "2028-01-28", "beskrivelse": "Utviklingsdag. SFO stengd"},
+        {"dato": "2028-05-26", "beskrivelse": "Utviklingsdag. SFO stengd"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2027-08-09", "beskrivelse": "Utviklingsdag BHG"},
+        {"dato": "2027-09-13", "beskrivelse": "Utviklingsdag BHG"},
+        {"dato": "2027-11-05", "beskrivelse": "Utviklingsdag. BHG stengd"},
+        {"dato": "2028-01-28", "beskrivelse": "Utviklingsdag BHG og skule"},
+        {"dato": "2028-05-26", "beskrivelse": "Utviklingsdag BHG og skule"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Høyringsutkast merka «UTKAST»; kan endrast før vedtak 10.12.2026. Utviklingsdagar skule 16.–18.08.2027 før skulestart."
+    },
+    {
+      "id": "vaksdal-2026-27",
+      "navn": "Barnehage- og skulerute 2026-2027, Vaksdal kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Vaksdal kommune som gjeldande barnehage- og skulerute; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.vaksdal.kommune.no/artikkel/feriar-heilagdagar-og-planleggingsdagar", "tittel": "Feriar, fridagar og utviklingsdagar – Vaksdal kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/a5e38cd3-febd-4a09-a310-54c8634ea4fa.pdf", "tittel": "Barnehage- og skulerute 2026-2027, Vaksdal kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie skulane 5. - 9. oktober"},
+        "juleferie": {"fra": "2026-12-23", "til": "2027-01-01", "kildetekst": "Siste skuledag før juleferien 22. des. / Første skule/SFO/bhg dag etter ferie er 4. jan."},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Vinterferie skule 01. - 05. mars"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie for skule og SFO 22 mars. - 29. mars"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-16", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag (elevane har fri)"},
+        {"dato": "2027-02-12", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag (elevane har fri)"},
+        {"dato": "2027-04-12", "type": "planleggingsdag", "beskrivelse": "Utviklingsdag (elevane har fri)"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Elevfri; barnehage/SFO stengt, utviklingsdag"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-14", "beskrivelse": "Barnehagen/SFO stengt, utviklingsdag"},
+        {"dato": "2026-11-16", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"},
+        {"dato": "2027-02-12", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"},
+        {"dato": "2027-04-12", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"},
+        {"dato": "2027-05-07", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-14", "beskrivelse": "Barnehagen/SFO stengt, utviklingsdag"},
+        {"dato": "2026-11-16", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"},
+        {"dato": "2027-02-12", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"},
+        {"dato": "2027-04-12", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"},
+        {"dato": "2027-05-07", "beskrivelse": "Barnehage/SFO stengt, utviklingsdag"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Utviklingsdagar skule 12.–14. august 2026 før skulestart. 7. mai er grøn (elevfri) i kalenderen og stemmer med skuledagstalet for mai (18)."
+    },
+    {
+      "id": "modalen-2026-27",
+      "navn": "Forskrift om skule- og feriedagar for elevane 2026-2027, Modalen kommune (framlegg)",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "forslag",
+      "statusdato": null,
+      "vedtak": "Kommunestyret vedtok 5.2.2026 å leggje ruta ut på høyring (frist 11.3.2026). Endeleg vedtak ikkje funne.",
+      "kilder": [
+        {"url": "https://www.modalen.kommune.no/artikkel/forskrift-om-skule--og-feriedagar-for-elevane-2026---2027-forskrifter-om-skulerute-er-no-ute-til-hoeyring-frist-for-aa-kome-med-innspel-er-sett-til-11mars", "tittel": "Forskrift om skule- og feriedagar for elevane 2026 - 2027 (høyring)", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/f81b5b87-25a1-4dfa-afee-46664ffe7450.pdf", "tittel": "Framlegg: Forskrift om skule- og feriedagar for elevane 2026-2027, Modalen kommune", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "5.- 9.- oktober: haustferie for skulane"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Juleferie (måndag 21. desember til og med torsdag 31. desember) / Fredag 1. januar: Fridag"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "1.-5. mars: Vinterferie for skulane"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.- 29. mars: Påskeferie skule"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehagar og skule (elevfri, SFO og barnehage stengt)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehagar og skule (elevfri, SFO og barnehage er stengt)"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehagar og skule (elevfri, SFO, skular og barnehagar stengt)"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag skule, sfo og barnehage (SFO stengt)"},
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag skule, sfo og barnehage (SFO stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag (SFO stengt)"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag (barnehage stengt)"},
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag (barnehage stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehagar og skule"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag barnehagar og skule"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehagar og skule"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Dokumentet er merka FRAMLEGG og heimelsdato står som «(dato)». Kommunen melde 12.08.2026 skulestart torsdag 13. august, som stemmer med framlegget, men vedtaket er ikkje stadfesta. Planleggingsdag skule 12.08 (SFO open) før skulestart."
+    },
+    {
+      "id": "alver-2026-27",
+      "navn": "Forskrift om skule- og feriedagar for skular og barnehagar 2026–2027, Alver kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-02-11",
+      "vedtak": "Fastsett av kommunedirektøren i Alver 20.01.2026 etter delegert mynde (FOR-2026-01-20-184), kunngjort 11.02.2026",
+      "kilder": [
+        {"url": "https://lovdata.no/dokument/LF/forskrift/2026-01-20-184", "tittel": "Forskrift om skule- og feriedagar for skuler og barnehagar 2026–2027, Alver kommune, Vestland", "type": "lovdata", "hentet": "2026-11-30"},
+        {"url": "https://www.alver.kommune.no/artikkel/skule--og-barnehageruta", "tittel": "Ferie og fri/planleggingsdagar – Alver kommune", "type": "nettside", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie skule Veke 41: 5.–9. oktober 2026"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Juleferie skule 21. desember–1. januar 2027"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Vinterferie skule Veke 9: 1.–5. mars 2027"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "Påskeferie skule 22. mars–29. mars 2027"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag – elevfri (felles for Region Nordhordland)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag – elevfri"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag – elevfri"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-10", "beskrivelse": "Stengt SFO"},
+        {"dato": "2026-08-11", "beskrivelse": "Stengt SFO"},
+        {"dato": "2026-11-06", "beskrivelse": "Stengt SFO"},
+        {"dato": "2027-01-29", "beskrivelse": "Stengt SFO"},
+        {"dato": "2027-05-07", "beskrivelse": "Stengt SFO"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehage"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag barnehage (felles for Region Nordhordland)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehage"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": null,
+      "merknad": "Planleggingsdagar skule 10.–12.08.2026 før skulestart (SFO open 12.08). Skular kan søkje kommunedirektøren om å flytte felles elevfrie dagar (frist 1.6.2026)."
+    },
+    {
+      "id": "austrheim-2026-27",
+      "navn": "Ferie og fridagar for barnehage- og skuleåret 2026-2027, Austrheim kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "«Fastsett av Austrheim kommunestyre (30. oktober)» – årstal ikkje oppgitt (truleg 2025)",
+      "kilder": [
+        {"url": "https://www.austrheim.kommune.no/artikkel/feriar-heilagdagar-og-planleggingsdagar", "tittel": "Feriar, heilagdagar og planleggingsdagar – Austrheim kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/4f36bbf3-d742-41c5-a9f7-7d2661ac6a25.pdf", "tittel": "Ferie og fridagar for barnehage- og skuleåret 2026 - 2027", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "5.- 9.- oktober: Haustferie for skulane"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Juleferie (måndag 21. desember til og med torsdag 31. desember) / Fredag 1. januar: Fridag"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "1.-5. mars: Vinterferie for skulane"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.- 29. mars: Påskeferie skule"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehagar og skule (elevfri, SFO og barnehage stengt)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehagar og skule (Elevfri, SFO og barnehage er stengt)"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag barnehagar og skule (Elevfri. SFO, skular og barnehagar stengt.)"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag (SFO stengt)"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag barnehagar og skule"},
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag barnehagar og skule"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehagar og skule"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag barnehagar og skule"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehagar og skule"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdagar skule 10.–12.08.2026 før skulestart (10.08 SFO og barnehagar opne)."
+    },
+    {
+      "id": "fedje-2026-27",
+      "navn": "Ferie og fridagar for barnehage- og skulerute 2026-2027, Fedje kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Fedje kommune som gjeldande skule- og barnehagerute; vedtaksorgan/dato ikkje oppgitt",
+      "kilder": [
+        {"url": "https://www.fedje.kommune.no/artikkel/ferie-og-fridagar-i-barnehagen", "tittel": "Ferie og fridagar i skule og barnehage – Fedje kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/d9c905bd-e393-456a-9f25-0ba7400b77da.pdf", "tittel": "Ferie og fridagar for barnehage- og skulerute 2026-2027", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Haustferie 05.10-9.10 (barnehage og SFO er ope)"},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "21.12-31.12 Juleferie / Fredag 01.01 Fridag / Måndag 04.01 Første skuledag etter nyttår"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Vinterferie 1-.5.mars (barnehage og SFO ope)"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.03-29.03 Påskeferie"}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (elevfri, SFO og barnehage stengt)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (Elevfri, SFO og barnehage stengd)"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag (elevfri, SFO og barnehage stengt)"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag (SFO og barnehage stengt)"},
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag skule og SFO (barnehage ope)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag (SFO stengd)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag (SFO stengt)"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag (barnehage stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag (barnehage stengt)"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag (barnehage stengd)"},
+        {"dato": "2027-03-08", "beskrivelse": "Planleggingsdag barnehage (skule og SFO er ope)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag (barnehage stengt)"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdagar skule 10.–12.08.2026 før skulestart."
+    },
+    {
+      "id": "masfjorden-2026-27",
+      "navn": "Forskrift om ferie og fridagar for barnehage- og skuleåret 2026-2027 for Masfjorden kommune",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": "2025-12-11",
+      "vedtak": "Fastsett av kommunestyret 11.12.2025; Lovdata-kunngjering ikkje funnen",
+      "kilder": [
+        {"url": "https://www.masfjorden.kommune.no/artikkel/skuleruta", "tittel": "Barnehage- og skuleruta – Masfjorden kommune", "type": "nettside", "hentet": "2026-11-30"},
+        {"url": "https://aimblob.blob.core.windows.net/aimfiles/3effcafc-b921-470a-b25b-d6f0a70fe200.pdf", "tittel": "Barnehage- og skuleruta 26/27", "type": "pdf", "hentet": "2026-11-30"}
+      ],
+      "skolestart": "2026-08-13",
+      "siste_skoledag": "2027-06-17",
+      "ferier": {
+        "høstferie": {"fra": "2026-10-05", "til": "2026-10-09", "kildetekst": "Veke 41: 5. oktober-9. oktober Haustferie for skulane."},
+        "juleferie": {"fra": "2026-12-21", "til": "2027-01-01", "kildetekst": "Juleferie frå og med måndag 21. desember til og med torsdag 31. desember. / Fredag 1. januar: Fridag"},
+        "vinterferie": {"fra": "2027-03-01", "til": "2027-03-05", "kildetekst": "Veke 9: 1.-5. mars Vinterferie for skulane"},
+        "påskeferie": {"fra": "2027-03-22", "til": "2027-03-29", "kildetekst": "22.- 29. mars: Påskeferie for skulane."}
+      },
+      "andre_fridager": [
+        {"dato": "2026-11-06", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag for barnehagar, skular og SFO (elevfri)"},
+        {"dato": "2027-01-29", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag for barnhagane, skulane og SFO (elevfri)"},
+        {"dato": "2027-05-07", "type": "planleggingsdag", "beskrivelse": "Planleggingsdag for barnhagar, skular og SFO (Elevfri)"}
+      ],
+      "planleggingsdager_sfo": [
+        {"dato": "2026-08-10", "beskrivelse": "Planleggingsdag skule og SFO"},
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag barnehagar, skule og SFO (SFO stengt)"},
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag barnehagar, skule og SFO (SFO stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag (SFO stengt)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag (SFO stengt)"}
+      ],
+      "planleggingsdager_barnehage": [
+        {"dato": "2026-08-11", "beskrivelse": "Planleggingsdag barnehagar (stengt)"},
+        {"dato": "2026-08-12", "beskrivelse": "Planleggingsdag barnehagar (stengt)"},
+        {"dato": "2026-11-06", "beskrivelse": "Planleggingsdag barnehagar (stengt)"},
+        {"dato": "2027-01-29", "beskrivelse": "Planleggingsdag barnehagar (stengt)"},
+        {"dato": "2027-05-07", "beskrivelse": "Planleggingsdag barnehagar (stengt)"}
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Planleggingsdagar skule 10.–12.08.2026 før skulestart (barnehagar opne 10.08)."
+    }
+  ],
+  "kommuner": [
+    {
+      "kommunenummer": "4601", "navn": "Bergen",
+      "kilde_kommune": "https://www.bergen.kommune.no/omkommunen/avdelinger/etat-for-skole/ferie-og-fridager",
+      "2026-27": {"rute": "bergen-2026-27", "status": "vedtatt", "kilde": "https://www.bergen.kommune.no/omkommunen/avdelinger/etat-for-skole/ferie-og-fridager", "merknad": "Veiledende rute; hver skole har egen rute og kan ha andre planleggingsdager."},
+      "2027-28": {"rute": "bergen-2027-28", "status": "vedtatt", "kilde": "https://www.bergen.kommune.no/omkommunen/avdelinger/etat-for-skole/ferie-og-fridager", "merknad": "Veiledende rute; skolenes egne ruter klare 1.2.2027."}
+    },
+    {
+      "kommunenummer": "4611", "navn": "Etne",
+      "kilde_kommune": "https://www.etne.kommune.no/barn-og-unge/skule/skuleruta/",
+      "2026-27": {"rute": "etne-2026-27", "status": "vedtatt", "kilde": "https://www.etne.kommune.no/barn-og-unge/skule/skuleruta/skuleruta-2026-2027/", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": "etne-2027-28", "status": "vedtatt", "kilde": "https://www.etne.kommune.no/barn-og-unge/skule/skuleruta/skuleruta-2027-2028/", "merknad": "Publisert av kommunen 27.05.2026; vedtak ikkje oppgitt."}
+    },
+    {
+      "kommunenummer": "4612", "navn": "Sveio",
+      "kilde_kommune": "https://www.sveio.kommune.no/artikkel/skuleruta-1729230567030",
+      "2026-27": {"rute": "sveio-2026-27", "status": "vedtatt", "kilde": "https://www.sveio.kommune.no/artikkel/skuleruta-1729230567030", "merknad": "Publisert av kommunen."},
+      "2027-28": {"rute": "sveio-2027-28", "status": "vedtatt", "kilde": "https://www.sveio.kommune.no/artikkel/skuleruta-1729230567030", "merknad": "Publisert etter høyring (frist 1.2.2026); vedtaksdato ikkje oppgitt."}
+    },
+    {
+      "kommunenummer": "4613", "navn": "Bømlo",
+      "kilde_kommune": "https://www.bomlo.kommune.no/tenester/barnehage-og-skule/skuleruta-ferie-og-fridagar/",
+      "2026-27": {"rute": "bomlo-2026-27", "status": "vedtatt", "kilde": "https://www.bomlo.kommune.no/tenester/barnehage-og-skule/skuleruta-ferie-og-fridagar/", "merknad": "Fastsett av kommunedirektøren etter rammeforskrift FOR-2025-02-10-992. Unntak for Meling skule (29.1/13.4)."},
+      "2027-28": {"rute": "bomlo-2027-28", "status": "vedtatt", "kilde": "https://www.bomlo.kommune.no/tenester/barnehage-og-skule/skuleruta-ferie-og-fridagar/", "merknad": "Fastsett av kommunedirektøren etter rammeforskrift."}
+    },
+    {
+      "kommunenummer": "4614", "navn": "Stord",
+      "kilde_kommune": "https://www.stord.kommune.no/tenester/barnehage-skule-og-familie/skule-og-utdanning/skuleruta",
+      "2026-27": {"rute": "stord-2026-27", "status": "kunngjort", "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-06-30-1390", "merknad": ""},
+      "2027-28": {"rute": "stord-2027-28", "status": "vedtatt", "kilde": "https://stord.kommune.no/download/18.7a75d0c31a1a177426e13e0/1793974824423/Forskrift%20om%20skule-%20og%20feriedagar%202027-2028,%20Stord%20kommune.pdf", "merknad": "Fastsett av kommunedirektøren 12.06.2026; Lovdata ikkje stadfesta."}
+    },
+    {
+      "kommunenummer": "4615", "navn": "Fitjar",
+      "kilde_kommune": "https://www.fitjar.kommune.no/tenester/barn-skule-og-familie/skulerute",
+      "2026-27": {"rute": "fitjar-2026-27", "status": "vedtatt", "kilde": "https://www.fitjar.kommune.no/tenester/barn-skule-og-familie/skulerute", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Kommunen har berre publisert 2026/27. Nabokommunane Stord og Bømlo har identisk 2027/28-rute, men det er ikkje stadfesta for Fitjar."}
+    },
+    {
+      "kommunenummer": "4616", "navn": "Tysnes",
+      "kilde_kommune": "https://www.tysnes.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage",
+      "2026-27": {"rute": "tysnes-2026-27", "status": "vedtatt", "kilde": "https://www.tysnes.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage", "merknad": "Fastsett av kommunedirektøren etter delegering i FOR-2024-12-17-3451."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert på kommunen si side."}
+    },
+    {
+      "kommunenummer": "4617", "navn": "Kvinnherad",
+      "kilde_kommune": "https://www.kvinnherad.kommune.no/tenester/barnehage-og-skule/grunnskule/skulerute",
+      "2026-27": {"rute": "kvinnherad-2026-27", "status": "vedtatt", "kilde": "https://www.kvinnherad.kommune.no/tenester/barnehage-og-skule/grunnskule/skulerute", "merknad": "Sida viser til forskrift i Lovdata, men lenkja er ikkje funnen; status sett til vedtatt."},
+      "2027-28": {"rute": "kvinnherad-2027-28", "status": "vedtatt", "kilde": "https://www.kvinnherad.kommune.no/tenester/barnehage-og-skule/grunnskule/skulerute", "merknad": "Publisert av kommunen."}
+    },
+    {
+      "kommunenummer": "4618", "navn": "Ullensvang",
+      "kilde_kommune": "https://ullensvang.kommune.no/tenester/oppvekst-og-utdanning/skule/skule-og-feriedagar/",
+      "2026-27": {"rute": "ullensvang-2026-27", "status": "kunngjort", "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-10-20-2077", "merknad": ""},
+      "2027-28": {"rute": "ullensvang-2027-28", "status": "vedtatt", "kilde": "https://ullensvang.kommune.no/_f/p1/i998e69da-43d4-4e1e-9a12-8a2ef3325d78/forskrift_om_skule_og_feriedagar_2027_2028_1875842_1_a_2789945.pdf", "merknad": "Kommunestyret 11.11.2026."}
+    },
+    {
+      "kommunenummer": "4619", "navn": "Eidfjord",
+      "kilde_kommune": "https://www.eidfjord.kommune.no/tenester/oppvekst-og-utdanning/skuleruta-ferie-og-fridagar/",
+      "2026-27": {"rute": "eidfjord-2026-27", "status": "kunngjort", "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-02-02-153", "merknad": "Inkonsekvens om 4.1.2027 i forskrifta – sjå merknad på ruta."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert. Trulig regionale planleggingsdagar felles med Hardanger og Voss kompetanseregion (jf. Kvam og Ullensvang), men ikkje stadfesta."}
+    },
+    {
+      "kommunenummer": "4620", "navn": "Ulvik",
+      "kilde_kommune": "https://www.ulvik.kommune.no/tenester/oppvekst/skule-og-barnehagerute/",
+      "2026-27": {"rute": "ulvik-2026-27", "status": "vedtatt", "kilde": "https://www.ulvik.kommune.no/tenester/oppvekst/skule-og-barnehagerute/", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert."}
+    },
+    {
+      "kommunenummer": "4621", "navn": "Voss",
+      "kilde_kommune": "https://voss.herad.no/tenester/barn-og-familie/vossaskulen/barnehage-og-skuleruta/",
+      "2026-27": {"rute": "voss-2026-27", "status": "vedtatt", "kilde": "https://voss.herad.no/tenester/barn-og-familie/vossaskulen/barnehage-og-skuleruta/", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Berre 2025/26 og 2026/27 er publiserte."}
+    },
+    {
+      "kommunenummer": "4622", "navn": "Kvam",
+      "kilde_kommune": "https://www.kvam.no/tenester/barn-ungdom-og-familie/skule/skulerute/",
+      "2026-27": {"rute": "kvam-2026-27", "status": "vedtatt", "kilde": "https://www.kvam.no/tenester/barn-ungdom-og-familie/skule/skulerute/", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": "kvam-2027-28", "status": "vedtatt", "kilde": "https://www.kvam.no/tenester/barn-ungdom-og-familie/skule/skulerute/", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."}
+    },
+    {
+      "kommunenummer": "4623", "navn": "Samnanger",
+      "kilde_kommune": "https://www.samnanger.kommune.no/artikkel/ferie-heilagdager",
+      "2026-27": {"rute": "samnanger-2026-27", "status": "vedtatt", "kilde": "https://aimblob.blob.core.windows.net/aimfiles/ae90409d-95f5-4e43-91a0-37c2d540decd.pdf", "merknad": "Kommunestyret 05.03.2026."},
+      "2027-28": {"rute": "samnanger-2027-28", "status": "forslag", "kilde": "https://www.samnanger.kommune.no/artikkel/hoeyring---sei-di-meining-om-framlegg-til-forskrift-om-skulerute-for-2027---2028-i-samnanger-kommune-med-oversikt-over-barnehage--og-sfo-rute", "merknad": "Høyring til 30.11.2026; kommunestyret 10.12.2026."}
+    },
+    {
+      "kommunenummer": "4624", "navn": "Bjørnafjorden",
+      "kilde_kommune": "https://bjornafjorden.kommune.no/",
+      "2026-27": {"rute": "bjornafjorden-2026-27", "status": "vedtatt", "kilde": "https://bjornafjorden.kommune.no/_f/p1/i7c1f8e93-a641-47d8-93cc-4441a72a7208/vedtatt-forskrift-om-barnehage-og-skulerute-2026-2027-bjornafjorden-kommune.pdf", "merknad": "Kommunestyret 19.02.2026."},
+      "2027-28": {"rute": "bjornafjorden-2027-28", "status": "forslag", "kilde": "https://bjornafjorden.kommune.no/_f/p1/idd9ac4b7-569d-47fb-b4eb-0749e13549d6/framlegg-til-forskrift-om-barnehage-og-skulerute-2027-2028-bjornafjorden-kommune1.pdf", "merknad": "Framlegg planlagt vedteke 17.09.2026; vedtak ikkje stadfesta."}
+    },
+    {
+      "kommunenummer": "4625", "navn": "Austevoll",
+      "kilde_kommune": "https://www.austevoll.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage",
+      "2026-27": {"rute": "austevoll-2026-27", "status": "vedtatt", "kilde": "https://www.austevoll.kommune.no/artikkel/ferie-og-fridagar-i-skule-og-barnehage", "merknad": "Lokal forskrift vedteken i levekårsutvalet."},
+      "2027-28": {"rute": "austevoll-2027-28", "status": "vedtatt", "kilde": "https://aimblob.blob.core.windows.net/aimfiles/8ac96cdd-f71f-46d1-bdbf-c41875cc650d_202611191513343717.pdf", "merknad": "Levekårsutvalet 21.10.2026."}
+    },
+    {
+      "kommunenummer": "4626", "navn": "Øygarden",
+      "kilde_kommune": "https://www.oygarden.kommune.no/tjenester/skule-og-sfo/skule/ferie-og-fridagar/ferie-og-fridagar-i-skulen/",
+      "2026-27": {"rute": "oygarden-2026-27", "status": "vedtatt", "kilde": "https://www.oygarden.kommune.no/tjenester/skule-og-sfo/skule/ferie-og-fridagar/ferie-og-fridagar-i-skulen/", "merknad": "Vinterferie veke 9 (1.–5.3.2027) stadfesta."},
+      "2027-28": {"rute": "oygarden-2027-28", "status": "vedtatt", "kilde": "https://www.oygarden.kommune.no/tjenester/skule-og-sfo/skule/ferie-og-fridagar/ferie-og-fridagar-i-skulen/", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."}
+    },
+    {
+      "kommunenummer": "4627", "navn": "Askøy",
+      "kilde_kommune": "https://www.askoy.kommune.no/tjenester/skole-og-sfo/skolerutene",
+      "2026-27": {"rute": "askoy-2026-27", "status": "kunngjort", "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-09-24-3024", "merknad": ""},
+      "2027-28": {"rute": "askoy-2027-28", "status": "vedtatt", "kilde": "https://www.askoy.kommune.no/tjenester/skole-og-sfo/skolerutene", "merknad": "Publisert av kommunen; Lovdata ikkje funnen."}
+    },
+    {
+      "kommunenummer": "4628", "navn": "Vaksdal",
+      "kilde_kommune": "https://www.vaksdal.kommune.no/artikkel/feriar-heilagdagar-og-planleggingsdagar",
+      "2026-27": {"rute": "vaksdal-2026-27", "status": "vedtatt", "kilde": "https://www.vaksdal.kommune.no/artikkel/feriar-heilagdagar-og-planleggingsdagar", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert."}
+    },
+    {
+      "kommunenummer": "4629", "navn": "Modalen",
+      "kilde_kommune": "https://www.modalen.kommune.no/artikkel/forskrift-om-skule--og-feriedagar-for-elevane-2026---2027-forskrifter-om-skulerute-er-no-ute-til-hoeyring-frist-for-aa-kome-med-innspel-er-sett-til-11mars",
+      "2026-27": {"rute": "modalen-2026-27", "status": "forslag", "kilde": "https://www.modalen.kommune.no/artikkel/forskrift-om-skule--og-feriedagar-for-elevane-2026---2027-forskrifter-om-skulerute-er-no-ute-til-hoeyring-frist-for-aa-kome-med-innspel-er-sett-til-11mars", "merknad": "Berre høyringsframlegget er funne; endeleg vedtak ikkje stadfesta (skulestart 13.8 stemmer)."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": ""}
+    },
+    {
+      "kommunenummer": "4630", "navn": "Osterøy",
+      "kilde_kommune": "https://www.osteroy.kommune.no/",
+      "2026-27": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Fann ingen skulerute på kommunen si nettside (sitemap og skule-/SFO-sider sjekka) eller i søk. Nordhordland-kommunane (Alver, Austrheim, Fedje, Masfjorden, Modalen) har felles mønster (skulestart 13.8, vinterferie veke 9, elevfrie 6.11/29.1/7.5), men det er ikkje stadfesta for Osterøy."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": ""}
+    },
+    {
+      "kommunenummer": "4631", "navn": "Alver",
+      "kilde_kommune": "https://www.alver.kommune.no/artikkel/skule--og-barnehageruta",
+      "2026-27": {"rute": "alver-2026-27", "status": "kunngjort", "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-01-20-184", "merknad": ""},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert."}
+    },
+    {
+      "kommunenummer": "4632", "navn": "Austrheim",
+      "kilde_kommune": "https://www.austrheim.kommune.no/artikkel/feriar-heilagdagar-og-planleggingsdagar",
+      "2026-27": {"rute": "austrheim-2026-27", "status": "vedtatt", "kilde": "https://aimblob.blob.core.windows.net/aimfiles/4f36bbf3-d742-41c5-a9f7-7d2661ac6a25.pdf", "merknad": "Fastsett av kommunestyret «(30. oktober)», årstal ikkje oppgitt."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert."}
+    },
+    {
+      "kommunenummer": "4633", "navn": "Fedje",
+      "kilde_kommune": "https://www.fedje.kommune.no/artikkel/ferie-og-fridagar-i-barnehagen",
+      "2026-27": {"rute": "fedje-2026-27", "status": "vedtatt", "kilde": "https://www.fedje.kommune.no/artikkel/ferie-og-fridagar-i-barnehagen", "merknad": "Publisert av kommunen; vedtak ikkje oppgitt."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert."}
+    },
+    {
+      "kommunenummer": "4634", "navn": "Masfjorden",
+      "kilde_kommune": "https://www.masfjorden.kommune.no/artikkel/skuleruta",
+      "2026-27": {"rute": "masfjorden-2026-27", "status": "vedtatt", "kilde": "https://aimblob.blob.core.windows.net/aimfiles/3effcafc-b921-470a-b25b-d6f0a70fe200.pdf", "merknad": "Kommunestyret 11.12.2025."},
+      "2027-28": {"rute": null, "status": "ikke_funnet", "kilde": null, "merknad": "Ikkje publisert."}
+    }
+  ],
+  "notater": "Det finst inga felles vedteken skulerute for heile Hordaland/Vestland for grunnskulen. Vestland fylkeskommune sitt dokument «Framlegg til rettleiande skulerute 2026/27» gjeld dei vidaregåande skulane (som følgjer vertskommunen) og er ikkje brukt som rute. Kvar kommune har eiga rute, men det er tydelege regionale mønster: (1) Bergen/Øygarden/Askøy/Samnanger/Austevoll og Nordhordland (Alver, Austrheim, Fedje, Masfjorden, Modalen): vinterferie veke 9, felles elevfrie 6.11.2026 og 29.1.2027 (Region Nordhordland felles planleggingsdag 6.11); Bjørnafjorden og Vaksdal har òg vinterferie veke 9, men eigne elevfrie dagar; (2) Sunnhordland (Stord, Fitjar, Bømlo, Sveio, Etne): vinterferie veke 7 i 2026/27, felles elevfri januar-dag via Forum for oppvekst i Sunnhordland; (3) Hardanger og Voss kompetanseregion (Voss, Kvam, Ulvik, Eidfjord, Ullensvang): regionale planleggingsdagar, vinterferie veke 8 i Voss/Ulvik/Eidfjord og veke 9 i Kvam/Ullensvang; Kvinnherad veke 8. Tipset om Øygarden veke 9 i 2027 er stadfesta. Lovdata-søk var blokkert (HTTP 405), men enkeltdokument på Lovdata kunne hentast; status «kunngjort» er berre sett der kommunen sjølv lenkjer til Lovdata-dokumentet. Mange kommunar i Nordhordland/Bergensområdet brukar Prokom AIM-sider som må lesast frå innebygd JSON. Usikre punkt: Osterøy fann eg ikkje; Modalen 2026/27 er berre høyringsframlegg; Eidfjord-forskrifta er sjølvmotseiande om 4.1.2027; Austevoll 2026/27 har avvik mellom kalender og dagtal (7.6.2027); Bergen er «veiledende» med planleggingsdagar per skule. Planleggingsdagar før skulestart/etter siste skuledag er berre nemnde i merknad, ikkje i andre_fridager."
+}

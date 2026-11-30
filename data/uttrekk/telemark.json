@@ -1,0 +1,1538 @@
+{
+  "gruppe": "telemark",
+  "rolle": "uttrekk",
+  "dato": "2026-11-30",
+  "ruter": [
+    {
+      "id": "telemark-felles-2026-27",
+      "navn": "Felles skolerute 2026/2027 for Telemark (kommunene og Telemark fylkeskommune)",
+      "skoleår": "2026-27",
+      "type": "regional",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert som «Fastsatt skolerute 2026-2027 for Telemark – Felles skolerute for kommunene i Telemark og Telemark fylkeskommune». Vedtaksorgan og dato står ikke i dokumentet.",
+      "kilder": [
+        {
+          "url": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/fastsatt-skolerute-2026-2027-for-telemark/",
+          "tittel": "Fastsatt skolerute 2026-2027 for Telemark (PDF publisert av Kragerø kommune)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.telemarkfylke.no/no/skoler/bamble-vgs/meny/elev-ved-bamble-vgs/skolerute/",
+          "tittel": "Skoleåret – Bamble vgs (Telemark fylkeskommune), skoleruta 2026/2027",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.telemarkfylke.no/globalassets/skoler/notodden-vgs/dokumenter/skoleruter/skolerute-2026_27.pdf",
+          "tittel": "Skolerute 2026-2027 – Notodden vgs (Telemark fylkeskommune)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag før jul: fredag 18. desember / Første skoledag etter nyttår: tirsdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri: 6. mai og 7. mai (7. mai er fridag, 6. mai er Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Ruta fastsetter ikke planleggingsdager; de settes av kommunene/skolene. Mandag 4.1.2027 er ikke skoledag (første skoledag er tirsdag 5.1.), og mange kommuner bruker den som planleggingsdag. En tidligere versjon av ruta (Notodden vgs, eldre PDF og Drangedals forskrift fra mars 2025) hadde «uke 8» med datoene 15.–19. februar; fastsatt versjon har 22.–26. februar (uke 8)."
+    },
+    {
+      "id": "telemark-felles-2027-28",
+      "navn": "Felles skolerute 2027/2028 for Telemark (kommunene og Telemark fylkeskommune)",
+      "skoleår": "2027-28",
+      "type": "regional",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "PDF-en har undertittel «Felles skolerute til avklaring mellom kommunene i Telemark og Telemark fylkeskommunen», men Kragerø kommune publiserer den som «Fastsatt skolerute 2027-2028 for Telemark», og fylkeskommunen viser den uten forbehold på vgs-sidene. Skien har kunngjort identiske datoer i Lovdata (FOR-2026-03-05-1756). Vedtaksorgan og dato ikke oppgitt.",
+      "kilder": [
+        {
+          "url": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/fastsatt-skolerute-2027-2028-for-telemark/",
+          "tittel": "Fastsatt skolerute 2027-2028 for Telemark (PDF publisert av Kragerø kommune)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.telemarkfylke.no/no/skoler/bamble-vgs/meny/elev-ved-bamble-vgs/skolerute/",
+          "tittel": "Skoleåret – Bamble vgs (Telemark fylkeskommune), 2027/2028",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2027-08-18",
+      "siste_skoledag": "2028-06-21",
+      "ferier": {
+        "høstferie": {
+          "fra": "2027-10-11",
+          "til": "2027-10-15",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 11. oktober t.o.m. fredag 15. oktober)"
+        },
+        "juleferie": {
+          "fra": "2027-12-23",
+          "til": "2028-01-05",
+          "kildetekst": "Siste skoledag før jul: onsdag 22. desember / Fri mandag 3., tirsdag 4. januar og onsdag 5. januar / Først skoledag etter nyttår: Torsdag 6. januar"
+        },
+        "vinterferie": {
+          "fra": "2028-02-21",
+          "til": "2028-02-25",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 21. februar t.o.m. fredag 25. februar)"
+        },
+        "påskeferie": {
+          "fra": "2028-04-10",
+          "til": "2028-04-17",
+          "kildetekst": "Påskeferie f.o.m mandag 10. april t.o.m. mandag 17. april"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2028-05-26",
+          "type": "fridag",
+          "beskrivelse": "For grunnskolen og kommunene: Fri fredag 26. mai (vgs har skoledag/eksamen)"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Datoene gjelder grunnskolen. For videregående er siste skoledag tirsdag 20.6.2028 og 26.5.2028 er skoledag. Skolestart onsdag 18.8.2027. Planleggingsdager er ikke fastsatt i ruta."
+    },
+    {
+      "id": "porsgrunn-2026-27",
+      "navn": "Felles skolerute for Porsgrunn 2026/27",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Porsgrunn kommune som felles skolerute for 2026-2027 (sist oppdatert 13.10.2026). Vedtak ikke oppgitt.",
+      "kilder": [
+        {
+          "url": "https://www.porsgrunn.kommune.no/skole-og-barnehage/skolerute-og-aapningstider/",
+          "tittel": "Skolerute og åpningstider – Porsgrunn kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag før jul: fredag 18. desember / Første skoledag etter nyttår: tirsdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": true,
+      "skoledager": 190,
+      "merknad": "Samme datoer som felles Telemark-rute 2026/27. Hver skole har egen lokal skolerute med egne planleggingsdager for skole og SFO. Avvik på enkeltskoler: Grønli skole oppgir første skoledag etter nyttår mandag 4. januar og planleggingsdag skole 31. mai 2027."
+    },
+    {
+      "id": "bamble-2026-27",
+      "navn": "Skolerute 2026-2027 for Bamble",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Bamble kommune som gjeldende skolerute («Felles skolerute for kommunene og de videregående skolene i Telemark»). Ingen 2026-27-forskrift funnet i Lovdata.",
+      "kilder": [
+        {
+          "url": "https://www.bamble.kommune.no/barnehage-og-skole/skole/skolerute/",
+          "tittel": "Skolerute – Bamble kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag før jul: fredag 18. desember / Første skoledag etter nyttår: tirsdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdager for SFO 12.08.26–14.08.26"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdager for SFO 12.08.26–14.08.26"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdager for SFO 12.08.26–14.08.26"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag for skole og SFO 04.01.27"
+        }
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": true,
+      "skoledager": 190,
+      "merknad": "Bygger på felles Telemark-rute 2026/27 (samme datoer). Planleggingsdager skole: 11.–14.8.2026 (før skolestart) og 4.1.2027 (i juleferien). I tillegg «1 planleggingsdag på flyt for skole og ev. SFO» – dato ikke oppgitt, settes trolig per skole."
+    },
+    {
+      "id": "kragero-2026-27",
+      "navn": "Ferie og fridager skole, SFO og barnehage 2026-2027 – Kragerø",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Kragerø kommune sammen med «Fastsatt skolerute 2026-2027 for Telemark». Vedtak ikke oppgitt.",
+      "kilder": [
+        {
+          "url": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/skolerute-ferie-og-fridager-i-sfo-og-barnehage-2026-2027/",
+          "tittel": "Skolerute, ferie og fridager i SFO og barnehage 2026-2027 (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/fastsatt-skolerute-2026-2027-for-telemark/",
+          "tittel": "Fastsatt skolerute 2026-2027 for Telemark (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Juleferie Mandag 21. – torsdag 31. / Plan.dag Mandag 4. (januar)"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-10",
+          "beskrivelse": "Plan.dag SFO august"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Plan.dag SFO august"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Plan.dag SFO august"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Plan.dag SFO"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Plan.dag SFO"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Plan.dag barnehage august"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Plan.dag barnehage august"
+        },
+        {
+          "dato": "2026-11-13",
+          "beskrivelse": "Plan.dag barnehage"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Plan.dag barnehage"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Plan.dag barnehage"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Bygger på felles Telemark-rute 2026/27 (samme skoledatoer). Planleggingsdager skole 10.–14.8.2026 og 4.1.2027 (begge elevfrie, utenom skoleåret/juleferien). SFO har påskeferie fra onsdag 24.3. kl. 12."
+    },
+    {
+      "id": "drangedal-2026-27",
+      "navn": "Skolerute for Drangedal kommune 2026/2027",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "uklart",
+      "statusdato": "2025-03-13",
+      "vedtak": "Drangedal kommunestyre 13.3.2025 vedtok forskrift om skolerute 2025-26 og 2026-27 (FOR-2025-03-13-972). Kommunens nettside viser en annen 2026/27-versjon (se merknad).",
+      "kilder": [
+        {
+          "url": "https://www.drangedal.kommune.no/globalassets/skole-og-barnehage/skoleruta/skolerute-for-drangedal-kommune-2026-2027.pdf",
+          "tittel": "Skolerute for Drangedal kommune 2026/2027 (PDF på kommunens nettside)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2025-03-13-972",
+          "tittel": "Forskrift om skolerute for skoleårene 2025-2026 og 2026-2027, Drangedal kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.drangedal.kommune.no/globalassets/skole-og-barnehage/barnehage/barnehagerute-2026-2027.pdf",
+          "tittel": "Barnehagerute 2026-2027 – Drangedal",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag før jul: fredag 18. desember / Første skoledag etter nyttår: tirsdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdager for de ansatte, barnehagene stengt"
+        },
+        {
+          "dato": "2026-08-17",
+          "beskrivelse": "Planleggingsdager for de ansatte, barnehagene stengt"
+        },
+        {
+          "dato": "2026-11-13",
+          "beskrivelse": "Planleggingsdag, barnehagene stengt"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag for de ansatte, barnehagene stengt"
+        },
+        {
+          "dato": "2027-01-05",
+          "beskrivelse": "Planleggingsdag for de ansatte, barnehagene stengt"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "MOTSTRID: Datoene her er fra PDF-en på kommunens nettside (lik fastsatt felles Telemark-rute: første skoledag etter nyttår tirsdag 5.1., vinterferie 22.–26.2.). Den kunngjorte forskriften i Lovdata (FOR-2025-03-13-972) sier første skoledag etter nyttår onsdag 6.1.2027 og vinterferie «uke 8 (f.o.m. mandag 15. februar t.o.m. fredag 19. februar)» – dvs. datoene for uke 7. Ingen endringsforskrift funnet. Må avklares med kommunen før publisering."
+    },
+    {
+      "id": "nome-2026-27",
+      "navn": "Barnehage og skolerute 2026/2027 – Nome",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Nome kommune (24.09.2026). Vedtak ikke oppgitt.",
+      "kilder": [
+        {
+          "url": "https://www.nome.kommune.no/_f/p9/ib2aeb74d-f101-4c7d-9974-ea475c27a85e/skole-og-barnehagerute-26-27.pdf",
+          "tittel": "Barnehage og skolerute 2026/2027 – Nome kommune (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.nome.kommune.no/tjenester/barnehage-og-skole/skolerute-og-barnehagerute/",
+          "tittel": "Skolerute og barnehagerute – Nome kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie skole: uke 41 (5.-9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag før jul: fredag 18. desember / Første skoledag etter nyttår: tirsdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie skole: uke 8 (22.-26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fridag: fredag 7. mai (gjelder for skolene/SFO)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-11",
+          "beskrivelse": "SFO planleggingsdager 11.-14. august"
+        },
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "SFO planleggingsdager 11.-14. august"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "SFO planleggingsdager 11.-14. august"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "SFO planleggingsdager 11.-14. august"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag for skole, SFO og barnehage"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Barnehage planleggingsdager 12.-14. august"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Barnehage planleggingsdager 12.-14. august"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Barnehage planleggingsdager 12.-14. august"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag for skole, SFO og barnehage"
+        },
+        {
+          "dato": "2027-06-18",
+          "beskrivelse": "Planleggingsdag barnehage"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Bygger på felles Telemark-rute 2026/27 (samme skoledatoer). Planleggingsdager skole 10.–14.8.2026 og 4.1.2027. Barnehagene og SFO er stengt mandag–onsdag før skjærtorsdag (22.–24.3.2027). SFO åpent i høst- og vinterferien."
+    },
+    {
+      "id": "midt-telemark-2026-27",
+      "navn": "Skole- og barnehagerute 2026-2027 – Midt-Telemark",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Midt-Telemark kommunestyre 16.6.2025 vedtok forskrift (FOR-2025-06-16-1628) om at årlig skolerute skal følge skolerute fastsatt av Telemark fylkeskommune. 2026/27-ruta publisert av kommunen 07.05.2026.",
+      "kilder": [
+        {
+          "url": "https://midt-telemark.kommune.no/vare-tjenester/skole/skolerute-og-barnehagerute/skole-og-barnehagerute-2026-2027.132785.aspx",
+          "tittel": "Skole- og barnehagerute 2026-2027 – Midt-Telemark kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2025-06-16-1628",
+          "tittel": "Forskrift om skolerute for grunnskolene, Midt-Telemark kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: 5. - 9. oktober (uke 41) (gjelder for skolene og SFO)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag og SFO-dag før jul: 18. desember / Første skoledag og SFO-dag etter nyttår: 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: 22. - 26. februar (uke 8)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie: 22. mars - 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Elevfri: 7. mai (SFO er stengt)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdager SFO"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdager SFO"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdager SFO"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag skole, SFO og kommunale barnehager"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Planleggingsdag SFO og kommunale barnehager"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdager kommunale barnehager"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdager kommunale barnehager"
+        },
+        {
+          "dato": "2026-11-06",
+          "beskrivelse": "Planleggingsdag kommunale barnehager"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag skole, SFO og kommunale barnehager"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Planleggingsdag SFO og kommunale barnehager"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Følger felles Telemark-rute 2026/27 (bekreftet i forskrift § 3). Planleggingsdager skole 10.–14.8.2026 og 4.1.2027. Gjelder kommunale skoler og barnehager."
+    },
+    {
+      "id": "seljord-2026-27",
+      "navn": "Lokal barnehage- og skulerute 2026/2027 – Seljord",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Seljord kommune som lokal barnehage- og skulerute (sist oppdatert 30.6.2026). Vedtak ikke oppgitt.",
+      "kilder": [
+        {
+          "url": "https://www.seljord.kommune.no/download/18.1693bc4319d9a7ac14357de/1777287063442/skulerute%202026-27.pdf",
+          "tittel": "Lokal barnehage- og skulerute 2026/2027 – Seljord (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.seljord.kommune.no/tenester/oppvekst---barn-og-utdanning/barnehage--og-skulerute",
+          "tittel": "Barnehage- og skulerute – Seljord kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Haustferie: veke 41 (f.o.m. måndag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-22",
+          "til": "2027-01-04",
+          "kildetekst": "*Siste skuledag før jol: måndag 21. desember / Første skuledag etter nyttår: tysdag 5. januar / Planleggingsdag 04.januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: veke 8 (f.o.m. måndag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. måndag 22. mars t.o.m. måndag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2026-09-11",
+          "type": "fridag",
+          "beskrivelse": "*Dyrskufri fredag 11.09.26"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 07. mai (fridag)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "SFO: planleggingsdagar 13 og 14. august"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "SFO: planleggingsdagar 13 og 14. august"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdagar barnehage"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdagar barnehage"
+        },
+        {
+          "dato": "2026-11-23",
+          "beskrivelse": "Planleggingsdag barnehage 23. november"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2027-06-07",
+          "beskrivelse": "Planleggingsdag barnehage"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Avvik frå fastsett skulerute for Telemark (merka * i kjelda): dyrskufri fredag 11.9.2026 og siste skuledag før jul måndag 21.12.2026. Planleggingsdagar skule 10.–14.8.2026 og 4.1.2027, pluss «ein flytande dag (7,5 timar)». Nettsida skriv «10. - 17. august 2026» for planleggingsdagar skule og «23. november 2025» for barnehagen; PDF-en (brukt her) seier 10.08–14.08 og 23. november (2026)."
+    },
+    {
+      "id": "hjartdal-2026-27",
+      "navn": "Forskrift om skule- og feriedagar for grunnskulen 2026-2027, Hjartdal",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-02-24",
+      "vedtak": "Fastsett av Utval for levekår og kultur i Hjartdal kommune 24.2.2026 (delegert mynde), FOR-2026-02-24-698.",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2026-02-24-698",
+          "tittel": "Forskrift om skule- og feriedagar for grunnskulen skuleåret 2026-2027, Hjartdal kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Haustferie: veke 41 (f.o.m. måndag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skuledag før jul: fredag 18. desember / Første skuledag etter nyttår: tysdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: veke 8 (f.o.m. måndag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie (f.o.m. måndag 22. mars t.o.m. måndag 29. mars)"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-04-02",
+          "type": "planleggingsdag",
+          "beskrivelse": "Fri: 2. april. Tilsette har planleggingsdag"
+        },
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri 6. og 7. mai"
+        }
+      ],
+      "planleggingsdager_sfo": [],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Bygger på felles Telemark-rute, men med elevfri planleggingsdag fredag 2.4.2027. Elevane avspaserer i tillegg éin dag for kveldsarrangement (dato ikkje oppgitt). Kommunens nettside kunne ikkje lesast (JavaScript-side)."
+    },
+    {
+      "id": "tinn-2026-27",
+      "navn": "Forskrift om skole- og feriedager 2026-2027, Tinn",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "kunngjort",
+      "statusdato": "2026-10-22",
+      "vedtak": "Fastsatt av Tinn kommunestyre 20.11.2025 (FOR-2025-11-20-2920), endret ved FOR-2026-10-22-2277 (i kraft 1.1.2027).",
+      "kilder": [
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2025-11-20-2920",
+          "tittel": "Forskrift om skole- og feriedager 2026-2027, Tinn kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2026-10-22-2277",
+          "tittel": "Forskrift om endring i forskrift om skole- og feriedager 2026-2027, Tinn kommune",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.tinn.kommune.no/artikkel/skolerute",
+          "tittel": "Skolerute – Tinn kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Høstferie: uke 41 (f.o.m. mandag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skoledag før jul: fredag 18. desember / Første skoledag etter nyttår: tirsdag 5. januar (endringsforskrift 22.10.2026)"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: uke 8 (f.o.m. mandag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdager SFO"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdager SFO"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag SFO"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Planleggingsdag SFO"
+        },
+        {
+          "dato": "2027-06-21",
+          "beskrivelse": "Planleggingsdag SFO"
+        }
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Etter endringen 22.10.2026 er datoene like felles Telemark-rute. Opprinnelig forskrift hadde første skoledag etter nyttår onsdag 6.1.2027 (og SFO-planleggingsdag 5.1.). Planleggingsdager skole: 11.–14.8.2026, 4.1.2027 og 21.6.2027 (alle utenfor elevenes skoledager). SFO sommerstengt uke 28–30."
+    },
+    {
+      "id": "kviteseid-2026-27",
+      "navn": "Skulerute 2026-2027 – Kviteseid",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Publisert av Kviteseid kommune (sist oppdatert 5.8.2026). «Skulerutene baserer seg på føringar frå Telemark fylkeskommune og KS». Vedtak ikke oppgitt; ingen 2026-27-forskrift funnet i Lovdata.",
+      "kilder": [
+        {
+          "url": "https://www.kviteseid.kommune.no/download/18.3a35b0e819ddc9c3be42a77/1785932053784/Skulerute%202026-2027.pdf",
+          "tittel": "Skulerute 2026-2027 – Kviteseid kommune (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.kviteseid.kommune.no/tenester/oppvekst/skule-og-sfo/skuleruter",
+          "tittel": "Skuleruter – Kviteseid kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Haustferie veke 41 (f.o.m. måndag 5. oktober – t.o.m. fredag 9.okotober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skuledag for jul: fredag 18.desember / Planleggingsdag for skule og SFO: måndag 4. januar / Fyrste skuledag etter nyttår: tysdag 5.januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie veke 8 (f.o.m. måndag 22. – t.o.m. 26.februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie: frå og med måndag 22.mars t.o.m måndag 29 mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "SFO: 12.-14. august"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "SFO: 12.-14. august"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "SFO: 12.-14. august"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag for skule og SFO"
+        }
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skoledatoer som felles Telemark-rute. Planleggingsdagar skule 10.–14.8.2026 og 4.1.2027. Tabellen oppgir 17 skuledagar i februar (felles rute: 15), men summen er 190."
+    },
+    {
+      "id": "nissedal-2026-27",
+      "navn": "Skuleruta 2026-2027 – Nissedal",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Kommunalsjef fastset årleg skulerute etter forskrift FOR-2025-02-13-423 (Nissedal kommunestyre 13.2.2025). 2026-27-ruta publisert på kommunens nettside (sist oppdatert 19.6.2026).",
+      "kilder": [
+        {
+          "url": "https://www.nissedal.kommune.no/tenester/oppvekst-barn-og-utdanning/skule/skuleruta-2026-2027",
+          "tittel": "Skuleruta 2026-2027 – Nissedal kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://lovdata.no/dokument/LF/forskrift/2025-02-13-423",
+          "tittel": "Forskrift om skulerute for Nissedal-skulen",
+          "type": "lovdata",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Haustferie veke 41 (5. oktober - 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skuledag før jol: Fredag 18. desember / Fyrste skuledag etter nyttår: Tysdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie veke 8 (Måndag 22. februar t.o.m. 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie f.o.m. mandag 22. mars t.o.m. mandag 29. mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fridagar: Fredag 7. mai"
+        },
+        {
+          "dato": "2027-05-18",
+          "type": "fridag",
+          "beskrivelse": "Tysdag 18. mai (felles avspaseringsdag for elevar og tilsette grunna kveldsarrangement gjennom året)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdag – SFO er stengt på alle planleggingsdagane"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdag – SFO er stengt på alle planleggingsdagane"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdag – SFO er stengt på alle planleggingsdagane"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag – SFO er stengt på alle planleggingsdagane"
+        }
+      ],
+      "planleggingsdager_barnehage": [],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Bygger på felles Telemark-rute, men med fri tysdag 18.5.2027 (avspasering). 190 skuledagar, 189 på dagtid. Planleggingsdagar 12.–14.8.2026 og 4.1.2027; to planleggingsdagar på flyt på ettermiddag/kveld. SFO er open (gratis i skuletida) 18.5."
+    },
+    {
+      "id": "tokke-2026-27",
+      "navn": "Skulerute 2026-2027 – Tokke",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Kommunalsjef for oppvekst fastset årleg skulerute etter forskrift FOR-2025-02-25-668. 2026-27-ruta publisert på kommunens nettside.",
+      "kilder": [
+        {
+          "url": "https://www.tokke.kommune.no/download/18.5f1381719c2c53a9b13a10/1786696560635/Skulerute%2026-27.pdf",
+          "tittel": "Skulerute 2026-2027 for Telemark – Tokke kommune (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.tokke.kommune.no/download/18.4d2e1cae19c47b97532773/1788178809791/Barnehageruta%202026-27.pdf",
+          "tittel": "Barnehageruta 2026-2027 – Tokke kommune (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.tokke.kommune.no/tenester/barn-og-utdanning",
+          "tittel": "Barn og utdanning – Tokke kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Veke 41 Haustferie: (f.o.m. måndag 5. oktober t.o.m. fredag 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skuledag før jol: Fredag 18. desember / Fyrste skuledag etter nyttår: Tysdag 5. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Veke 8 Vinterferie: (f.o.m. måndag 22. februar t.o.m. fredag 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Veke 12 Påskeferie: (f.o.m. måndag 22. mars t.o.m. måndag 29. mars)"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "fridag",
+          "beskrivelse": "Fri fredag 7. mai (dagen etter Kristi himmelfart)"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "SFO stengt (planleggingsdagar)"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "SFO stengt (planleggingsdagar)"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "SFO stengt (planleggingsdagar)"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "SFO stengt (planleggingsdagar)"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "SFO stengt (planleggingsdagar)"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Fjerde planleggingsdag barnehage"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Femte planleggingsdag barnehage"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skoledatoer som felles Telemark-rute. Forskrifta opnar for at skulane kan endre planleggingsdagar lokalt (godkjent av kommunalsjef); ingen slike funne."
+    },
+    {
+      "id": "vinje-2026-27",
+      "navn": "Barnehage og skuleruta 2026-2027 – Vinje",
+      "skoleår": "2026-27",
+      "type": "kommune",
+      "status": "vedtatt",
+      "statusdato": null,
+      "vedtak": "Kommunedirektøren fastset årleg skulerute etter forskrift FOR-2024-10-22-3782 (Vinje kommunestyre). 2026-27-ruta publisert på kommunens nettside.",
+      "kilder": [
+        {
+          "url": "https://www.vinje.kommune.no/download/18.a6616f419c987826e4ed47/1773322655004/Skuleruta%202026-2027.pdf",
+          "tittel": "Barnehage og skuleruta 2026-2027 – Vinje kommune (PDF)",
+          "type": "pdf",
+          "hentet": "2026-11-30"
+        },
+        {
+          "url": "https://www.vinje.kommune.no/tenester/oppvekst/vinjeskulen/ferie-og-fridagar",
+          "tittel": "Ferie og fridagar – Vinje kommune",
+          "type": "nettside",
+          "hentet": "2026-11-30"
+        }
+      ],
+      "skolestart": "2026-08-17",
+      "siste_skoledag": "2027-06-18",
+      "ferier": {
+        "høstferie": {
+          "fra": "2026-10-05",
+          "til": "2026-10-09",
+          "kildetekst": "Haustferie: veke 41 ( 5. - 9. oktober)"
+        },
+        "juleferie": {
+          "fra": "2026-12-21",
+          "til": "2027-01-04",
+          "kildetekst": "Siste skuledag før jol: fredag 18. desember / Fyrste skuledag etter nyttår: tysdag 5. januar / Planleggingsdag skule, SFO og barnehage: 4. januar"
+        },
+        "vinterferie": {
+          "fra": "2027-02-22",
+          "til": "2027-02-26",
+          "kildetekst": "Vinterferie: veke 8 ( 22. - 26. februar)"
+        },
+        "påskeferie": {
+          "fra": "2027-03-22",
+          "til": "2027-03-29",
+          "kildetekst": "Påskeferie: f.o.m måndag 22. mars t.o.m måndag 29.mars"
+        }
+      },
+      "andre_fridager": [
+        {
+          "dato": "2027-05-07",
+          "type": "planleggingsdag",
+          "beskrivelse": "Fri 7. mai – Planlegginsdag skule, SFO og barnehage"
+        }
+      ],
+      "planleggingsdager_sfo": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdag SFO"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdag SFO"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdag SFO"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag skule, SFO og barnehage"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Planleggingsdag skule, SFO og barnehage"
+        }
+      ],
+      "planleggingsdager_barnehage": [
+        {
+          "dato": "2026-08-12",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2026-08-13",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2026-08-14",
+          "beskrivelse": "Planleggingsdag barnehage"
+        },
+        {
+          "dato": "2027-01-04",
+          "beskrivelse": "Planleggingsdag skule, SFO og barnehage"
+        },
+        {
+          "dato": "2027-05-07",
+          "beskrivelse": "Planleggingsdag skule, SFO og barnehage"
+        }
+      ],
+      "planleggingsdager_per_skole": false,
+      "skoledager": 190,
+      "merknad": "Samme skoledatoer som felles Telemark-rute. Planleggingsdagar skule 11.–14.8.2026, 4.1.2027 og 7.5.2027. SFO stengt veke 28–30; barnehagen sommarstengt veke 29–30 (ikkje Rauland barnehage)."
+    }
+  ],
+  "kommuner": [
+    {
+      "kommunenummer": "4001",
+      "navn": "Porsgrunn",
+      "kilde_kommune": "https://www.porsgrunn.kommune.no/skole-og-barnehage/skolerute-og-aapningstider/",
+      "2026-27": {
+        "rute": "porsgrunn-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.porsgrunn.kommune.no/skole-og-barnehage/skolerute-og-aapningstider/",
+        "merknad": "Felles skolerute for Porsgrunn (lik felles Telemark-rute); egne lokale ruter per skole med planleggingsdager."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4003",
+      "navn": "Skien",
+      "kilde_kommune": "https://www.skien.kommune.no/skole-og-utdanning/skolerute/",
+      "2026-27": {
+        "rute": "telemark-felles-2026-27",
+        "status": "uklart",
+        "kilde": "https://www.skien.kommune.no/skole-og-utdanning/skolerute/skoleaaret-2026-27/",
+        "merknad": "MOTSTRID: Kommunens side (oppdatert 27.01.2026, «politisk behandlet») viser datoer lik felles Telemark-rute med første skoledag etter nyttår tirsdag 5.1.2027. Den kunngjorte forskriften FOR-2025-10-16-2378 (Skien bystyre 16.10.2025, https://lovdata.no/dokument/LF/forskrift/2025-10-16-2378) sier onsdag 6.1.2027 (januar 18 skoledager, mai 19). Ingen endringsforskrift funnet i Lovdata. Avklar med kommunen."
+      },
+      "2027-28": {
+        "rute": "telemark-felles-2027-28",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-03-05-1756",
+        "merknad": "Forskrift om skolerute for grunnskoler 2027-2028, fastsatt av Skien bystyre 5.3.2026 (FOR-2026-03-05-1756). Datoene er identiske med felles Telemark-rute 2027/28. Kommunens side: https://www.skien.kommune.no/skole-og-utdanning/skolerute/skoleaaret-2027-28/"
+      }
+    },
+    {
+      "kommunenummer": "4005",
+      "navn": "Notodden",
+      "kilde_kommune": "https://www.notodden.kommune.no/artikkel/skoleruta",
+      "2026-27": {
+        "rute": "telemark-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.notodden.kommune.no/artikkel/skoleruta",
+        "merknad": "Kommunens side viser skoleruta for gjeldende skoleår, merket «Felles skolerute for kommunene og de videregående skolene i Vestfold og Telemark»; datoene er like felles Telemark-rute 2026/27. Planleggingsdager lærere 10.–14.8.2026. Ingen 2026-27-forskrift i Lovdata."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4010",
+      "navn": "Siljan",
+      "kilde_kommune": "https://www.siljan.kommune.no/innhold/skole-og-barnehage/skole/skoleruta/",
+      "2026-27": {
+        "rute": "telemark-felles-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-06-18-1278",
+        "merknad": "Forskrift om skole- og feriedager 2024-2025, 2025-2026, 2026-2027 (Siljan kommunestyre 18.6.2024, FOR-2024-06-18-1278) § 4 har datoer identiske med felles Telemark-rute 2026/27. Kommunens nettside viser bare 2025-2026."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4012",
+      "navn": "Bamble",
+      "kilde_kommune": "https://www.bamble.kommune.no/barnehage-og-skole/skole/skolerute/",
+      "2026-27": {
+        "rute": "bamble-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.bamble.kommune.no/barnehage-og-skole/skole/skolerute/",
+        "merknad": "Felles Telemark-rute med Bambles egne planleggingsdager for skole og SFO."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4014",
+      "navn": "Kragerø",
+      "kilde_kommune": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/",
+      "2026-27": {
+        "rute": "kragero-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/",
+        "merknad": "Felles Telemark-rute med Kragerøs planleggingsdager for SFO og barnehage."
+      },
+      "2027-28": {
+        "rute": "telemark-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://www.kragero.kommune.no/tenester/oppvekst-og-utdanning/barnehage-og-skole/ferie-og-fridager-i-skole-sfo-og-barnehage-skoleruta/fastsatt-skolerute-2027-2028-for-telemark/",
+        "merknad": "Kommunen publiserer «Fastsatt skolerute 2027-2028 for Telemark». SFO-/barnehagedager for 2027/28 ikke publisert."
+      }
+    },
+    {
+      "kommunenummer": "4016",
+      "navn": "Drangedal",
+      "kilde_kommune": "https://www.drangedal.kommune.no/navigasjon/skole-og-barnehage/skolerute/",
+      "2026-27": {
+        "rute": "drangedal-2026-27",
+        "status": "uklart",
+        "kilde": "https://www.drangedal.kommune.no/globalassets/skole-og-barnehage/skoleruta/skolerute-for-drangedal-kommune-2026-2027.pdf",
+        "merknad": "Nettsidens PDF og kunngjort forskrift (FOR-2025-03-13-972) har ulike datoer for første skoledag etter nyttår (5.1. vs 6.1.) og vinterferie (22.–26.2. vs 15.–19.2.). Se rutens merknad."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4018",
+      "navn": "Nome",
+      "kilde_kommune": "https://www.nome.kommune.no/tjenester/barnehage-og-skole/skolerute-og-barnehagerute/",
+      "2026-27": {
+        "rute": "nome-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.nome.kommune.no/_f/p9/ib2aeb74d-f101-4c7d-9974-ea475c27a85e/skole-og-barnehagerute-26-27.pdf",
+        "merknad": "Felles Telemark-datoer med Nomes planleggingsdager for SFO og barnehage."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4020",
+      "navn": "Midt-Telemark",
+      "kilde_kommune": "https://midt-telemark.kommune.no/vare-tjenester/skole/skolerute-og-barnehagerute/skole-og-barnehagerute-2026-2027.132785.aspx",
+      "2026-27": {
+        "rute": "midt-telemark-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://midt-telemark.kommune.no/vare-tjenester/skole/skolerute-og-barnehagerute/skole-og-barnehagerute-2026-2027.132785.aspx",
+        "merknad": "Forskrift FOR-2025-06-16-1628 § 3: årlig skolerute skal følge skolerute fastsatt av Telemark fylkeskommune."
+      },
+      "2027-28": {
+        "rute": "telemark-felles-2027-28",
+        "status": "vedtatt",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-06-16-1628",
+        "merknad": "Ingen egen 2027/28-side funnet, men kommunens forskrift (§ 3) fastsetter at årlig skolerute skal følge skolerute fastsatt av Telemark fylkeskommune. Kommunale planleggingsdager for SFO/barnehage 2027/28 er ikke publisert."
+      }
+    },
+    {
+      "kommunenummer": "4022",
+      "navn": "Seljord",
+      "kilde_kommune": "https://www.seljord.kommune.no/tenester/oppvekst---barn-og-utdanning/barnehage--og-skulerute",
+      "2026-27": {
+        "rute": "seljord-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.seljord.kommune.no/download/18.1693bc4319d9a7ac14357de/1777287063442/skulerute%202026-27.pdf",
+        "merknad": "Lokal rute med avvik frå fastsett skulerute for Telemark (dyrskufri 11.9., siste skuledag før jul 21.12.)."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4024",
+      "navn": "Hjartdal",
+      "kilde_kommune": "https://lovdata.no/dokument/LF/forskrift/2026-02-24-698",
+      "2026-27": {
+        "rute": "hjartdal-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-02-24-698",
+        "merknad": "Kunngjort lokal forskrift. Kommunens nettside (hjartdal.kommune.no) er en JavaScript-app som ikke kunne leses."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen. Ingen 2027-28-forskrift for Hjartdal i Lovdata per 30.11.2026."
+      }
+    },
+    {
+      "kommunenummer": "4026",
+      "navn": "Tinn",
+      "kilde_kommune": "https://www.tinn.kommune.no/artikkel/skolerute",
+      "2026-27": {
+        "rute": "tinn-2026-27",
+        "status": "kunngjort",
+        "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-10-22-2277",
+        "merknad": "Kunngjort forskrift, endret 22.10.2026 (første skoledag etter nyttår flyttet fra 6.1. til 5.1.2027). Kommunens side (oppdatert 16.11.2026) viser 5. januar."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen. Ingen 2027-28-forskrift for Tinn i Lovdata per 30.11.2026."
+      }
+    },
+    {
+      "kommunenummer": "4028",
+      "navn": "Kviteseid",
+      "kilde_kommune": "https://www.kviteseid.kommune.no/tenester/oppvekst/skule-og-sfo/skuleruter",
+      "2026-27": {
+        "rute": "kviteseid-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.kviteseid.kommune.no/download/18.3a35b0e819ddc9c3be42a77/1785932053784/Skulerute%202026-2027.pdf",
+        "merknad": "Felles Telemark-datoer med Kviteseids SFO-planleggingsdagar."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4030",
+      "navn": "Nissedal",
+      "kilde_kommune": "https://www.nissedal.kommune.no/tenester/oppvekst-barn-og-utdanning/skule/skuleruta-2026-2027",
+      "2026-27": {
+        "rute": "nissedal-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.nissedal.kommune.no/tenester/oppvekst-barn-og-utdanning/skule/skuleruta-2026-2027",
+        "merknad": "Egen rute (avspaseringsdag 18.5.2027) basert på fylkeskommunens rute."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4032",
+      "navn": "Fyresdal",
+      "kilde_kommune": "https://www.fyresdal.kommune.no/tenester/barnehage-og-skule/gimle-skule/skulerute-2026-2027",
+      "2026-27": {
+        "rute": "telemark-felles-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.fyresdal.kommune.no/tenester/barnehage-og-skule/gimle-skule/skulerute-2026-2027",
+        "merknad": "Skulerute 2026/2027 for Gimle skule (eneste kommunale grunnskule) publisert av kommunen; datoane er identiske med felles Telemark-rute. Kommunalsjef fastset årleg rute etter forskrift FOR-2025-09-18-2076. Ingen planleggingsdagar publisert."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4034",
+      "navn": "Tokke",
+      "kilde_kommune": "https://www.tokke.kommune.no/tenester/barn-og-utdanning",
+      "2026-27": {
+        "rute": "tokke-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.tokke.kommune.no/download/18.5f1381719c2c53a9b13a10/1786696560635/Skulerute%2026-27.pdf",
+        "merknad": "Felles Telemark-datoer med Tokkes planleggingsdagar for SFO og barnehage."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    },
+    {
+      "kommunenummer": "4036",
+      "navn": "Vinje",
+      "kilde_kommune": "https://www.vinje.kommune.no/tenester/oppvekst/vinjeskulen/ferie-og-fridagar",
+      "2026-27": {
+        "rute": "vinje-2026-27",
+        "status": "vedtatt",
+        "kilde": "https://www.vinje.kommune.no/download/18.a6616f419c987826e4ed47/1773322655004/Skuleruta%202026-2027.pdf",
+        "merknad": "Felles Telemark-datoer; 7.5. er planleggingsdag for skule, SFO og barnehage."
+      },
+      "2027-28": {
+        "rute": null,
+        "status": "ikke_funnet",
+        "kilde": null,
+        "merknad": "Ingen 2027/28-rute funnet hos kommunen (nettside eller Lovdata). Felles skolerute 2027/2028 for Telemark (telemark-felles-2027-28) gjelder trolig, men er ikke bekreftet av kommunen."
+      }
+    }
+  ],
+  "notater": "Telemark har en felles skolerute for kommunene og Telemark fylkeskommune (2026/27 «Fastsatt», 2027/28 publisert, også 2028/29). Hovedkilde for den regionale ruta er PDF-ene Kragerø publiserer og fylkeskommunens vgs-sider; vedtaksorgan/dato for felles rute ble ikke funnet (KS Vestfold og Telemarks side ga 403). Alle 17 kommuner har 2026/27-rute med felles hoveddatoer, men mange har egne SFO-/barnehagedager og er derfor registrert som egne ruter. Avvik: Seljord (dyrskufri 11.9., siste skoledag før jul 21.12.), Hjartdal (fri 2.4.), Nissedal (fri 18.5.). Motstrid i Skien og Drangedal: kunngjorte forskrifter (okt. 2025 / mars 2025) har første skoledag etter nyttår 6.1. (og Drangedal vinterferie 15.–19.2.), mens kommunenes nettsider viser 5.1. og 22.–26.2.; Tinn har endret sin forskrift tilsvarende (22.10.2026), Skien/Drangedal ikke – satt til «uklart». 2027/28: bare Skien (kunngjort), Kragerø (publiserer fastsatt felles rute) og Midt-Telemark (forskrift binder til fylkets rute) er koblet. Notodden, Hjartdal og Tinn har JavaScript-sider (Aim); innhold hentet fra innebygd JSON eller Lovdata. Lovdata-søk ga 405, men registeret lokaleForskrifter?county=Telemark fungerte."
+}

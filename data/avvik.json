@@ -1,0 +1,2495 @@
+{
+ "dato": "2026-11-30",
+ "stat": {
+  "ruter": 350,
+  "ruterLike": 256,
+  "kommuneår": 714,
+  "kommuneårLike": 635,
+  "felt": {
+   "status": 32,
+   "planleggingsdager_sfo": 48,
+   "planleggingsdager_barnehage": 38,
+   "elevfrie dager": 11,
+   "juleferie mangler hos én": 1,
+   "beregnede skoledager": 13,
+   "vinterferie uke": 3,
+   "vinterferie mangler hos én": 3,
+   "ny rute i kontroll": 18,
+   "kommune status": 66,
+   "kommune rute": 25,
+   "siste_skoledag": 1,
+   "skolestart": 2
+  }
+ },
+ "avvik": [
+  {
+   "gruppe": "agder",
+   "rute": "agder-felles-2026-27",
+   "felt": "status",
+   "uttrekk": "forslag",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "agder",
+   "rute": "agder-felles-2027-28",
+   "felt": "status",
+   "uttrekk": "forslag",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "agder",
+   "rute": "kristiansand-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "agder",
+   "rute": "kristiansand-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "agder",
+   "rute": "lyngdal-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11"
+   ],
+   "kun_kontroll": [
+    "2027-01-04",
+    "2027-06-25",
+    "2027-08-16",
+    "2027-08-17"
+   ]
+  },
+  {
+   "gruppe": "agder",
+   "rute": "evje-og-hornnes-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "agder",
+   "rute": "flekkefjord-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "agder",
+   "rute": "kristiansand-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-12-24",
+    "2027-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "agder",
+   "rute": "kristiansand-2027-28",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-12-24",
+    "2027-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "agder",
+   "rute": "grimstad-2027-28-forslag",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-12-21",
+    "2027-12-22",
+    "2027-12-23",
+    "2027-12-24",
+    "2027-12-27",
+    "2027-12-28",
+    "2027-12-29",
+    "2027-12-30",
+    "2027-12-31",
+    "2028-01-03"
+   ]
+  },
+  {
+   "gruppe": "agder",
+   "rute": "grimstad-2027-28-forslag",
+   "felt": "juleferie mangler hos én",
+   "uttrekk": {
+    "fra": null,
+    "til": "2028-01-03",
+    "kildetekst": "Juleferie fra: 21. desember 2027 / Skolestart etter juleferie: 4. januar 2028"
+   },
+   "kontroll": {
+    "fra": "2027-12-21",
+    "til": "2028-01-03",
+    "kildetekst": "Juleferie fra: 21. desember 2027; Skolestart etter juleferie: 4. januar 2028"
+   }
+  },
+  {
+   "gruppe": "agder",
+   "rute": "grimstad-2027-28-forslag",
+   "felt": "beregnede skoledager",
+   "uttrekk": 201,
+   "kontroll": 191
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "alta-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "alta-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-12-24",
+    "2027-12-31"
+   ],
+   "kun_kontroll": [
+    "2027-08-17"
+   ]
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "hammerfest-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-17",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-09-29",
+    "2027-01-04"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "hammerfest-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-16",
+    "2027-08-17",
+    "2027-08-18",
+    "2027-10-04",
+    "2027-10-05",
+    "2028-01-03"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "sor-varanger-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-11-16",
+    "2027-01-04"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "sor-varanger-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-16",
+    "2027-08-17",
+    "2027-08-18",
+    "2027-11-15",
+    "2028-01-03"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "karasjok-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [
+    "2027-02-25",
+    "2027-02-26",
+    "2027-04-29",
+    "2027-04-30"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "karasjok-2026-27",
+   "felt": "vinterferie uke",
+   "uttrekk": 8,
+   "kontroll": null
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "karasjok-2026-27",
+   "felt": "vinterferie mangler hos én",
+   "uttrekk": {
+    "fra": "2027-02-25",
+    "til": "2027-02-26",
+    "kildetekst": "Kalender: torsdag 25. og fredag 26. februar markert ikke skoledag"
+   },
+   "kontroll": {
+    "fra": null,
+    "til": null,
+    "kildetekst": "Ikke bekreftet: 25.-26. feb ser skravert ut, men oppgitt skoledagstall for jan/feb (21/19) stemmer ikke med kalenderen"
+   }
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "karasjok-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 190,
+   "kontroll": 194
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "kautokeino-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [
+    "2026-11-16",
+    "2027-02-26"
+   ],
+   "kun_kontroll": [
+    "2027-05-07"
+   ]
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "kautokeino-2026-27",
+   "felt": "vinterferie uke",
+   "uttrekk": 8,
+   "kontroll": null
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "kautokeino-2026-27",
+   "felt": "vinterferie mangler hos én",
+   "uttrekk": {
+    "fra": "2027-02-25",
+    "til": "2027-02-26",
+    "kildetekst": "Kalender: 25.2 markert «Lærernes planeleggingsdager/kurs», 26.2 markert «Fridag for elever»; februar 18 skoledager"
+   },
+   "kontroll": {
+    "fra": null,
+    "til": null,
+    "kildetekst": "Ikke bekreftet; 25.-26. feb ser ut som elevfri (feb 18 skoledager)"
+   }
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "kautokeino-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 191,
+   "kontroll": 192
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "lebesby-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-09-17",
+    "2027-04-19"
+   ]
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "gamvik-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-13",
+    "2026-08-14",
+    "2027-01-04",
+    "2027-05-07"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "berlevag-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "finnmark",
+   "rute": "berlevag-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2027-08-23"
+   }
+  },
+  {
+   "gruppe": "finnmark",
+   "kommune": "5630",
+   "navn": "Berlevåg",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "finnmark",
+   "kommune": "5630",
+   "navn": "Berlevåg",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "berlevag-2027-28-k"
+  },
+  {
+   "gruppe": "finnmark",
+   "kommune": "5630",
+   "navn": "Berlevåg",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "ikke_funnet",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-09-07",
+    "2026-11-06",
+    "2027-01-29",
+    "2027-05-07",
+    "2027-05-28"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-09-07",
+    "2026-11-06",
+    "2027-01-29",
+    "2027-05-07",
+    "2027-05-28"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-09-07",
+    "2026-11-06",
+    "2027-01-29",
+    "2027-05-07",
+    "2027-05-28"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 195,
+   "kontroll": 190
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2027-28",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-09-13",
+    "2027-11-05",
+    "2028-01-28",
+    "2028-05-26"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-09-13",
+    "2027-11-05",
+    "2028-01-28",
+    "2028-05-26"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2027-28",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-09-13",
+    "2027-11-05",
+    "2028-01-28",
+    "2028-05-26"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bergen-2027-28",
+   "felt": "beregnede skoledager",
+   "uttrekk": 194,
+   "kontroll": 190
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "oygarden-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "oygarden-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "oygarden-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-06-18"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "oygarden-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "oygarden-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-11",
+    "2027-08-12",
+    "2027-08-13"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "stord-2027-28",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2028-01-03"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "stord-2027-28",
+   "felt": "beregnede skoledager",
+   "uttrekk": 190,
+   "kontroll": 189
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bjornafjorden-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-17",
+    "2026-08-18"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bjornafjorden-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-17",
+    "2026-08-18"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bjornafjorden-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-16",
+    "2027-08-17"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "bjornafjorden-2027-28",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-08-16",
+    "2027-08-17"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "askoy-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "askoy-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-12",
+    "2027-08-13"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "voss-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2027-01-04"
+   ],
+   "kun_kontroll": [
+    "2027-05-07"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "voss-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "kvinnherad-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-17",
+    "2026-08-18"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "kvam-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-11-06",
+    "2027-01-04",
+    "2027-03-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "kvam-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-03",
+    "2026-08-04"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "kvam-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-11",
+    "2027-08-12",
+    "2027-08-13",
+    "2027-11-15",
+    "2028-01-03",
+    "2028-03-10",
+    "2028-05-26"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "kvam-2027-28",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-08-09",
+    "2027-08-10"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "eidfjord-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-01-04"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "eidfjord-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-11-06",
+    "2027-03-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "eidfjord-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "eidfjord-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 190,
+   "kontroll": 189
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "ulvik-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "ulvik-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "tysnes-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "tysnes-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-13",
+    "2026-08-14"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "samnanger-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2027-06-18"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "samnanger-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-06-18"
+   ],
+   "kun_kontroll": [
+    "2027-03-24"
+   ]
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "samnanger-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-08-16",
+    "2027-08-17",
+    "2027-08-18"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "modalen-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "modalen-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "alver-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "alver-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "austrheim-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-11",
+    "2026-08-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "austrheim-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-11",
+    "2026-08-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "fedje-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "masfjorden-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "rute": "masfjorden-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-11",
+    "2026-08-12"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "hordaland",
+   "kommune": "4601",
+   "navn": "Bergen",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "kommune": "4601",
+   "navn": "Bergen",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "kommune": "4626",
+   "navn": "Øygarden",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "hordaland",
+   "kommune": "4626",
+   "navn": "Øygarden",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "innlandet",
+   "rute": "ringebu-2026-27",
+   "felt": "status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "innlandet",
+   "rute": "hamar-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "forslag",
+    "skolestart": "2027-08-23"
+   }
+  },
+  {
+   "gruppe": "innlandet",
+   "kommune": "3403",
+   "navn": "Hamar",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "hamar-2027-28-k"
+  },
+  {
+   "gruppe": "innlandet",
+   "kommune": "3439",
+   "navn": "Ringebu",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "innlandet",
+   "kommune": "3440",
+   "navn": "Øyer",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "innlandet",
+   "kommune": "3440",
+   "navn": "Øyer",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "more-romsdal-fylke-2026-27",
+   "felt": "status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "kristiansund-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "averoy-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-08-11"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "aure-2026-27",
+   "felt": "status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "aure-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-08-12",
+    "2026-08-13"
+   ]
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "volda-2026-27",
+   "felt": "status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "stranda-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-03",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-03-23"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "vanylven-2026-27",
+   "felt": "status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "rauma-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2027-06-15"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "kristiansund-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2027-08-16"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "orsta-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "sykkylven-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "uklart",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "sykkylven-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "uklart",
+    "skolestart": "2027-08-16"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "giske-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "vestnes-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "vestnes-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2027-08-16"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "aukra-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "aukra-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2027-08-16"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "fjord-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "hustadvika-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "rute": "hustadvika-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2027-08-16"
+   }
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1505",
+   "navn": "Kristiansund",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1505",
+   "navn": "Kristiansund",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": "kristiansund-2027-28-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1511",
+   "navn": "Vanylven",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1511",
+   "navn": "Vanylven",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1514",
+   "navn": "Sande",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1514",
+   "navn": "Sande",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1515",
+   "navn": "Herøy",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": null
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1515",
+   "navn": "Herøy",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "ikke_funnet"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1515",
+   "navn": "Herøy",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": null
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1515",
+   "navn": "Herøy",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "ikke_funnet"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1516",
+   "navn": "Ulstein",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": null
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1516",
+   "navn": "Ulstein",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "ikke_funnet"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1516",
+   "navn": "Ulstein",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": null
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1516",
+   "navn": "Ulstein",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "ikke_funnet"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1520",
+   "navn": "Ørsta",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "orsta-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1520",
+   "navn": "Ørsta",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": null
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1520",
+   "navn": "Ørsta",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "ikke_funnet"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1528",
+   "navn": "Sykkylven",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "sykkylven-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1528",
+   "navn": "Sykkylven",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": "sykkylven-2027-28-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1532",
+   "navn": "Giske",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "giske-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1535",
+   "navn": "Vestnes",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "vestnes-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1535",
+   "navn": "Vestnes",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": "vestnes-2027-28-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1547",
+   "navn": "Aukra",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "aukra-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1547",
+   "navn": "Aukra",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": "aukra-2027-28-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1560",
+   "navn": "Tingvoll",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1560",
+   "navn": "Tingvoll",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1563",
+   "navn": "Sunndal",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1563",
+   "navn": "Sunndal",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1573",
+   "navn": "Smøla",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1573",
+   "navn": "Smøla",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1576",
+   "navn": "Aure",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1576",
+   "navn": "Aure",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1577",
+   "navn": "Volda",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1577",
+   "navn": "Volda",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1578",
+   "navn": "Fjord",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "fjord-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1579",
+   "navn": "Hustadvika",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2026-27",
+   "kontroll": "hustadvika-2026-27-k"
+  },
+  {
+   "gruppe": "more-romsdal",
+   "kommune": "1579",
+   "navn": "Hustadvika",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "more-romsdal-fylke-2027-28",
+   "kontroll": "hustadvika-2027-28-k"
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "bodo-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "bodo-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-12-24",
+    "2027-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "beiarn-2026-27",
+   "felt": "siste_skoledag",
+   "uttrekk": null,
+   "kontroll": "2027-06-17"
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "beiarn-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": null,
+   "kontroll": 190
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "hamaroy-2026-27",
+   "felt": "skolestart",
+   "uttrekk": null,
+   "kontroll": "2026-08-13"
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "hamaroy-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": null,
+   "kontroll": 190
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "lofoten-felles-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "oksnes-2026-27",
+   "felt": "status",
+   "uttrekk": "uklart",
+   "kontroll": "forslag"
+  },
+  {
+   "gruppe": "nordland-nord",
+   "rute": "oksnes-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-11-20",
+    "2027-05-07"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "nordland-nord",
+   "kommune": "1848",
+   "navn": "Steigen",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "kunngjort",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "nordland-nord",
+   "kommune": "1868",
+   "navn": "Øksnes",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "forslag"
+  },
+  {
+   "gruppe": "nordland-sor",
+   "rute": "traena-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "nordland-sor",
+   "rute": "meloy-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-11-20"
+   ]
+  },
+  {
+   "gruppe": "nordland-sor",
+   "rute": "meloy-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-11-20"
+   ]
+  },
+  {
+   "gruppe": "nordland-sor",
+   "rute": "bindal-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2027-08-19"
+   }
+  },
+  {
+   "gruppe": "nordland-sor",
+   "kommune": "1811",
+   "navn": "Bindal",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "bindal-2027-28-k"
+  },
+  {
+   "gruppe": "nordland-sor",
+   "kommune": "1811",
+   "navn": "Bindal",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "ikke_funnet",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "nordland-sor",
+   "kommune": "1835",
+   "navn": "Træna",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "oslo-akershus",
+   "rute": "as-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-06-21"
+   ]
+  },
+  {
+   "gruppe": "oslo-akershus",
+   "rute": "enebakk-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-11-11",
+    "2027-05-07",
+    "2027-06-21"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "oslo-akershus",
+   "rute": "lorenskog-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-07-27"
+   ]
+  },
+  {
+   "gruppe": "oslo-akershus",
+   "rute": "lunner-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "oslo-akershus",
+   "rute": "hurdal-2026-27",
+   "felt": "skolestart",
+   "uttrekk": "2026-08-17",
+   "kontroll": null
+  },
+  {
+   "gruppe": "oslo-akershus",
+   "kommune": "3234",
+   "navn": "Lunner",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "ostfold-vgs-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "halden-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "fredrikstad-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [
+    "2027-05-07"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "fredrikstad-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 190,
+   "kontroll": 191
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "moss-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-05-07"
+   ]
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "moss-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 190,
+   "kontroll": 189
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "rade-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-06-18"
+   ]
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "rute": "skiptvet-2026-27",
+   "felt": "status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3101",
+   "navn": "Halden",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3105",
+   "navn": "Sarpsborg",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3110",
+   "navn": "Hvaler",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3112",
+   "navn": "Råde",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3116",
+   "navn": "Skiptvet",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3116",
+   "navn": "Skiptvet",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3118",
+   "navn": "Indre Østfold",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3120",
+   "navn": "Rakkestad",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3122",
+   "navn": "Marker",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "ostfold-vgs-2027-28"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3122",
+   "navn": "Marker",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "ikke_funnet",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3124",
+   "navn": "Aremark",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3903",
+   "navn": "Holmestrand",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "forslag"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3907",
+   "navn": "Sandefjord",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "ostfold-vestfold",
+   "kommune": "3911",
+   "navn": "Færder",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "nordr-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "nordr-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19"
+   ]
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "nordr-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "nordr-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-08-16"
+   ]
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "sandnes-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-11-13",
+    "2027-03-30"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "gjesdal-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-08-13",
+    "2026-08-14"
+   ]
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "gjesdal-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-08-13",
+    "2026-08-14"
+   ]
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "lund-2027-28-forslag",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2028-01-03"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "randaberg-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-08-16",
+    "2027-11-12",
+    "2028-04-18"
+   ]
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "randaberg-2027-28",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-08-16",
+    "2027-11-12",
+    "2028-04-18"
+   ]
+  },
+  {
+   "gruppe": "rogaland",
+   "rute": "kvitsoy-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2026-08-13"
+   }
+  },
+  {
+   "gruppe": "rogaland",
+   "kommune": "1144",
+   "navn": "Kvitsøy",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "kvitsoy-2026-27-k"
+  },
+  {
+   "gruppe": "rogaland",
+   "kommune": "1144",
+   "navn": "Kvitsøy",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "ikke_funnet",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "kinn-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "vik-2026-27",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [
+    "2027-01-29",
+    "2027-05-28"
+   ],
+   "kun_kontroll": [
+    "2026-12-21",
+    "2026-12-22",
+    "2027-02-22",
+    "2027-02-23",
+    "2027-02-24",
+    "2027-02-25",
+    "2027-02-26"
+   ]
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "vik-2026-27",
+   "felt": "vinterferie uke",
+   "uttrekk": null,
+   "kontroll": 8
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "vik-2026-27",
+   "felt": "vinterferie mangler hos én",
+   "uttrekk": null,
+   "kontroll": {
+    "fra": "2027-02-22",
+    "til": "2027-02-26",
+    "kildetekst": "Vinterferie veke 8, 22.-26. februar"
+   }
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "vik-2026-27",
+   "felt": "status",
+   "uttrekk": "uklart",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "vik-2026-27",
+   "felt": "beregnede skoledager",
+   "uttrekk": 195,
+   "kontroll": 190
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "aurland-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "aurland-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-05-17"
+   ]
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "aurland-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-05-17"
+   ]
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "sunnfjord-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "sunnfjord-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "bremanger-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "stryn-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "rute": "vik-2027-28-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "kunngjort",
+    "skolestart": "2027-08-16"
+   }
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4602",
+   "navn": "Kinn",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4639",
+   "navn": "Vik",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4639",
+   "navn": "Vik",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "vik-2027-28-k"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4639",
+   "navn": "Vik",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "ikke_funnet",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4641",
+   "navn": "Aurland",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4647",
+   "navn": "Sunnfjord",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4647",
+   "navn": "Sunnfjord",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4648",
+   "navn": "Bremanger",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "sogn-fjordane",
+   "kommune": "4651",
+   "navn": "Stryn",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "telemark",
+   "rute": "telemark-felles-2027-28",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "telemark",
+   "rute": "nome-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-03-22",
+    "2027-03-23",
+    "2027-03-24"
+   ]
+  },
+  {
+   "gruppe": "telemark",
+   "rute": "nome-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-03-22",
+    "2027-03-23",
+    "2027-03-24"
+   ]
+  },
+  {
+   "gruppe": "telemark",
+   "kommune": "4003",
+   "navn": "Skien",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "telemark",
+   "kommune": "4014",
+   "navn": "Kragerø",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "uklart"
+  },
+  {
+   "gruppe": "telemark",
+   "kommune": "4020",
+   "navn": "Midt-Telemark",
+   "år": "2027-28",
+   "felt": "kommune rute",
+   "uttrekk": "telemark-felles-2027-28",
+   "kontroll": null
+  },
+  {
+   "gruppe": "telemark",
+   "kommune": "4020",
+   "navn": "Midt-Telemark",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "ikke_funnet"
+  },
+  {
+   "gruppe": "troms",
+   "rute": "tromso-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "troms",
+   "rute": "tromso-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-03-24"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "troms",
+   "rute": "ibestad-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-13",
+    "2026-08-14"
+   ]
+  },
+  {
+   "gruppe": "troms",
+   "rute": "karlsoy-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-03-22",
+    "2027-03-23",
+    "2027-03-24"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "troms",
+   "rute": "harstad-2027-28",
+   "felt": "status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "troms",
+   "rute": "bardu-2026-27-k",
+   "felt": "ny rute i kontroll",
+   "kontroll": {
+    "status": "vedtatt",
+    "skolestart": "2026-08-17"
+   }
+  },
+  {
+   "gruppe": "troms",
+   "kommune": "5503",
+   "navn": "Harstad",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "troms",
+   "kommune": "5520",
+   "navn": "Bardu",
+   "år": "2026-27",
+   "felt": "kommune rute",
+   "uttrekk": null,
+   "kontroll": "bardu-2026-27-k"
+  },
+  {
+   "gruppe": "troms",
+   "kommune": "5520",
+   "navn": "Bardu",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "ikke_funnet",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "troms",
+   "kommune": "5546",
+   "navn": "Kvænangen",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "forslag"
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "selbu-2026-27",
+   "felt": "status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "skaun-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2026-08-14",
+    "2027-05-07"
+   ]
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "skaun-2027-28",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2027-11-05",
+    "2028-05-26"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "rindal-2026-27",
+   "felt": "planleggingsdager_sfo",
+   "kun_uttrekk": [
+    "2026-08-13",
+    "2026-08-14",
+    "2026-10-28",
+    "2027-04-16",
+    "2027-05-07"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "rindal-2026-27",
+   "felt": "planleggingsdager_barnehage",
+   "kun_uttrekk": [
+    "2026-08-13",
+    "2026-08-14",
+    "2026-10-28",
+    "2027-04-16",
+    "2027-06-21"
+   ],
+   "kun_kontroll": []
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "hitra-2027-28",
+   "felt": "elevfrie dager",
+   "kun_uttrekk": [],
+   "kun_kontroll": [
+    "2027-12-23",
+    "2027-12-24",
+    "2027-12-27",
+    "2027-12-28",
+    "2027-12-29",
+    "2027-12-30",
+    "2027-12-31",
+    "2028-01-03",
+    "2028-01-04"
+   ]
+  },
+  {
+   "gruppe": "trondelag",
+   "rute": "hitra-2027-28",
+   "felt": "beregnede skoledager",
+   "uttrekk": 198,
+   "kontroll": 189
+  },
+  {
+   "gruppe": "trondelag",
+   "kommune": "5007",
+   "navn": "Namsos",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "trondelag",
+   "kommune": "5032",
+   "navn": "Selbu",
+   "år": "2026-27",
+   "felt": "kommune status",
+   "uttrekk": "vedtatt",
+   "kontroll": "kunngjort"
+  },
+  {
+   "gruppe": "trondelag",
+   "kommune": "5038",
+   "navn": "Verdal",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  },
+  {
+   "gruppe": "trondelag",
+   "kommune": "5041",
+   "navn": "Snåsa",
+   "år": "2027-28",
+   "felt": "kommune status",
+   "uttrekk": "uklart",
+   "kontroll": "vedtatt"
+  }
+ ]
+}

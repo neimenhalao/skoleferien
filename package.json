@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "private": true,
+  "name": "skoleferien",
+  "devDependencies": {
+    "mapshaper": "^0.6.102",
+    "sharp": "^0.34.5"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/",
+    "serve": "node tools/serve.mjs",
+    "sammenlign": "node tools/sammenlign.mjs",
+    "sammenstill": "node tools/sammenstill.mjs",
+    "kart": "node tools/lag-kart.mjs",
+    "og": "node tools/lag-og.mjs"
+  }
+}

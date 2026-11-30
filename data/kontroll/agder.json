@@ -1,0 +1,1603 @@
+{
+ "gruppe": "agder",
+ "rolle": "kontroll",
+ "dato": "2026-11-30",
+ "ferdig": true,
+ "ruter": [
+  {
+   "statusdato": "2023-12-08",
+   "vedtak": "Fastsatt av RKG oppvekst og utdanning Agder 8. desember 2023 (ordlyd i Lindesnes sin forskrift, kunngjort 20.12.2024). Hver kommune har i tillegg egen forskrift/publisering med samme datoer.",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2023-12-08-2570",
+     "tittel": "Forskrift om skolerute 2026-2027, Lindesnes kommune",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-06-17-1635",
+     "tittel": "Forskrift skolerute 2025-2027, Vegårshei (viser til RKG 8.12.2023)",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-11-27-2380",
+     "tittel": "Forskrift om skole- og feriedager 2026-2027, Risør",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie uke 40: 28. september–2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Siste skoledag før jul, fredag 18. desember; Skolestart tirsdag 5. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie uke 8: 22. februar–26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Påskeferie fra og med 22. mars til og med tirsdag 30. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Skolefri dag fredag 6. november (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Planleggingsdager for skolene (Lindesnes): 10., 11., 12. aug, 6. nov, 4. jan, 30. mars (alle unntatt 6. nov ligger utenfor elevenes skoledager). Skolestart etter jul tirsdag 5. januar, derfor juleferie til=2027-01-04.",
+   "id": "agder-felles-2026-27",
+   "navn": "Felles skolerute for Agder 2026/27 (RKG Oppvekst og utdanning Agder)",
+   "skoleår": "2026-27",
+   "type": "regional",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Forslag fra RKG Oppvekst og utdanning, KS Agder og Statsforvalter i Agder (sendt kommunene 16.10.2024); kunngjort som lokal forskrift i bl.a. Vennesla (12.2.2026), Tvedestrand (17.6.2026), Bykle (8.9.2026), Gjerstad (17.9.2026), Lillesand (28.10.2026). Risør har bare høringsutkast.",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-10-28-2250",
+     "tittel": "Forskrift skolerute 2027-2028 og 2028-2029, Lillesand",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-06-17-1757",
+     "tittel": "Forskrift 2027-2028, Tvedestrand",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-09-17-1843",
+     "tittel": "Forskrift 2027-2028, Gjerstad",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-09-08-1817",
+     "tittel": "Forskrift 2027-2028, Bykle",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-02-12-1063",
+     "tittel": "Forskrift 2027-2028, Vennesla",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.risor.kommune.no/_f/p1/id170e2f9-459d-4af2-8a73-c515f038a40a/skoleruta-2027-2028-horingsutkast.pdf",
+     "tittel": "Risør: høringsutkast 2027-2028",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-19",
+   "siste_skoledag": "2028-06-22",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie uke 40 (4.–8. oktober)"
+    },
+    "juleferie": {
+     "fra": "2027-12-22",
+     "til": "2028-01-03",
+     "kildetekst": "Siste skoledag 21. desember; Første skoledag 4. januar"
+    },
+    "vinterferie": {
+     "fra": "2028-02-21",
+     "til": "2028-02-25",
+     "kildetekst": "Vinterferie uke 8 (21.–25. februar)"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-17",
+     "kildetekst": "Påskeferie (10. til og med mandag 17. april)"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-12",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fri 12. november (Sørlandske lærerstevne)"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Samme datoer i alle kommunene som følger felles rute (Farsund, Flekkefjord og Sirdal har egne varianter: påskeferie til 18. april og siste skoledag 23. juni). Trykkfeil: Bykle «17. mars» (skal være april), Risør «6. juni» for 2. pinsedag (5. juni), Vennesla feil ukedag for siste skoledag. Siste skoledag før jul tirsdag 21. des.",
+   "id": "agder-felles-2027-28",
+   "navn": "Felles skolerute for Agder 2027/28 (RKG Oppvekst og utdanning Agder)",
+   "skoleår": "2027-28",
+   "type": "regional",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende skolerute uten forbehold (ingen vedtaksdato oppgitt).",
+   "kilder": [
+    {
+     "url": "https://www.kristiansand.kommune.no/navigasjon/barnehage-og-skole/skole-og-sfo/skoleruta/",
+     "tittel": "Skoleruta – Kristiansand kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "28.-30. september og 1.-2. oktober: Høstferie uke 40"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Desember 21. Juleferie; Januar 5. Skolestart"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "22.-26. Vinterferie uke 8"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Mars 22.-30. Påskeferie"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fridag (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fridag 7. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": true,
+   "skoledager": null,
+   "merknad": "Datoene er identiske med Agder-ruta. Kommunale barnehager stengt julaften og nyttårsaften 2026 og uke 28-30 i 2027; SFO stengt uke 27-30 (ikke planleggingsdager). Enkelte skoler kan justere noe på standardruta. Antall skoledager oppgis ikke.",
+   "id": "kristiansand-2026-27",
+   "navn": "Skoleruta 2026-2027, Kristiansand kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende skolerute uten forbehold (ingen vedtaksdato oppgitt).",
+   "kilder": [
+    {
+     "url": "https://www.kristiansand.kommune.no/navigasjon/barnehage-og-skole/skole-og-sfo/skoleruta/",
+     "tittel": "Skoleruta – Kristiansand kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-19",
+   "siste_skoledag": "2028-06-22",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "Oktober 4.-8. Høstferie uke 40"
+    },
+    "juleferie": {
+     "fra": "2027-12-22",
+     "til": "2028-01-03",
+     "kildetekst": "Desember 21. Siste skoledag før juleferie; Januar 4. Skolestart"
+    },
+    "vinterferie": {
+     "fra": "2028-02-21",
+     "til": "2028-02-25",
+     "kildetekst": "21.-25. Vinterferie uke 8"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-17",
+     "kildetekst": "April 10. - 17. Påskeferie"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-12",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fridag (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Fridag 26. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": true,
+   "skoledager": null,
+   "merknad": "Datoene er identiske med Agder-ruta 2027/28. Barnehager stengt uke 28-30 i 2028, SFO uke 27-30.",
+   "id": "kristiansand-2027-28",
+   "navn": "Skoleruta 2027-2028, Kristiansand kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som gjeldende ferie og fridager uten forbehold.",
+   "kilder": [
+    {
+     "url": "https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoleruta-ferie-og-fridager/",
+     "tittel": "Skoleruta – ferie og fridager, Grimstad",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie uke 40: 28. september–2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Siste skoledag før jul, fredag 18. desember; Skolestart tirsdag 5. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie uke 8: 22. februar–26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Påskeferie fra og med 22. mars til og med tirsdag 30. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Skolefri dag fredag 6. november (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": true,
+   "skoledager": 190,
+   "merknad": "Holviga barneskole avviker: skolestart onsdag 12. august, har skole 6. november, skolestart etter jul mandag 4. januar, planleggingsdager 5., 10. og 11. mai. Øvrige skoler lik Agder-ruta.",
+   "id": "grimstad-2026-27",
+   "navn": "Ferie og fridager 2026/2027, Grimstad kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Høring hos skolene; planlagt vedtatt i kommunestyret 11. februar 2027. «NB! Dette er bare forslag».",
+   "kilder": [
+    {
+     "url": "https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoleruta-ferie-og-fridager/",
+     "tittel": "Skoleruta – ferie og fridager, Grimstad (sist endret 23.11.2026)",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-19",
+   "siste_skoledag": "2028-06-22",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie: Uke 40"
+    },
+    "juleferie": {
+     "fra": "2027-12-21",
+     "til": "2028-01-03",
+     "kildetekst": "Juleferie fra: 21. desember 2027; Skolestart etter juleferie: 4. januar 2028"
+    },
+    "vinterferie": {
+     "fra": "2028-02-21",
+     "til": "2028-02-25",
+     "kildetekst": "Vinterferie: Uke 8"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-17",
+     "kildetekst": "Påskeferie: 10. april 2028 – 17. april 2028"
+    }
+   },
+   "andre_fridager": [],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Forslaget oppgir bare ukenummer for høst- og vinterferie (omregnet til 4.-8. okt og 21.-25. feb). «Juleferie fra 21. desember» lest bokstavelig (fra=2027-12-21); i Agder-ruta er 21. des siste skoledag, så fra kan være 22. des. Ingen fridager oppgitt (verken 12. nov eller 26. mai).",
+   "id": "grimstad-2027-28-forslag",
+   "navn": "Forslag til skolerute 2027/2028, Grimstad kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "forslag"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Publisert av kommunen som skoleruter 2026-2027 uten forbehold.",
+   "kilder": [
+    {
+     "url": "https://www.lillesand.kommune.no/Skolerute.html",
+     "tittel": "Skoleruter – Lillesand kommune",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie uke 40, 28.9 - 2.10"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-01",
+     "kildetekst": "Siste skoledag før jul fredag 18. desember; Skolestart mandag 4. jan"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie uke 8, 22.-26-februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Påskeferie 22.-30. mars, skolestart 31. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-05",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fri torsdag 5. november (planleggingsdag)"
+    },
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fri fredag 6. november (planleggingsdag)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fri fredag 7. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Avviker fra Agder-ruta: to planleggingsdager i november (5. og 6.) og skolestart etter jul mandag 4. januar. Høst 85 + vår 105 = 190.",
+   "id": "lillesand-2026-27",
+   "navn": "Skoleåret 2026-2027, Lillesand kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": "2025-11-06",
+   "vedtak": "Fastsett administrativt av Valle kommune 6. november 2025 etter delegert mynde (Lovdata, kunngjort 7.11.2025). Gjeld Valle skule.",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-11-06-2225",
+     "tittel": "Forskrift om skule- og feriedagar 2026-2027, Valle",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.valle.kommune.no/tenester/barn-skule-og-familie/valle-skule/ferie-og-fridagar-i-skulen/",
+     "tittel": "Ferie og fridagar i skulen, Valle",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-17",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Haustferie veke 40; 28 - 30. september, 1. - 2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Siste skuledag før jol fredag 18. desember; 5. januar Første skuledag etter jol"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie veke 8; 22. - 26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-29",
+     "kildetekst": "Påskeferie frå 22. mars til og med måndag 29. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "fridag",
+     "beskrivelse": "Fri fredag 6. november"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt dag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Avviker fra Agder-ruta: påskeferie til og med mandag 29. mars (ikke 30.) og siste skoledag torsdag 17. juni (ikke 18.). Skoledager mars 17 og juni 13 bekrefter dette.",
+   "id": "valle-2026-27",
+   "navn": "Forskrift om skule- og feriedagar 2026-2027, Valle kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": "2024-03-13",
+   "vedtak": "Fastsett av utval for oppvekst og levekår 13. mars 2024; endra ved forskrift 5. feb 2026 nr. 162.",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2024-03-13-2483",
+     "tittel": "Forskrift om skule- og feriedagar 2026-2027, Sirdal",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "28. september til 2. oktober Haustferie"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "21. desember–4. januar Juleferie (første skuledag 5. januar)"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "22.–26. februar Vinterferie"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "22.–30. mars Påskeferie"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "fridag",
+     "beskrivelse": "Fridag 6. november"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Fridag 7. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": true,
+   "skoledager": null,
+   "merknad": "Sinnes skule følgjer Rogaland: ekstra skuledag i august, haustferie 5.–9. okt, fridag 13. nov (ikke 6.), vinterferie 15.–19. feb, siste skuledag 17. juni. Skulane kan gjere unntak. Kilden oppgir ikke antall skoledager.",
+   "id": "sirdal-2026-27",
+   "navn": "Forskrift om skule- og feriedagar 2026-2027, Sirdal kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": "2025-06-17",
+   "vedtak": "Vegårshei kommunestyre 17. juni 2025 (forskrift 2025-2027, Lovdata, kunngjort 13.8.2025).",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-06-17-1635",
+     "tittel": "Forskrift skolerute 2025-2027, Vegårshei",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.vegarshei.kommune.no/tjenester/barnehage-og-skole/skole/skolerute-ferier-og-fridager/",
+     "tittel": "Skolerute – ferier og fridager, Vegårshei",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Uke 40 Høstferie 28.09-02.10"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "18. desember Siste skoledag før juleferien; 5. januar (tirsdag) Første skoledag etter juleferien"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Uke 8 Vinterferie 22.02-26.02"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "19. mars Siste skoledag før påskeferien; 31. mars (onsdag) Første skoledag etter påskeferien"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "planleggingsdag",
+     "beskrivelse": "Planleggingsdag (jobbes inn med to ettermiddager à 3,5 t)"
+    }
+   ],
+   "planleggingsdager_sfo": [
+    {
+     "dato": "2026-08-10",
+     "beskrivelse": "SFO planleggingsdag"
+    },
+    {
+     "dato": "2026-08-11",
+     "beskrivelse": "SFO planleggingsdag"
+    }
+   ],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Skolens planleggingsdager 10.-12. august 2026 (før skolestart). Elevdatoene ellers identiske med Agder-ruta. Forskriften har trykkfeil «Siste skoledag fredag 18. mai» (skal være juni).",
+   "id": "vegarshei-2026-27",
+   "navn": "Skolerute 2026-2027, Vegårshei kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": "2026-05-06",
+   "vedtak": "Fastsatt av kommunedirektøren etter delegasjon i forskrift om skolerute (kommunestyret 19.9.2024). PDF-versjon 06.05.26 (statusdato utledet fra filnavn).",
+   "kilder": [
+    {
+     "url": "https://www.lyngdal.kommune.no/globalassets/skoleruta/skoleruta-skolearet-2026-2027-versjon-060526.pdf",
+     "tittel": "Skoleruta 2026-2027, Lyngdal",
+     "type": "pdf",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2024-09-19-2285",
+     "tittel": "Forskrift om skolerute, Lyngdal",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie uke 40 (28. september - 2. oktober)"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Siste skoledag fredag 18. desember. Juleferie 21. desember - 4. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie uke 8: 22. februar - 26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Påskeferie fra og med 22. mars til og med tirsdag 30. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Skolefri dag fredag 6. november"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Innklemt fredag 7. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [
+    {
+     "dato": "2026-08-10",
+     "beskrivelse": "SFO planleggingsdag"
+    },
+    {
+     "dato": "2026-08-11",
+     "beskrivelse": "SFO planleggingsdag"
+    },
+    {
+     "dato": "2026-08-12",
+     "beskrivelse": "SFO planleggingsdag"
+    },
+    {
+     "dato": "2026-11-06",
+     "beskrivelse": "SFO planleggingsdag"
+    },
+    {
+     "dato": "2027-01-04",
+     "beskrivelse": "SFO planleggingsdag"
+    },
+    {
+     "dato": "2027-03-30",
+     "beskrivelse": "SFO stengt"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "SFO stengt"
+    }
+   ],
+   "planleggingsdager_barnehage": [
+    {
+     "dato": "2026-11-06",
+     "beskrivelse": "Barnehage planleggingsdag"
+    },
+    {
+     "dato": "2027-01-04",
+     "beskrivelse": "Planleggingsdag bare Lyngtua og Nygård"
+    },
+    {
+     "dato": "2027-03-30",
+     "beskrivelse": "Barnehage planleggingsdag"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Barnehage planleggingsdag"
+    },
+    {
+     "dato": "2027-06-25",
+     "beskrivelse": "Planleggingsdag bare Konsmo og Byremo"
+    },
+    {
+     "dato": "2027-08-16",
+     "beskrivelse": "Barnehageårets planleggingsdag (PDF: «16. og 17. august 2027»)"
+    },
+    {
+     "dato": "2027-08-17",
+     "beskrivelse": "Barnehageårets planleggingsdag"
+    }
+   ],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Skolens planleggingsdager: 10., 11., 12. aug, 6. nov, 4. jan, 30. mars (ligger i påskeferien), 7. mai; 25. juni er «fri» for skolen (etter siste skoledag). Barnehagenes 10. og 11. aug 2026 tilhører barnehageåret 2025/26. Elevdatoene er identiske med Agder-ruta.",
+   "id": "lyngdal-2026-27",
+   "navn": "Skoleruta 2026 – 2027, Lyngdal kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": "2025-01-21",
+   "vedtak": "Fastsatt av kommunedirektøren 21. januar 2025 etter delegert myndighet (Lovdata, kunngjort 15.8.2025).",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-01-21-1648",
+     "tittel": "Forskrift om skole- og feriedager 2026-2027, Evje og Hornnes",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.e-h.kommune.no/vare-tjenester/barnehage-og-skole/skole/skoleruta-ferie-og-fridager/",
+     "tittel": "Skolerute – elevenes ferie og fridager",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.e-h.kommune.no/vare-tjenester/barnehage-og-skole/barnehage/ferie-og-fridager/",
+     "tittel": "Ferie- og fridager i kommunale barnehager",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie uke 40: 28. september–2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Siste skoledag før jul, fredag 18. desember; Skolestart tirsdag 5. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie uke 8: 22. februar–26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Påskeferie fra og med 22. mars til og med tirsdag 30. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Skolefri dag fredag 6. november (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [
+    {
+     "dato": "2026-08-03",
+     "beskrivelse": "Planleggingsdag barnehage"
+    },
+    {
+     "dato": "2026-08-04",
+     "beskrivelse": "Planleggingsdag barnehage"
+    },
+    {
+     "dato": "2026-11-06",
+     "beskrivelse": "Planleggingsdag barnehage"
+    },
+    {
+     "dato": "2027-01-04",
+     "beskrivelse": "Planleggingsdag barnehage"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Planleggingsdag barnehage"
+    }
+   ],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Elevdatoene er identiske med Agder-ruta. Juleferie «fra og med 19. desember».",
+   "id": "evje-og-hornnes-2026-27",
+   "navn": "Forskrift om skole- og feriedager 2026-2027, Evje og Hornnes kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Siden sier «Dette vedtas av bystyret for hvert skoleår» og viser skoleruta uten forbehold; ingen dato/saksnummer.",
+   "kilder": [
+    {
+     "url": "https://www.flekkefjord.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+     "tittel": "Skolerute – Flekkefjord",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    },
+    {
+     "url": "https://www.flekkefjord.kommune.no/tjenester/barnehage-og-skole/barnehage/ferie-og-fridager-i-barnehagen/",
+     "tittel": "Ferie og fridager i barnehagen",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2026-08-13",
+   "siste_skoledag": "2027-06-18",
+   "ferier": {
+    "høstferie": {
+     "fra": "2026-09-28",
+     "til": "2026-10-02",
+     "kildetekst": "Høstferie uke 40: 28. september–2. oktober"
+    },
+    "juleferie": {
+     "fra": "2026-12-21",
+     "til": "2027-01-04",
+     "kildetekst": "Siste skoledag før jul, fredag 18. desember; Skolestart tirsdag 5. januar"
+    },
+    "vinterferie": {
+     "fra": "2027-02-22",
+     "til": "2027-02-26",
+     "kildetekst": "Vinterferie uke 8: 22. februar–26. februar"
+    },
+    "påskeferie": {
+     "fra": "2027-03-22",
+     "til": "2027-03-30",
+     "kildetekst": "Påskeferie fra og med 22. mars til og med tirsdag 30. mars"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2026-11-06",
+     "type": "planleggingsdag",
+     "beskrivelse": "Skolefri dag fredag 6. november (Sørlandsk lærerstevne)"
+    },
+    {
+     "dato": "2027-05-07",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [
+    {
+     "dato": "2026-08-10",
+     "beskrivelse": "Fag-/planleggingsdag"
+    },
+    {
+     "dato": "2026-08-11",
+     "beskrivelse": "Fag-/planleggingsdag"
+    },
+    {
+     "dato": "2026-11-06",
+     "beskrivelse": "Fag-/planleggingsdag"
+    },
+    {
+     "dato": "2027-01-04",
+     "beskrivelse": "Fag-/planleggingsdag"
+    },
+    {
+     "dato": "2027-03-24",
+     "beskrivelse": "Barnehagen stengt"
+    },
+    {
+     "dato": "2027-03-30",
+     "beskrivelse": "Fag-/planleggingsdag"
+    },
+    {
+     "dato": "2027-05-07",
+     "beskrivelse": "Fag-/planleggingsdag"
+    }
+   ],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Elevdatoene er identiske med Agder-ruta. Siden oppgir ikke antall skoledager. Barnehagedatoene gjelder kommunale barnehager.",
+   "id": "flekkefjord-2026-27",
+   "navn": "Skolerute 2026/2027, Flekkefjord kommune",
+   "skoleår": "2026-27",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": null,
+   "vedtak": "Publisert som skolerute 27/28 uten forbehold; siden sier at ruta vedtas av bystyret.",
+   "kilder": [
+    {
+     "url": "https://www.flekkefjord.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+     "tittel": "Skolerute – Flekkefjord",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-19",
+   "siste_skoledag": "2028-06-23",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie 40 oktober - 8. oktober (uke 40)"
+    },
+    "juleferie": {
+     "fra": "2027-12-22",
+     "til": "2028-01-03",
+     "kildetekst": "Siste skoledag før jul: Tirsdag 21. desember; Skolestart tirsdag 4. januar"
+    },
+    "vinterferie": {
+     "fra": "2028-02-21",
+     "til": "2028-02-25",
+     "kildetekst": "Vinterferie 21. februar - 25. februar (uke 8)"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-18",
+     "kildetekst": "Påskeferie fra og med 10. april til og med tirsdag 18. april"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-12",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fri 12. november (Sørlandske lærerstevne)"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": null,
+   "merknad": "Avviker fra Agder-ruta: påskeferie til og med tirsdag 18. april og siste skoledag fredag 23. juni (Agder: 17. april og 22. juni). Skoledager oppgitt per halvår (83 + 107), ikke totalt. Trykkfeil «Høstferie 40 oktober - 8. oktober» (skal være 4.-8. okt).",
+   "id": "flekkefjord-2027-28",
+   "navn": "Skolerute 2027/2028, Flekkefjord kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "vedtatt"
+  },
+  {
+   "statusdato": "2025-02-13",
+   "vedtak": "Farsund kommunestyre 13. februar 2025 (Lovdata, kunngjort 8.4.2025).",
+   "kilder": [
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2025-02-13-623",
+     "tittel": "Forskrift om skole- og feriedager 2027-2028, Farsund",
+     "type": "lovdata",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-19",
+   "siste_skoledag": "2028-06-23",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "Høstferie 4. oktober–8. oktober (uke 40)"
+    },
+    "juleferie": {
+     "fra": "2027-12-22",
+     "til": "2028-01-03",
+     "kildetekst": "Siste skoledag før jul: Tirsdag 21. desember; Skolestart tirsdag 4. januar"
+    },
+    "vinterferie": {
+     "fra": "2028-02-21",
+     "til": "2028-02-25",
+     "kildetekst": "Vinterferie 21. februar–25. februar (uke 8)"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-18",
+     "kildetekst": "Påskeferie fra og med 10. april til og med tirsdag 18. april"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-12",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fri 12. november (Sørlandske lærerstevne)"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Inneklemt fredag etter Kristi himmelfartsdag"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": false,
+   "skoledager": 190,
+   "merknad": "Avviker fra Agder-ruta: påskeferie til tirsdag 18. april og siste skoledag fredag 23. juni. Skoledager april 13 og juni 16 bekrefter dette.",
+   "id": "farsund-2027-28",
+   "navn": "Forskrift om skole- og feriedager 2027-2028, Farsund kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "kunngjort"
+  },
+  {
+   "statusdato": "2026-11-26",
+   "vedtak": "Høyring, frist 13.01.2027 (kunngjort 26.11.2026). Forskrifta skal fastsetjast av utval for oppvekst og levekår.",
+   "kilder": [
+    {
+     "url": "https://www.sirdal.kommune.no/kunngjoringer/arkiv-for-kunngjoringer/2026-11-26-hoyring-skulerute-for-elevar-skuleara-2027-2028-og-2028-2029.-horingsfrist-13.01.27",
+     "tittel": "Høyring: Skulerute 2027/2028 og 2028/2029, Sirdal",
+     "type": "nettside",
+     "hentet": "2026-11-30"
+    }
+   ],
+   "skolestart": "2027-08-19",
+   "siste_skoledag": "2028-06-23",
+   "ferier": {
+    "høstferie": {
+     "fra": "2027-10-04",
+     "til": "2027-10-08",
+     "kildetekst": "4.-8.oktober (veke 40) Haustferie"
+    },
+    "juleferie": {
+     "fra": "2027-12-22",
+     "til": "2028-01-03",
+     "kildetekst": "22. desember – 3. januar Juleferie (siste før jul: 21/12, fyrste etter jul 4.januar)"
+    },
+    "vinterferie": {
+     "fra": "2028-02-21",
+     "til": "2028-02-25",
+     "kildetekst": "21.-25. februar (veke 8) Vinterferie"
+    },
+    "påskeferie": {
+     "fra": "2028-04-10",
+     "til": "2028-04-18",
+     "kildetekst": "10.-18.april Påskeferie"
+    }
+   },
+   "andre_fridager": [
+    {
+     "dato": "2027-11-12",
+     "type": "planleggingsdag",
+     "beskrivelse": "Fridag (Planleggingsdag)"
+    },
+    {
+     "dato": "2028-05-26",
+     "type": "fridag",
+     "beskrivelse": "Fridag 26. mai"
+    }
+   ],
+   "planleggingsdager_sfo": [],
+   "planleggingsdager_barnehage": [],
+   "planleggingsdager_per_skole": true,
+   "skoledager": null,
+   "merknad": "Høringsforslag. Sinnes skule følgjer Rogaland: haustferie 11.-15. okt, vinterferie 28. feb–3. mars. Skoledager ikke oppgitt. Samme avvik som Farsund/Flekkefjord: påske til 18. april, siste skoledag 23. juni.",
+   "id": "sirdal-2027-28-forslag",
+   "navn": "Høyringsforslag: skule- og feriedagar 2027-2028, Sirdal kommune",
+   "skoleår": "2027-28",
+   "type": "kommune",
+   "status": "forslag"
+  }
+ ],
+ "kommuner": [
+  {
+   "kommunenummer": "4201",
+   "navn": "Risør",
+   "kilde_kommune": "https://www.risor.kommune.no/tjenester/barnehage-og-skole/skole/viktige-datoer-ferie-og-fridager-2/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-11-27-2380",
+    "merknad": "Kommunestyret vedtok forskriften 27.11.2025 (kunngjort 2.12.2025). Datoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "forslag",
+    "kilde": "https://www.risor.kommune.no/_f/p1/id170e2f9-459d-4af2-8a73-c515f038a40a/skoleruta-2027-2028-horingsutkast.pdf",
+    "merknad": "Bare høringsutkast (frist 6.10.2026, vedtaksdato blank). Utkastet sier det samsvarer med RKG/KS Agder/Statsforvalterens forslag. Trykkfeil «Fri 6. juni (2. pinsedag)» (skal være 5. juni).",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4202",
+   "navn": "Grimstad",
+   "kilde_kommune": "https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoleruta-ferie-og-fridager/",
+   "2026-27": {
+    "rute": "grimstad-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoleruta-ferie-og-fridager/",
+    "merknad": "Elevdatoene identiske med Agder-ruta; Holviga barneskole avviker.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "grimstad-2027-28-forslag",
+    "status": "forslag",
+    "kilde": "https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoleruta-ferie-og-fridager/",
+    "merknad": "Forslag ute på høring, planlagt vedtatt i kommunestyret 11.2.2027.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4203",
+   "navn": "Arendal",
+   "kilde_kommune": "https://www.arendal.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.arendal.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+    "merknad": "Kommunen publiserer skoleruta 2026/2027 uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv. Ingen skolerute-forskrift funnet i Lovdata-registeret (bare permisjon og SFO).",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Arendal-siden har seksjonen «Skoleruta 2027/2028» merket «Kommer». Nytt søk fant ingen vedtatt rute eller forskrift.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4204",
+   "navn": "Kristiansand",
+   "kilde_kommune": "https://www.kristiansand.kommune.no/navigasjon/barnehage-og-skole/skole-og-sfo/skoleruta/",
+   "2026-27": {
+    "rute": "kristiansand-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.kristiansand.kommune.no/navigasjon/barnehage-og-skole/skole-og-sfo/skoleruta/",
+    "merknad": "Publisert uten forbehold. Datoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "kristiansand-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.kristiansand.kommune.no/navigasjon/barnehage-og-skole/skole-og-sfo/skoleruta/",
+    "merknad": "Publisert uten forbehold. Datoene identiske med Agder-ruta 2027/28.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4205",
+   "navn": "Lindesnes",
+   "kilde_kommune": "https://www.lindesnes.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2023-12-08-2570",
+    "merknad": "Forskrift fastsatt av RKG oppvekst og utdanning Agder, lagt ut som Lindesnes sin forskrift.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.lindesnes.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+    "merknad": "Publisert på kommunens side uten forbehold; Lovdata-forskrift ikke sjekket.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4206",
+   "navn": "Farsund",
+   "kilde_kommune": "https://www.farsund.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-11-20-3693",
+    "merknad": "Farsund-forskrift (utvalg for levekår 20.11.2024). Datoene identiske med Agder-ruta; trykkfeil «Siste skoledag fredag 23. juni» (skal være 18. juni) og §1 sier 2027-2028.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "farsund-2027-28",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-02-13-623",
+    "merknad": "Egen rute: påske til 18. april og siste skoledag 23. juni.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4207",
+   "navn": "Flekkefjord",
+   "kilde_kommune": "https://www.flekkefjord.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+   "2026-27": {
+    "rute": "flekkefjord-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.flekkefjord.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+    "merknad": "Elevdatoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "flekkefjord-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.flekkefjord.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+    "merknad": "Egen rute: påske til 18. april, siste skoledag 23. juni.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4211",
+   "navn": "Gjerstad",
+   "kilde_kommune": "https://www.gjerstad.kommune.no/tjenester/skole/skoleruta-og-permisjon-fra-undervisning/",
+   "2026-27": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Kommunens side viser bare 2025/26 og 2024/25. Nytt søk (Lovdata-register + nett) fant ingen 2026-27-forskrift; bare tredjepartssider.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-09-17-1843",
+    "merknad": "Kommunestyret 17.9.2026. Datoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4212",
+   "navn": "Vegårshei",
+   "kilde_kommune": "https://www.vegarshei.kommune.no/tjenester/barnehage-og-skole/skole/skolerute-ferier-og-fridager/",
+   "2026-27": {
+    "rute": "vegarshei-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-06-17-1635",
+    "merknad": "Kommunestyret 17.6.2025.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.vegarshei.kommune.no/tjenester/barnehage-og-skole/skole/skolerute-ferier-og-fridager/",
+    "merknad": "Skolerute 2027-2028 publisert uten forbehold (forskriften fra 2025 dekker bare til 2027). Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4213",
+   "navn": "Tvedestrand",
+   "kilde_kommune": "https://www.tvedestrand.kommune.no/tjenester/barnehage-og-skole/skoler/skolerute-og-permisjon-fra-undervisning/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-11-19-2969",
+    "merknad": "Kommunestyret 19.11.2025, endret 11.2.2026 (innholdet etter endring lest). Trykkfeil «Skolestart mandag 5. januar» (5. jan 2027 er tirsdag; 19 skoledager i januar tyder på 5. jan).",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-06-17-1757",
+    "merknad": "Kommunestyret 17.6.2026.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4214",
+   "navn": "Froland",
+   "kilde_kommune": "https://www.froland.kommune.no/tjenester/skole-og-barnehage/skole/ferier-og-fridager/skoleruta/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.froland.kommune.no/tjenester/skole-og-barnehage/skole/ferier-og-fridager/skoleruta/skoleruta-2026-2027/",
+    "merknad": "Publisert uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.froland.kommune.no/tjenester/skole-og-barnehage/skole/ferier-og-fridager/skoleruta/skoleruta-2027-2028/",
+    "merknad": "Publisert uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4215",
+   "navn": "Lillesand",
+   "kilde_kommune": "https://www.lillesand.kommune.no/Skolerute.html",
+   "2026-27": {
+    "rute": "lillesand-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.lillesand.kommune.no/Skolerute.html",
+    "merknad": "Avviker fra Agder-ruta (fri 5. og 6. nov, skolestart 4. jan).",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-10-28-2250",
+    "merknad": "Bystyret 28.10.2026; datoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4216",
+   "navn": "Birkenes",
+   "kilde_kommune": "https://www.birkenes.kommune.no/innhold/barnehage-og-skole/generell-informasjon/skolerute/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.birkenes.kommune.no/globalassets/skolerute-for-birkenes-2026-2027.pdf",
+    "merknad": "Publisert som «Skolerute for Birkenes 2026-2027» uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ingen 2027-28 funnet på kommunens side.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4217",
+   "navn": "Åmli",
+   "kilde_kommune": "https://www.amli.kommune.no/tenester/barnehage-og-skule/skule/skuleruta-ferie-og-fridagar/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.amli.kommune.no/tenester/barnehage-og-skule/skule/skuleruta-ferie-og-fridagar/",
+    "merknad": "Publisert uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv. Trykkfeil «Vinterferie 22.-28.» (skal være 22.-26.).",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ingen 2027-28 funnet på kommunens side.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4218",
+   "navn": "Iveland",
+   "kilde_kommune": "https://www.iveland.kommune.no/tjenester/barnehage-og-skole/iveland-skole/skolerute/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-06-13-2510",
+    "merknad": "Kommunestyret 13.6.2024. Elevdatoene identiske med Agder-ruta (egne planleggingsdager 10.-12. aug, 4. jan, 7. mai). Trykkfeil: vinterferie «t.o.m. tirsdag 30.» (skal være 26. feb).",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.iveland.kommune.no/tjenester/barnehage-og-skole/iveland-skole/skolerute/",
+    "merknad": "Publisert uten forbehold. Elevdatoene identiske med Agder-ruta (planleggingsdager 16.-18. aug, 3. jan).",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4219",
+   "navn": "Evje og Hornnes",
+   "kilde_kommune": "https://www.e-h.kommune.no/vare-tjenester/barnehage-og-skole/skole/skoleruta-ferie-og-fridager/",
+   "2026-27": {
+    "rute": "evje-og-hornnes-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-01-21-1648",
+    "merknad": "Kommunedirektøren 21.1.2025. Datoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Siden dekker bare 2025-26 og 2026-27.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4220",
+   "navn": "Bygland",
+   "kilde_kommune": "https://www.bygland.kommune.no/tenester/barn-oppvekst-og-familie/skule/skulerute/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.bygland.kommune.no/tenester/barn-oppvekst-og-familie/skule/skulerute/",
+    "merknad": "Publisert uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv. Elevene slutter kl. 11:30 siste skoledag.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ingen 2027-28 funnet.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4221",
+   "navn": "Valle",
+   "kilde_kommune": "https://www.valle.kommune.no/tenester/barn-skule-og-familie/valle-skule/ferie-og-fridagar-i-skulen/",
+   "2026-27": {
+    "rute": "valle-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-11-06-2225",
+    "merknad": "Egen rute: påske til 29. mars, siste skoledag 17. juni.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ingen 2027-28 funnet.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4222",
+   "navn": "Bykle",
+   "kilde_kommune": "https://www.bykle.kommune.no/tenester/barnehage-og-skule/skular/skulerute/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-11-19-2796",
+    "merknad": "Kommunedirektøren 19.11.2024.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-09-08-1817",
+    "merknad": "Kommunedirektøren 8.9.2026. Trykkfeil «måndag 17. mars» (skal være april).",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4223",
+   "navn": "Vennesla",
+   "kilde_kommune": "https://www.vennesla.kommune.no/tjenester/barnehage-og-skole/skole/skoleruta-ferie-og-fridager/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-02-12-1062",
+    "merknad": "Kommunestyret 12.2.2026. Datoene identiske med Agder-ruta. Trykkfeil: «mandag 13. august» (torsdag) og «tirsdag 18. juni» (fredag); ekstra planleggingsdag 4. jan.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2026-02-12-1063",
+    "merknad": "Kommunestyret 12.2.2026. Datoene identiske med Agder-ruta (siste skoledag «tirsdag 22. juni» er torsdag).",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4224",
+   "navn": "Åseral",
+   "kilde_kommune": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/skule/skuleruta-ferie-og-fridagar/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-01-23-3360",
+    "merknad": "Hovudutval 23.1.2024. Datoene identiske med Agder-ruta; trykkfeil «Påskeferie 22. mars tom 30. april» (skal være 30. mars). Gjeld Åseral barne- og ungdomsskule.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Ingen 2027-28 funnet.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4225",
+   "navn": "Lyngdal",
+   "kilde_kommune": "https://www.lyngdal.kommune.no/no/skolerute-og-barnehagekalender/",
+   "2026-27": {
+    "rute": "lyngdal-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.lyngdal.kommune.no/globalassets/skoleruta/skoleruta-skolearet-2026-2027-versjon-060526.pdf",
+    "merknad": "Kommunedirektøren fastsetter etter delegasjon. Elevdatoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Kommunesiden har «Skoleruta 2027», men innholdet ga ingen 2027-28-datoer.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4226",
+   "navn": "Hægebostad",
+   "kilde_kommune": "https://haegebostad.kommune.no/tjenester/barn-oppvekst-og-familie/barnehage-skole-og-sfo/skole/skoleruta/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2025-05-08-789",
+    "merknad": "Kommunestyret 8.5.2025 (forskrift 2024-2027). Datoene identiske med Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": null,
+    "status": "ikke_funnet",
+    "kilde": null,
+    "merknad": "Forskriften dekker bare til 2026/27.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4227",
+   "navn": "Kvinesdal",
+   "kilde_kommune": "https://www.kvinesdal.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+   "2026-27": {
+    "rute": "agder-felles-2026-27",
+    "status": "vedtatt",
+    "kilde": "https://www.kvinesdal.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+    "merknad": "Publisert uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "agder-felles-2027-28",
+    "status": "vedtatt",
+    "kilde": "https://www.kvinesdal.kommune.no/tjenester/barnehage-og-skole/skole/ferie-og-fridager-i-skolen/",
+    "merknad": "Publisert uten forbehold. Datoene er identiske med Agder-ruta, men kommunen nevner ikke RKG/felles rute selv.",
+    "påstand_bekreftet": true
+   }
+  },
+  {
+   "kommunenummer": "4228",
+   "navn": "Sirdal",
+   "kilde_kommune": "https://www.sirdal.kommune.no/tjenester/barn-og-oppvekst/skole-og-sfo/skolerute",
+   "2026-27": {
+    "rute": "sirdal-2026-27",
+    "status": "kunngjort",
+    "kilde": "https://lovdata.no/dokument/LF/forskrift/2024-03-13-2483",
+    "merknad": "Egen forskrift med Sinnes-variasjon; elevdatoene ellers som Agder-ruta.",
+    "påstand_bekreftet": true
+   },
+   "2027-28": {
+    "rute": "sirdal-2027-28-forslag",
+    "status": "forslag",
+    "kilde": "https://www.sirdal.kommune.no/kunngjoringer/arkiv-for-kunngjoringer/2026-11-26-hoyring-skulerute-for-elevar-skuleara-2027-2028-og-2028-2029.-horingsfrist-13.01.27",
+    "merknad": "Høring til 13.1.2027.",
+    "påstand_bekreftet": true
+   }
+  }
+ ],
+ "notater": "Kontrollert uavhengig fra kildene. Agder har felles rute (RKG) for 2026/27 og 2027/28; mange kommuner publiserer identiske datoer uten å nevne RKG (påstand_bekreftet=true på grunnlag av identiske datoer). Egne varianter: Valle (påske til 29.3, siste dag 17.6), Lillesand 26/27 (5.+6.11 fri, skolestart 4.1), Farsund/Flekkefjord/Sirdal 27/28 (påske til 18.4, siste dag 23.6). 2027/28 mangler for Arendal, Birkenes, Åmli, E&H, Bygland, Valle, Åseral, Lyngdal, Hægebostad; 2026/27 mangler for Gjerstad. Trykkfeil i flere forskrifter er notert i merknad."
+}
