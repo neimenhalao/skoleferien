@@ -253,8 +253,9 @@ function kommuneSide(k) {
   const r1 = rute(k, '2026-27');
   const v27 = r1 && år1.status !== 'ikke_funnet' ? r1.ferier?.vinterferie : null;
   const h26 = r1 && år1.status !== 'ikke_funnet' ? r1.ferier?.høstferie : null;
+  const j26 = r1 && år1.status !== 'ikke_funnet' ? r1.ferier?.juleferie : null;
   const harNoe = ÅR.some((å) => k.år[å].status !== 'ikke_funnet');
-  const sammendrag = harNoe && r1 ? `<p class="ingress">${esc(k.navn)} har ${v27?.fra ? `<b>vinterferie i ${ukeTekst(v27)}</b> (${esc(periode(v27.fra, v27.til, true))})` : 'vinterferie (dato ikke oppgitt)'}${h26?.fra ? ` og <b>høstferie i ${ukeTekst(h26)}</b> (${esc(periode(h26.fra, h26.til))})` : ''} i skoleåret 2026/27.${r1.siste_skoledag ? ` Siste skoledag før sommerferien er ${ukedagNavn(r1.siste_skoledag)} ${esc(datoKort(r1.siste_skoledag, true))}.` : ''} ${erEndelig(år1.status) ? '' : `Merk: ruta er ${esc(STATUS[år1.status].tekst.toLowerCase())}.`}</p>` : `<p class="ingress">Vi har ikke funnet en sikker kilde for skoleruta i ${esc(k.navn)} ennå. Se kommunens egen side, eller meld fra hvis du vet hvor ruta ligger.</p>`;
+  const sammendrag = harNoe && r1 ? `<p class="ingress">${esc(k.navn)} har ${v27?.fra ? `<b>vinterferie i ${ukeTekst(v27)}</b> (${esc(periode(v27.fra, v27.til, true))})` : 'vinterferie (dato ikke oppgitt)'}${h26?.fra ? ` og <b>høstferie i ${ukeTekst(h26)}</b> (${esc(periode(h26.fra, h26.til))})` : ''} i skoleåret 2026/27.${j26?.fra && j26?.til ? ` Elevene har <b>juleferie</b> på hverdagene ${esc(periode(j26.fra, j26.til, true))}.` : ''}${r1.siste_skoledag ? ` Siste skoledag før sommerferien er ${ukedagNavn(r1.siste_skoledag)} ${esc(datoKort(r1.siste_skoledag, true))}.` : ''} ${erEndelig(år1.status) ? '' : `Merk: ruta er ${esc(STATUS[år1.status].tekst.toLowerCase())}.`}</p>` : `<p class="ingress">Vi har ikke funnet en sikker kilde for skoleruta i ${esc(k.navn)} ennå. Se kommunens egen side, eller meld fra hvis du vet hvor ruta ligger.</p>`;
 
   const seksjoner = ÅR.map((å) => {
     const ko = k.år[å]; const r = rute(k, å);
@@ -289,7 +290,7 @@ ${r.merknad || ko.merknad?.length ? `<details><summary>Merknader fra kontrollen<
 
   const issue = `${REPO}/issues/new?title=${encodeURIComponent(`Feil i skoleruta for ${k.navn} (${k.nr})`)}&body=${encodeURIComponent(`Kommune: ${k.navn} (${k.nr})\nSide: ${BASE}${kUrl(k)}\n\nHva er feil?\n\nHva er riktig, og hvor står det (lenke til kommunens side eller vedtak)?\n\n(Ikke skriv personopplysninger her. Saken er offentlig.)`)}`;
   const title = `Skolerute ${k.navn} 2026/2027 og 2027/2028 – ferier og fridager`;
-  const description = harNoe && v27?.fra ? `Skoleruta for ${k.navn}: vinterferie ${ukeTekst(v27)} 2027, høstferie, jul, påske, siste skoledag og planleggingsdager. Legg ruta inn i Google-, Apple- eller Outlook-kalenderen.` : `Skoleruta for ${k.navn}: status, kilder og kalender. Vi viser bare datoer vi har funnet i kommunens vedtak.`;
+  const description = harNoe && v27?.fra ? `Skoleruta for ${k.navn}: ${j26?.fra && j26?.til ? `juleferie ${periode(j26.fra, j26.til, true)}, ` : ''}vinterferie ${ukeTekst(v27)} 2027, høstferie, påske, siste skoledag og planleggingsdager. Legg ruta inn i Google-, Apple- eller Outlook-kalenderen.` : `Skoleruta for ${k.navn}: status, kilder og kalender. Vi viser bare datoer vi har funnet i kommunens vedtak.`;
   const body = `<div class="indre smal">
 ${smuleHTML([['Skoleferien', '/'], [k.fylke, fylkeU], [k.navn, kUrl(k)]])}
 <h1>Skolerute for ${esc(k.navn)}</h1>
@@ -332,7 +333,7 @@ const FERIETEKST = {
   vinterferie: (s, t) => `Vinterferien ligger i uke 7, 8 eller 9, avhengig av hvor du bor. Kommunene bestemmer selv, ofte sammen med fylkeskommunen på grunn av skoleskyssen. Kartet viser uka for hver kommune slik den står i kommunens vedtak.`,
   høstferie: () => `Høstferien ligger i uke 40 eller 41 i de fleste kommuner. Noen få har en annen uke eller bare noen dager fri.`,
   juleferie: () => `Juleferien starter dagen etter siste skoledag før jul og varer til første skoledag i januar. Datoene under er hverdagene elevene har fri.`,
-  påskeferie: () => `Påskeferien går vanligvis fra mandag før palmesøndag til og med 2. påskedag. Noen kommuner gir også fri dagen etter 2. påskedag.`,
+  påskeferie: () => `Påskeferien går vanligvis fra mandag etter palmesøndag til og med 2. påskedag. Noen kommuner gir også fri dagen etter 2. påskedag.`,
   sommerferie: () => `Sommerferien starter dagen etter siste skoledag. Tabellen viser siste skoledag før sommeren i hver kommune.`,
   skolestart: () => `Skolestart er elevenes første skoledag etter sommerferien. Planleggingsdager for lærerne ligger ofte dagene før.`,
 };
@@ -453,12 +454,25 @@ await write('data/sok.json', JSON.stringify(kommuner.map((k) => [k.navn + (kommu
   const tell = (å) => { const t = { endelig: 0, forslag: 0, uklart: 0, ikke_funnet: 0 }; for (const k of kommuner) { const s = k.år[å].status; t[erEndelig(s) ? 'endelig' : s]++; } return t; };
   const t1 = tell('2026-27'), t2 = tell('2027-28');
   const forklaringer = Object.fromEntries(Object.entries(kartData).map(([n, d]) => [n, forklaring(d.grupper, d.t)]));
+  // Sesongkort: tre neste ferier. Byttes når en ferie er over (se sesongkalenderen i DRIFT.md).
+  const sesongkort = ['juleferie-2026', 'vinterferie-2027', 'paskeferie-2027'].map((slug) => {
+    const side = FERIESIDER.find((s) => s.slug === slug);
+    const g = grupperFor(side);
+    const størst = [...g].sort((a, b) => b.antall - a.antall)[0];
+    const tekst = side.uke
+      ? `Antall kommuner: ${g.map((x) => `${x.antall} i ${x.navn.toLowerCase()}`).join(', ')}.`
+      : `Vanligst: ${størst.navn} (${størst.antall} kommuner).`;
+    return `<a class="kort lenkekort" href="${ferieSideUrl(side)}"><h2>${esc(side.navn)}</h2><p>${esc(tekst)} Se datoene i din kommune.</p></a>`;
+  }).join('');
   const body = `<section class="helt"><div class="indre">
 <h1>Når har kommunen din skoleferie?</h1>
 <p class="ingress">Skoleruta for alle ${kommuner.length} kommuner i Norge: vinterferie, høstferie, jul, påske, sommerferie og planleggingsdager. Legg den rett inn i kalenderen, og sammenlign med besteforeldrenes eller hyttenaboenes kommune.</p>
 <form class="sok stor" action="/" role="search" data-sok id="sok"><label for="sok-forside">Finn kommunen din</label><div class="sokrad"><input id="sok-forside" list="kommuneliste" autocomplete="off" placeholder="F.eks. Bærum, Tromsø eller Voss"><button class="knapp hoved" type="submit">Vis skoleruta</button></div></form>
 </div></section>
 <div class="indre">
+<section class="tre" aria-label="Neste ferier">
+${sesongkort}
+</section>
 <section class="kartramme" aria-labelledby="kart-tittel">
 <div class="kartkol">${kart}<div class="tips" hidden></div></div>
 <div class="kartside">
