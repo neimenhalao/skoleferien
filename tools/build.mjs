@@ -75,14 +75,14 @@ ${GOAT ? `<script data-goatcounter="https://${GOAT}.goatcounter.com/count" async
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="indre">
 <a class="logo" href="/" aria-label="Skoleferien – til forsiden">${LOGO}<span>skole<em>ferien</em></span></a>
-<nav class="hovednav" aria-label="Hovedmeny"><a href="/vinterferie-2027/">Vinterferie</a><a href="/hostferie-2027/">Høstferie</a><a href="/sammenlign/">Sammenlign</a><a href="/#fylker">Fylker</a><a href="/om/">Om</a></nav>
+<nav class="hovednav" aria-label="Hovedmeny"><a href="/skolerute/">Skolerute</a><a href="/vinterferie-2027/">Vinterferie</a><a href="/hostferie-2027/">Høstferie</a><a href="/sammenlign/">Sammenlign</a><a href="/#fylker">Fylker</a><a href="/om/">Om</a></nav>
 </div></header>
 <main id="innhold">
 ${body}
 </main>
 <footer class="bunn"><div class="indre">
 <div class="bunn-kol"><p class="logo liten">${LOGO}<span>skole<em>ferien</em></span></p><p>Skoleruta for hver kommune i Norge: ferier, fridager og planleggingsdager, med kalender du kan abonnere på. Kommunens vedtak gjelder alltid. Skoleferien er ikke tilknyttet noen kommune.</p></div>
-<div class="bunn-kol"><h2>Ferier</h2><ul><li><a href="/vinterferie-2027/">Vinterferie 2027</a></li><li><a href="/hostferie-2027/">Høstferie 2027</a></li><li><a href="/paskeferie-2027/">Påskeferie 2027</a></li><li><a href="/sommerferie-2027/">Sommerferie 2027</a></li><li><a href="/skolestart-2027/">Skolestart 2027</a></li><li><a href="/juleferie-2026/">Juleferie 2026</a></li></ul></div>
+<div class="bunn-kol"><h2>Ferier</h2><ul><li><a href="/skolerute/">Skolerute for alle kommuner</a></li><li><a href="/vinterferie-2027/">Vinterferie 2027</a></li><li><a href="/hostferie-2027/">Høstferie 2027</a></li><li><a href="/paskeferie-2027/">Påskeferie 2027</a></li><li><a href="/sommerferie-2027/">Sommerferie 2027</a></li><li><a href="/skolestart-2027/">Skolestart 2027</a></li><li><a href="/juleferie-2026/">Juleferie 2026</a></li></ul></div>
 <div class="bunn-kol"><h2>Verktøy</h2><ul><li><a href="/sammenlign/">Sammenlign kommuner</a></li><li><a href="/kalender/">Skoleruta i kalenderen</a></li><li><a href="/#fylker">Alle fylker</a></li></ul></div>
 <div class="bunn-kol"><h2>Om</h2><ul><li><a href="/om/">Om Skoleferien</a></li><li><a href="/om/#kontroll">Slik kontrollerer vi datoene</a></li><li><a href="/om/#kilder">Kilder og lisenser</a></li><li><a href="/personvern/">Personvern</a></li><li><a href="${REPO}/issues/new?title=${encodeURIComponent('Feil på Skoleferien')}">Meld feil</a></li></ul></div>
 </div><p class="indre kildelinje">Kommunegrenser: © Kartverket, CC BY 4.0. Datoene er hentet fra kommunenes vedtak og forskrifter og kontrollert ${datoLang(KONTROLLERT)}.</p></footer>
@@ -289,11 +289,18 @@ ${r.merknad || ko.merknad?.length ? `<details><summary>Merknader fra kontrollen<
   const naboHTML = naboer[k.nr].map((n) => { const v = verdi(n, FERIESIDER[0]); const h = verdi(n, FERIESIDER[1]); return `<tr><th scope="row"><a href="${kUrl(n)}">${esc(n.navn)}</a></th><td>${v.nøkkel != null ? 'uke ' + v.nøkkel : '<span class="dempet">ikke funnet</span>'}${v.status && v.nøkkel != null && !erEndelig(v.status) ? ' *' : ''}</td><td>${h.nøkkel != null ? 'uke ' + h.nøkkel : '<span class="dempet">ikke funnet</span>'}</td><td><a href="/sammenlign/?k=${k.nr},${n.nr}">Sammenlign</a></td></tr>`; }).join('');
 
   const issue = `${REPO}/issues/new?title=${encodeURIComponent(`Feil i skoleruta for ${k.navn} (${k.nr})`)}&body=${encodeURIComponent(`Kommune: ${k.navn} (${k.nr})\nSide: ${BASE}${kUrl(k)}\n\nHva er feil?\n\nHva er riktig, og hvor står det (lenke til kommunens side eller vedtak)?\n\n(Ikke skriv personopplysninger her. Saken er offentlig.)`)}`;
-  const title = `Skolerute ${k.navn} 2026/2027 og 2027/2028 – ferier og fridager`;
+  const har28 = k.år['2027-28'].status !== 'ikke_funnet' && !!rute(k, '2027-28');
+  const vUke = v27?.fra && v27?.til && år1.status !== 'forslag' ? ukeTekst(v27) : '';
+  let title = `Skolerute ${k.navn} 2026/2027 og 2027/2028 – ferier og fridager`;
+  if (vUke) {
+    title = `Skolerute ${k.navn} 2026/27: vinterferie ${vUke}, påske og sommer`;
+    if (title.length > 68) title = `Skolerute ${k.navn} 2026/27: vinterferie ${vUke} og påske`;
+  }
+  const smuleListe = [['Skoleferien', '/'], ['Skolerute', '/skolerute/'], [k.fylke, fylkeU], [k.navn, kUrl(k)]];
   const description = harNoe && v27?.fra ? `Skoleruta for ${k.navn}: ${j26?.fra && j26?.til ? `juleferie ${periode(j26.fra, j26.til, true)}, ` : ''}vinterferie ${ukeTekst(v27)} 2027, høstferie, påske, siste skoledag og planleggingsdager. Legg ruta inn i Google-, Apple- eller Outlook-kalenderen.` : `Skoleruta for ${k.navn}: status, kilder og kalender. Vi viser bare datoer vi har funnet i kommunens vedtak.`;
   const body = `<div class="indre smal">
-${smuleHTML([['Skoleferien', '/'], [k.fylke, fylkeU], [k.navn, kUrl(k)]])}
-<h1>Skolerute for ${esc(k.navn)}</h1>
+${smuleHTML(smuleListe)}
+<h1>Skolerute for ${esc(k.navn)}${harNoe ? ` ${har28 ? '2026/27 og 2027/28' : '2026/27'}` : ''}</h1>
 ${k.navnFull !== k.navn ? `<p class="dempet">${esc(k.navnFull)}</p>` : ''}
 ${sammendrag}
 <div class="neste" data-hendelser='${esc(JSON.stringify(nesteFerieData(k)))}' hidden></div>
@@ -307,9 +314,9 @@ ${harNoe ? `<section class="kort" id="del"><h2>Send til besteforeldre</h2><p>Del
 <p class="liten dempet">* forslag eller ikke bekreftet. <a href="/sammenlign/?k=${k.nr}">Sammenlign ${esc(k.navn)} med en annen kommune</a></p></section>
 <section class="kort merknad-boks"><h2>Kommunens vedtak gjelder alltid</h2><p>Vi henter datoene fra kommunens vedtak, forskrift eller nettside og kontrollerer dem to ganger, men vi kan ta feil, og kommunen kan endre ruta. Planleggingsdager og arrangementer kan variere mellom skolene. Sjekk alltid med skolen før du bestiller noe.</p>
 <p><a class="knapp lys" href="${esc(issue)}" rel="nofollow noopener" target="_blank">Meld feil i ruta for ${esc(k.navn)}</a> <span class="liten dempet">(åpner et skjema på GitHub)</span></p></section>
-<p class="lenker">Se også: <a href="${fylkeU}">alle kommuner i ${esc(k.fylke)}</a> · <a href="/vinterferie-2027/">vinterferie 2027 i hele landet</a> · <a href="/hostferie-2027/">høstferie 2027</a></p>
+<p class="lenker">Se også: <a href="/skolerute/">skolerute for alle kommuner</a> · <a href="${fylkeU}">alle kommuner i ${esc(k.fylke)}</a> · <a href="/vinterferie-2027/">vinterferie 2027 i hele landet</a> · <a href="/hostferie-2027/">høstferie 2027</a></p>
 </div>`;
-  return layout({ title, description, canonical: kUrl(k), body, ld: [smuler([['Skoleferien', '/'], [k.fylke, fylkeU], [k.navn, kUrl(k)]])] });
+  return layout({ title, description, canonical: kUrl(k), body, ld: [smuler(smuleListe)] });
 }
 
 // ---------- felles (regionale) ruter ----------
@@ -389,7 +396,7 @@ for (const [fnr, fnavn] of fylkeListe) {
   const s = (slug) => FERIESIDER.find((x) => x.slug === slug);
   const regionHer = Object.entries(regioner).filter(([, rs]) => rs.some((r) => r.kommuner.some((nr) => nr.startsWith(fnr))));
   const body = `<div class="indre">
-${smuleHTML([['Skoleferien', '/'], [fnavn, u]])}
+${smuleHTML([['Skoleferien', '/'], ['Skolerute', '/skolerute/'], [fnavn, u]])}
 <h1>Skolerute for kommunene i ${esc(fnavn)}</h1>
 <p class="ingress">Ferier og viktige datoer for alle ${ks.length} kommuner i ${esc(fnavn)}, skoleåret 2026/27 og 2027/28. Klikk på en kommune for hele ruta, planleggingsdager og kalender.</p>
 ${regionHer.length ? `<p>Felles ruter i fylket: ${regionHer.map(([b, rs]) => `<a href="/felles-skolerute/${b}/">${esc(regionNavn(rs[0]))}</a>`).join(', ')}.</p>` : ''}
@@ -404,7 +411,38 @@ ${ks.map((k) => `<tr><th scope="row"><a href="${kUrl(k)}">${esc(k.navn)}</a></th
 <p class="liten dempet">* forslag eller ikke bekreftet. Kommunens vedtak gjelder alltid.</p>
 <p class="lenker">Andre fylker: ${fylkeListe.filter(([n]) => n !== fnr).map(([, n]) => `<a href="/fylke/${fylkeSlug(n)}/">${esc(n)}</a>`).join(' · ')}</p>
 </div>`;
-  await write(`fylke/${fylkeSlug(fnavn)}/index.html`, layout({ title: `Skolerute ${fnavn} 2026/2027 og 2027/2028 – alle kommuner`, description: `Høstferie, vinterferie, påske og siste skoledag for alle ${ks.length} kommuner i ${fnavn}. Med status og kilde for hver kommune.`, canonical: u, body, ld: [smuler([['Skoleferien', '/'], [fnavn, u]])] }), { prioritet: '0.7' });
+  await write(`fylke/${fylkeSlug(fnavn)}/index.html`, layout({ title: `Skolerute ${fnavn} 2026/2027 og 2027/2028 – alle kommuner`, description: `Høstferie, vinterferie, påske og siste skoledag for alle ${ks.length} kommuner i ${fnavn}. Med status og kilde for hver kommune.`, canonical: u, body, ld: [smuler([['Skoleferien', '/'], ['Skolerute', '/skolerute/'], [fnavn, u]])] }), { prioritet: '0.7' });
+}
+
+// ---------- hub: /skolerute/ ----------
+{
+  const u = '/skolerute/';
+  const v27s = FERIESIDER[0];
+  const h26s = FERIESIDER[1];
+  const n28 = kommuner.filter((k) => k.år['2027-28'].status !== 'ikke_funnet').length;
+  const n27 = kommuner.filter((k) => k.år['2026-27'].status !== 'ikke_funnet').length;
+  const fylkeHTML = fylkeListe.map(([fnr, fnavn]) => {
+    const ks = kommuner.filter((k) => k.fylkenr === fnr).sort((a, b) => a.navn.localeCompare(b.navn, 'nb'));
+    const li = ks.map((k) => {
+      const v = verdi(k, v27s); const h = verdi(k, h26s);
+      const info = [v.nøkkel != null ? `vinter uke ${ukeSpenn(v.periode)}` : '', h.nøkkel != null ? `høst uke ${ukeSpenn(h.periode)}` : ''].filter(Boolean).join(', ');
+      return `<li><a href="${kUrl(k)}">${esc(k.navn)}</a>${info ? ` <span class="dempet">${info}${!erEndelig(v.status) && v.nøkkel != null ? '*' : ''}</span>` : ' <span class="dempet">ikke funnet ennå</span>'}</li>`;
+    }).join('');
+    return `<section class="gruppe" id="fylke-${fylkeSlug(fnavn)}"><h2><a href="/fylke/${fylkeSlug(fnavn)}/">${esc(fnavn)}</a> <span class="antall">${ks.length} kommuner</span></h2><ul class="kommunekol">${li}</ul></section>`;
+  }).join('');
+  const body = `<div class="indre">
+${smuleHTML([['Skoleferien', '/'], ['Skolerute', u]])}
+<h1>Skolerute 2026/2027 og 2027/2028 for alle ${kommuner.length} kommuner</h1>
+<p class="ingress">Finn skoleruta for din kommune: skolestart, høstferie, juleferie, vinterferie, påskeferie, siste skoledag og planleggingsdager. Vi har datoer for ${n27} kommuner i 2026/27 og ${n28} i 2027/28, hentet fra kommunenes egne vedtak.</p>
+<form class="sok stor" action="/" role="search" data-sok><label for="sok-hub">Finn kommunen din</label><div class="sokrad"><input id="sok-hub" list="kommuneliste" autocomplete="off" placeholder="F.eks. Bergen, Trondheim eller Stavanger"><button class="knapp hoved" type="submit">Vis skoleruta</button></div></form>
+<section aria-labelledby="hub-ferier"><h2 id="hub-ferier">Ferier i hele landet</h2><ul class="rutenett">${FERIESIDER.map((s) => `<li><a href="${ferieSideUrl(s)}">${esc(s.navn)}</a></li>`).join('')}<li><a href="/sammenlign/">Sammenlign kommuner</a></li><li><a href="/kalender/">Skoleruta i kalenderen</a></li></ul></section>
+<section aria-labelledby="hub-fylker"><h2 id="hub-fylker">Alle kommuner etter fylke</h2>
+<p class="liten dempet">Uka for vinterferien 2027 og høstferien 2026 står bak hver kommune. * = forslag eller ikke bekreftet. Kommunens vedtak gjelder alltid. Status per ${datoLang(KONTROLLERT)}.</p>
+<nav class="hopp-til" aria-label="Fylker">${fylkeListe.map(([, n]) => `<a href="#fylke-${fylkeSlug(n)}">${esc(n)}</a>`).join('')}</nav>
+${fylkeHTML}
+</section>
+</div>${datalist()}`;
+  await write('skolerute/index.html', layout({ title: `Skolerute 2026/2027 og 2027/2028 for alle ${kommuner.length} kommuner`, description: `Skoleruta for alle ${kommuner.length} kommuner i Norge: høstferie, juleferie, vinterferie, påske, sommerferie og planleggingsdager for 2026/27 og 2027/28, med kalender.`, canonical: u, body, ld: [smuler([['Skoleferien', '/'], ['Skolerute', u]])] }), { prioritet: '0.9' });
 }
 
 // ---------- felles ruter ----------
@@ -465,7 +503,7 @@ await write('data/sok.json', JSON.stringify(kommuner.map((k) => [k.navn + (kommu
     return `<a class="kort lenkekort" href="${ferieSideUrl(side)}"><h2>${esc(side.navn)}</h2><p>${esc(tekst)} Se datoene i din kommune.</p></a>`;
   }).join('');
   const body = `<section class="helt"><div class="indre">
-<h1>Når har kommunen din skoleferie?</h1>
+<h1>Skolerute for kommunen din: når er det ferie?</h1>
 <p class="ingress">Skoleruta for alle ${kommuner.length} kommuner i Norge: vinterferie, høstferie, jul, påske, sommerferie og planleggingsdager. Legg den rett inn i kalenderen, og sammenlign med besteforeldrenes eller hyttenaboenes kommune.</p>
 <form class="sok stor" action="/" role="search" data-sok id="sok"><label for="sok-forside">Finn kommunen din</label><div class="sokrad"><input id="sok-forside" list="kommuneliste" autocomplete="off" placeholder="F.eks. Bærum, Tromsø eller Voss"><button class="knapp hoved" type="submit">Vis skoleruta</button></div></form>
 </div></section>
@@ -496,7 +534,7 @@ ${sesongkort}
 <section id="ferier"><h2>Ferier og år</h2><ul class="rutenett">${FERIESIDER.map((s) => `<li><a href="${ferieSideUrl(s)}">${esc(s.navn)}</a></li>`).join('')}</ul></section>
 <section id="fylker"><h2>Fylker</h2><ul class="rutenett">${fylkeListe.map(([, n]) => `<li><a href="/fylke/${fylkeSlug(n)}/">${esc(n)}</a></li>`).join('')}</ul></section>
 </div>${datalist()}`;
-  await write('index.html', layout({ title: 'Skoleferien – skoleruta for alle kommuner, med kart og kalender', description: 'Når er vinterferien, høstferien og påskeferien i din kommune? Skoleruta for alle kommuner i Norge, med kart over ferieukene, sammenligning og kalender for Google, Apple og Outlook.', canonical: '/', body, ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: NAVN, url: BASE + '/', inLanguage: 'nb' }] }), { prioritet: '1.0' });
+  await write('index.html', layout({ title: 'Skolerute 2026/27 for alle kommuner – kart og kalender | Skoleferien', description: 'Når er vinterferien, høstferien og påskeferien i din kommune? Skoleruta for alle kommuner i Norge, med kart over ferieukene, sammenligning og kalender for Google, Apple og Outlook.', canonical: '/', body, ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: NAVN, url: BASE + '/', inLanguage: 'nb' }] }), { prioritet: '1.0' });
 }
 
 // ---------- sammenlign ----------

@@ -169,3 +169,5 @@ details p { font-size: .92rem; color: var(--tekst-2); }
   .topp, .bunn, .kalenderknapper, .kopier, #del, #naboer, .hopp-til, .faner { display: none !important; }
   .kort { box-shadow: none; border: 1px solid #999; }
 }
+.kommunekol { list-style: none; padding: 0; margin: 6px 0 14px; columns: 3 220px; column-gap: 20px; }
+.kommunekol li { break-inside: avoid; padding: 3px 0; }
