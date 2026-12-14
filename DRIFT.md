@@ -92,6 +92,24 @@ Skoleruta for neste skoleår vedtas fra oktober til mai. Vi skal være først me
 | Høstferie 2027 | september (uke 40/41) | `/hostferie-2027/` med kart | 2027-08-15 |
 | Vinterferie 2028 | januar–februar | `/vinterferie-2028/` med kart, pressevinkel | 2027-12-15 |
 
+## Kamp om synlighet
+Neste mottrekk (øverst = først). Resten av rekkefølgen står i pakken «Slå skoleplass»:
+- [ ] **Vinterferie 2027 tykkere** (punkt 6 i pakken). Toppen er i januar, så dette går foran alt annet.
+- [ ] **`/skolestart-2027/` og ny `/skolearet-2027-2028/`** (punkt 7). «skolestart 2027» har 266 visninger og 0 klikk. Siden vår får bare 114 av dem, på plass 8,6, og kommunesiden for Oslo får 48. skoleplass.no er nr. 3 med en artikkel om hele skoleåret.
+- [ ] **Synlig kilde og dato, og spørsmål og svar** på kommunesidene (punkt 3 og 4).
+
+### 2026-12-14
+Search Console 28 dager (data til 12.12). Google søkt 14.12 uten personlig tilpasning, fra Bergen. Snittplass siste 7 dager 11,5 (13,4 forrige mandag).
+| Søk | Visn. / klikk | Plass (SC) | Plass i Google 14.12 | Over oss |
+|---|---|---|---|---|
+| skoleruta | 379 / 1 | 7,7 | **4** | Bergen kommune (to treff), Vestland fylke |
+| skolerute 26/27 | 367 / 3 | 8,1 | ikke blant de 8 første | Bergen kommune (to treff), Innlandet fylke, skoleplass.no (4), skoleruta.com (6), calendra.no (8) |
+| skolestart 2027 | 266 / 0 | 6,9 | ikke blant de 8 første | Bergen kommune, skolefri.no, skoleplass.no (3), Lovdata, Oslo kommune |
+- **Hva de gjør bedre:** skoleplass.no har titler som gir svaret («vinterferie uke 9, påske og …») og en egen artikkel om skoleåret 2027–2028.
+- **Her slår vi dem:** på «skoleruta» ligger vi rett over skoleplass.no.
+- **Google viser fortsatt den gamle tittelen vår** («Skolerute Bergen 2026/2027 og 2027/2028 – ferier og fridager»). De nye titlene fra 10.12 er altså ikke hentet for Bergen ennå. Vent med å vurdere dem til 28.12.
+- Ingen ny kartlegging av konkurrent: skoleplass.no er allerede kartlagt 09.12.
+
 ## Konkurrent: skoleplass.no (kartlagt 2026-12-09)
 Eieren ba om en plan for å slå skoleplass.no på organiske søk. Kartlagt 09.12 (rådata i COO-økten):
 - **De er mest en skolesøker:** 4 109 sider, derav 3 151 skolesider og 152 artikler (bokmål og nynorsk). Skolerute har de bare for **59 kommuner**, og hubben deres sier selv «298 områder uten kontrollert skolerute». Vi har alle 357.
