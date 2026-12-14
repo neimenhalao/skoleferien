@@ -94,8 +94,8 @@ Skoleruta for neste skoleår vedtas fra oktober til mai. Vi skal være først me
 
 ## Kamp om synlighet
 Neste mottrekk (øverst = først). Resten av rekkefølgen står i pakken «Slå skoleplass»:
-- [ ] **Vinterferie 2027 tykkere** (punkt 6 i pakken). Toppen er i januar, så dette går foran alt annet.
-- [ ] **`/skolestart-2027/` og ny `/skolearet-2027-2028/`** (punkt 7). «skolestart 2027» har 266 visninger og 0 klikk. Siden vår får bare 114 av dem, på plass 8,6, og kommunesiden for Oslo får 48. skoleplass.no er nr. 3 med en artikkel om hele skoleåret.
+- [x] *(2026-12-14, 0f74863)* **Vinterferie 2027 tykkere** (punkt 6 i pakken). Toppen er i januar, så dette går foran alt annet.
+- [x] *(2026-12-14, 0f74863)* **`/skolestart-2027/` og ny `/skolearet-2027-2028/`** (punkt 7; gjensidig lenket, selve skolestartsiden er ellers uendret). «skolestart 2027» har 266 visninger og 0 klikk. Siden vår får bare 114 av dem, på plass 8,6, og kommunesiden for Oslo får 48. skoleplass.no er nr. 3 med en artikkel om hele skoleåret.
 - [ ] **Synlig kilde og dato, og spørsmål og svar** på kommunesidene (punkt 3 og 4).
 
 ### 2026-12-14
@@ -123,8 +123,8 @@ Eieren ba om en plan for å slå skoleplass.no på organiske søk. Kartlagt 09.1
 3. **Synlig kilde og dato øverst:** «Kilde: {Kommune} kommune, kontrollert {dato}» rett under H1, ikke bare i bunnteksten.
 4. **Spørsmål og svar på hver kommuneside** (4–5 stykker, laget fra dataene: når er vinterferien, høstferien, siste skoledag før sommeren, første skoledag, planleggingsdager), med FAQPage-JSON-LD. Merk: Google viser sjelden FAQ-utdrag lenger, men teksten hjelper på «Andre spør også» og AI-oversikten.
 5. **JSON-LD:** Organization + WebSite på forsiden, Article med `dateModified` på feriesidene, BreadcrumbList som før.
-6. **Feriesidene tykkere** (vinterferie 2027 først, så høstferie 2027 og påske): «Hvem har vinterferie i uke 7/8/9?» som egne seksjoner med kommunelister, «Hvem bestemmer ferien?», SFO/AKS i ferien, spørsmål og svar. Mål: over 1 000 ord nyttig tekst. Vinterferie-søk har topp i januar, så dette haster mer enn resten.
-7. **Ny side `/skolearet-2027-2028/`** (skolestart, høstferie, jul, vinter, påske, sommer for alle kommuner som har vedtatt), og **`/planleggingsdager-2026-2027/`** (vi har ca. 30 visninger/mnd på «planleggingsdager 2026» uten egen side). Erstatter backlogg-punkt 3 delvis.
+6. [ ] *(vinterferie 2027 ferdig 2026-12-14, 0f74863; høstferie 2027 og påske gjenstår)* **Feriesidene tykkere** (vinterferie 2027 først, så høstferie 2027 og påske): «Hvem har vinterferie i uke 7/8/9?» som egne seksjoner med kommunelister, «Hvem bestemmer ferien?», SFO/AKS i ferien, spørsmål og svar. Mål: over 1 000 ord nyttig tekst. Vinterferie-søk har topp i januar, så dette haster mer enn resten.
+7. [ ] *(`/skolearet-2027-2028/` ferdig 2026-12-14, 0f74863; `/planleggingsdager-2026-2027/` gjenstår)* **Ny side `/skolearet-2027-2028/`** (skolestart, høstferie, jul, vinter, påske, sommer for alle kommuner som har vedtatt), og **`/planleggingsdager-2026-2027/`** (vi har ca. 30 visninger/mnd på «planleggingsdager 2026» uten egen side). Erstatter backlogg-punkt 3 delvis.
 8. **Senere, vurder:** nynorsk-utgave for Vestland og Møre og Romsdal («skulerute hå 26 27» har visninger), og skolerute for videregående per fylke (de har 17 slike sider). Ikke start uten å se tallene etter punkt 1–7.
 
 Mål effekten **2026-12-28**: plassering og CTR for «skolerute», «skolerute 26/27», «skoleruta», «skolerute {Stavanger, Trondheim, Bergen}», «vinterferie 2027», «hvem har vinterferie uke 8». Kopier aldri tekst eller data fra skoleplass.no.
@@ -149,3 +149,4 @@ Mål effekten **2026-12-28**: plassering og CTR for «skolerute», «skolerute 2
 - **Venter på:** eieren kjøper `skoleferien.no`, DNS, GoatCounter og Search Console (se «Lansering»).
 - **2026-12-03: Sesongoppdatering.** Kommunesidene viser juleferien 2026 i ingressen og i beskrivelsen til Google. Forsiden har kort over kartet for juleferie 2026, vinterferie 2027 og påske 2027 (listen `sesongkort` i `tools/build.mjs`, bytt ut juleferien etter 4. januar). Rettet påsketeksten («mandag etter palmesøndag», sto «før») og `npm test`, som feilet i Node 24 uten at datatestene var kjørt. Ingen datoer i dataene er endret. Sjekket at vinterferiesiden dekker alle 357 (29 + 291 + 34 + 3 ikke funnet). Siden er ikke sett på mobil: forhåndsvisningen ble avslått. Sett på mobil ved neste økt.
 - **Rettelse:** skoleferien.no er live med GoatCounter siden 2026-11-30. Punktet «Venter på» over er utdatert. GoatCounter siste 7 dager: 63 besøk (fra oppdraget, ikke lest selv).
+- **2026-12-14: Vinterferie 2027 tykkere og ny side `/skolearet-2027-2028/` (0f74863).** Vinterferiesiden har egne seksjoner for uke 7, 8 og 9, byene, hvem som bestemmer, SFO/AKS og spørsmål og svar, med Article- og FAQPage-JSON-LD. Alle tall lages fra dataene ved bygging. Reglene er sjekket mot opplæringslova §§ 2-2, 4-1, 4-5 og 14-1 (Lovdata) og Udir. Den nye siden viser bare de 147 kommunene med vedtatt 2027/28-rute, og tallene oppdateres av seg selv når dataene endres. Endrer du teksten på disse sidene, oppdater `TEKST_ENDRET` i `tools/build.mjs` (styrer `dateModified`, `lastmod` og IndexNow). Ingen datoer i dataene er endret. Lokal forhåndsvisning ble avslått; begge sidene er sett live i 375 px og på desktop etter publisering.
