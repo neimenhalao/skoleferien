@@ -98,6 +98,11 @@ Neste mottrekk (øverst = først). Resten av rekkefølgen står i pakken «Slå 
 - [x] *(2026-12-14, 0f74863)* **`/skolestart-2027/` og ny `/skolearet-2027-2028/`** (punkt 7; gjensidig lenket, selve skolestartsiden er ellers uendret). «skolestart 2027» har 266 visninger og 0 klikk. Siden vår får bare 114 av dem, på plass 8,6, og kommunesiden for Oslo får 48. skoleplass.no er nr. 3 med en artikkel om hele skoleåret.
 - [ ] **Synlig kilde og dato, og spørsmål og svar** på kommunesidene (punkt 3 og 4).
 
+### 2026-12-23
+- **Fallet holder seg:** 23–79 visninger om dagen 15.–21.12 på plass 60–77, mot ca. 4 500 på plass 10 den 13.12. 0 klikk siden 14.12. Indeksert som før, men skjøvet ned. Trolig Googles kjerneoppdatering 2.–18.12 (ikke bevist).
+- **Google søkt 23.12:** ikke blant treffene på «vinterferie 2027» eller «skoleferien 2027». Over oss: Bergen kommune, timeanddate, kalendra.no, skoleferier.no og skoleplass.no (nr. 5 på vinterferie). Konkurrentene ble altså ikke rammet på samme måte.
+- **Neste:** synlig kilde og dato, og spørsmål og svar på kommunesidene (punkt 3 og 4). Det er det som mest tydelig skiller oss fra dem som ligger over. Bør være ute før vinterferietoppen i januar.
+
 ### 2026-12-14
 Search Console 28 dager (data til 12.12). Google søkt 14.12 uten personlig tilpasning, fra Bergen. Snittplass siste 7 dager 11,5 (13,4 forrige mandag).
 | Søk | Visn. / klikk | Plass (SC) | Plass i Google 14.12 | Over oss |
