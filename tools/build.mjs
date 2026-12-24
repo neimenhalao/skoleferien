@@ -7,6 +7,7 @@ import { esc, skoleårTekst, STATUS, erEndelig } from '../src/lib/fmt.js';
 import { periode, datoLang, datoKort, ukedagNavn, leggTil, erHverdag, erHelligdag, dager, helligdager, isoUke } from '../src/lib/kalender.js';
 import { hovedUke, uker, ukeTekst, ukeSpenn, skoledager, FERIER } from '../src/lib/rute.js';
 import { lagICS, hendelser, inniFerie } from '../src/ics.js';
+import { kildeLinje, kommuneSporsmal, ogListe } from '../src/lib/sporsmal.js';
 
 const DOMAIN = process.env.SITE_DOMAIN || 'neimenhalao.github.io';
 const BP = (process.env.BASE_PATH || (process.env.SITE_DOMAIN ? '' : '/skoleferien')).replace(/\/$/, '');
@@ -46,6 +47,10 @@ const jsonld = (o) => `<script type="application/ld+json">${JSON.stringify(o).re
 const smuler = (liste) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: liste.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: BASE + u })) });
 const smuleHTML = (liste) => `<nav class="smuler" aria-label="Brødsmuler">${liste.map(([n, u], i) => (i < liste.length - 1 ? `<a href="${u}">${esc(n)}</a>` : `<span aria-current="page">${esc(n)}</span>`)).join('<span aria-hidden="true">›</span>')}</nav>`;
 const statusMerke = (s) => `<span class="merke ${STATUS[s].klasse}">${esc(STATUS[s].kort)}</span>`;
+// Spørsmål og svar: samme tekst på siden og i FAQPage
+const sporsmalHTML = (liste) => liste.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join('\n');
+const ren = (html) => html.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const faqLD = (liste) => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: liste.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ren(a) } })) });
 const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true" class="logo-ikon"><rect x="3" y="6" width="26" height="23" rx="4" fill="var(--flate)" stroke="currentColor" stroke-width="2.2"/><path d="M3 12h26" stroke="currentColor" stroke-width="2.2"/><path d="M10 3v6M22 3v6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="21" r="4.2" fill="var(--sol)"/></svg>`;
 
 function layout({ title, description, canonical, body, ld = [], noindex = false, kart = false }) {
@@ -255,7 +260,7 @@ function kommuneSide(k) {
   const h26 = r1 && år1.status !== 'ikke_funnet' ? r1.ferier?.høstferie : null;
   const j26 = r1 && år1.status !== 'ikke_funnet' ? r1.ferier?.juleferie : null;
   const harNoe = ÅR.some((å) => k.år[å].status !== 'ikke_funnet');
-  const sammendrag = harNoe && r1 ? `<p class="ingress">${esc(k.navn)} har ${v27?.fra ? `<b>vinterferie i ${ukeTekst(v27)}</b> (${esc(periode(v27.fra, v27.til, true))})` : 'vinterferie (dato ikke oppgitt)'}${h26?.fra ? ` og <b>høstferie i ${ukeTekst(h26)}</b> (${esc(periode(h26.fra, h26.til))})` : ''} i skoleåret 2026/27.${j26?.fra && j26?.til ? ` Elevene har <b>juleferie</b> på hverdagene ${esc(periode(j26.fra, j26.til, true))}.` : ''}${r1.siste_skoledag ? ` Siste skoledag før sommerferien er ${ukedagNavn(r1.siste_skoledag)} ${esc(datoKort(r1.siste_skoledag, true))}.` : ''} ${erEndelig(år1.status) ? '' : `Merk: ruta er ${esc(STATUS[år1.status].tekst.toLowerCase())}.`}</p>` : `<p class="ingress">Vi har ikke funnet en sikker kilde for skoleruta i ${esc(k.navn)} ennå. Se kommunens egen side, eller meld fra hvis du vet hvor ruta ligger.</p>`;
+  const sammendrag = harNoe && r1 ? `<p class="ingress">${esc(k.navn)} har ${v27?.fra ? `<b>vinterferie i ${ukeTekst(v27)}</b> (${esc(periode(v27.fra, v27.til, true))})` : 'vinterferie (dato ikke oppgitt)'}${h26?.fra ? ` og <b>høstferie i ${ukeTekst(h26)}</b> (${esc(periode(h26.fra, h26.til))})` : ''} i skoleåret 2026/27.${j26?.fra && j26?.til ? ` Elevene har <b>juleferie</b> på hverdagene ${esc(periode(j26.fra, j26.til, true))}.` : ''}${r1.siste_skoledag ? ` Siste skoledag før sommerferien er ${ukedagNavn(r1.siste_skoledag)} ${esc(datoKort(r1.siste_skoledag, true))}.` : ''} ${erEndelig(år1.status) ? '' : `Merk: ruta er ${esc(STATUS[år1.status].tekst.toLowerCase())}.`}</p>` : `<p class="ingress">Vi har ikke funnet en sikker kilde for skoleruta ${harNoe ? '2026/27 ' : ''}i ${esc(k.navn)} ennå.${harNoe ? ' Ruta for 2027/28 står lenger ned.' : ''} Se kommunens egen side, eller meld fra hvis du vet hvor ruta ligger.</p>`;
 
   const seksjoner = ÅR.map((å) => {
     const ko = k.år[å]; const r = rute(k, å);
@@ -298,15 +303,18 @@ ${r.merknad || ko.merknad?.length ? `<details><summary>Merknader fra kontrollen<
   }
   const smuleListe = [['Skoleferien', '/'], ['Skolerute', '/skolerute/'], [k.fylke, fylkeU], [k.navn, kUrl(k)]];
   const description = harNoe && v27?.fra ? `Skoleruta for ${k.navn}: ${j26?.fra && j26?.til ? `juleferie ${periode(j26.fra, j26.til, true)}, ` : ''}vinterferie ${ukeTekst(v27)} 2027, høstferie, påske, siste skoledag og planleggingsdager. Legg ruta inn i Google-, Apple- eller Outlook-kalenderen.` : `Skoleruta for ${k.navn}: status, kilder og kalender. Vi viser bare datoer vi har funnet i kommunens vedtak.`;
+  const spm = kommuneSporsmal(k, ruter, naboer[k.nr]);
   const body = `<div class="indre smal">
 ${smuleHTML(smuleListe)}
 <h1>Skolerute for ${esc(k.navn)}${harNoe ? ` ${har28 ? '2026/27 og 2027/28' : '2026/27'}` : ''}</h1>
 ${k.navnFull !== k.navn ? `<p class="dempet">${esc(k.navnFull)}</p>` : ''}
+${kildeLinje(k, ruter)}
 ${sammendrag}
 <div class="neste" data-hendelser='${esc(JSON.stringify(nesteFerieData(k)))}' hidden></div>
-<nav class="hopp-til" aria-label="Skoleår">${ÅR.map((å) => `<a href="#${å}">${skoleårTekst(å)} <small>${esc(STATUS[k.år[å].status].kort)}</small></a>`).join('')}${harNoe ? '<a href="#kalender">Kalender</a>' : ''}<a href="#naboer">Nabokommuner</a></nav>
+<nav class="hopp-til" aria-label="Skoleår">${ÅR.map((å) => `<a href="#${å}">${skoleårTekst(å)} <small>${esc(STATUS[k.år[å].status].kort)}</small></a>`).join('')}${harNoe ? '<a href="#kalender">Kalender</a>' : ''}<a href="#sporsmal">Spørsmål og svar</a><a href="#naboer">Nabokommuner</a></nav>
 ${harNoe ? `<section class="kort fremhevet" id="kalender"><h2>Legg skoleruta i kalenderen</h2>${kalenderKnapper(k)}</section>` : ''}
 ${seksjoner}
+<section class="kort" id="sporsmal"><h2>Spørsmål og svar om skoleruta i ${esc(k.navn)}</h2>${sporsmalHTML(spm)}</section>
 ${harNoe ? `<section class="kort" id="del"><h2>Send til besteforeldre</h2><p>Del ruta med dem som passer barna i ferien. De kan legge den inn i sin egen kalender med ett trykk.</p>
 <div class="kalenderknapper"><button type="button" class="knapp" data-del="${esc(delMelding(k))}" data-del-url="${BASE}${kUrl(k)}" data-goatcounter-click="del/${k.slug}">Del lenke</button><a class="knapp lys" href="sms:?&amp;body=${encodeURIComponent(delMelding(k))}" data-goatcounter-click="sms/${k.slug}">Send som SMS</a><a class="knapp lys" href="mailto:?subject=${encodeURIComponent('Skoleruta for ' + k.navn)}&amp;body=${encodeURIComponent(delMelding(k))}">Send på e-post</a></div></section>` : ''}
 <section class="kort" id="naboer"><h2>Ferieuker i nabokommunene</h2><p>Har barnebarna, hyttenaboene eller den andre forelderen en annen kommune? Se om dere har fri samtidig.</p>
@@ -316,7 +324,7 @@ ${harNoe ? `<section class="kort" id="del"><h2>Send til besteforeldre</h2><p>Del
 <p><a class="knapp lys" href="${esc(issue)}" rel="nofollow noopener" target="_blank">Meld feil i ruta for ${esc(k.navn)}</a> <span class="liten dempet">(åpner et skjema på GitHub)</span></p></section>
 <p class="lenker">Se også: <a href="/skolerute/">skolerute for alle kommuner</a> · <a href="${fylkeU}">alle kommuner i ${esc(k.fylke)}</a> · <a href="/vinterferie-2027/">vinterferie 2027 i hele landet</a> · <a href="/hostferie-2027/">høstferie 2027</a></p>
 </div>`;
-  return layout({ title, description, canonical: kUrl(k), body, ld: [smuler(smuleListe)] });
+  return layout({ title, description, canonical: kUrl(k), body, ld: [smuler(smuleListe), faqLD(spm)] });
 }
 
 // ---------- felles (regionale) ruter ----------
@@ -326,8 +334,9 @@ const regioner = {};
 for (const r of Object.values(ruter)) if (r.type === 'regional' && r.kommuner.length > 1) (regioner[regionBase(r.id)] ||= []).push(r);
 
 // ---------- skriv kommunesider + ICS ----------
+const KOMMUNETEKST_ENDRET = '2026-12-24'; // siste endring i malen for kommunesidene (lastmod og IndexNow)
 for (const k of kommuner) {
-  await write(`skolerute/${k.slug}/index.html`, kommuneSide(k), { prioritet: '0.8' });
+  await write(`skolerute/${k.slug}/index.html`, kommuneSide(k), { prioritet: '0.8', endret: KOMMUNETEKST_ENDRET });
   const år = ÅR.filter((å) => rute(k, å) && k.år[å].status !== 'ikke_funnet').map((å) => ({ år: å, rute: rute(k, å), status: k.år[å].status }));
   if (!år.length) continue;
   const url = `${BASE}${kUrl(k)}`;
@@ -349,7 +358,6 @@ const LOV = {
   udirGratis: 'https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rundskriv-om-skolefritidsordninga/finansiering-av-skolefritidsordninga/',
 };
 const ut = (url, tekst) => `<a href="${url}" rel="noopener" target="_blank">${tekst}</a>`;
-const ogListe = (l) => (l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} og ${l[l.length - 1]}`);
 const dagMnd = (d) => datoLang(d).replace(/ \d{4}$/, ''); // «22. februar»
 const kLenke = (k) => `<a href="${kUrl(k)}">${esc(k.navn)}</a>`;
 const påUke = (side, u) => kommuner.filter((k) => verdi(k, side).nøkkel === u);
@@ -378,9 +386,6 @@ function ukeTekstAvsnitt(side, u) {
   return `<p>Elevene har fri ${esc(`fra ${ukedagNavn(f.fra)} ${dagMnd(f.fra)} til ${ukedagNavn(f.til)} ${dagMnd(f.til)}`)}. Med helgene rundt blir det fri fra lørdag ${esc(dagMnd(leggTil(f.fra, -2)))} til og med søndag ${esc(dagMnd(leggTil(f.til, 2)))}. Uke ${u} gjelder ${esc(fylkesfordeling(f.ks))}.${f.usikre.length ? ` ${f.usikre.length === 1 ? 'Én av kommunene' : `${f.usikre.length} av kommunene`} har en rute som er et forslag eller ikke er bekreftet (merket *).` : ''}</p>
 ${kortere.length ? `<p>${f.avvik.length} kommuner har kortere vinterferie: ${kortere.map(([p, n]) => `${n} har fri ${esc(periode(...p.split('|')).replace('feb.', 'februar'))}`).join(', og ')}. Datoene står i parentes bak navnet.${usikreDatoer.length ? ` Datoene i ${usikreDatoer.map(kLenke).join(' og ')} er usikre, så sjekk dem med skolen.` : ''}</p>` : ''}`;
 }
-const sporsmalHTML = (liste) => liste.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join('\n');
-const ren = (html) => html.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-const faqLD = (liste) => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: liste.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ren(a) } })) });
 const artikkelLD = (slug, headline, publisert) => ({ '@context': 'https://schema.org', '@type': 'Article', headline, inLanguage: 'nb', datePublished: publisert, dateModified: TEKST_ENDRET[slug], mainEntityOfPage: `${BASE}/${slug}/`, image: `${BASE}/og.png`, author: { '@type': 'Organization', name: NAVN, url: BASE + '/' }, publisher: { '@type': 'Organization', name: NAVN, url: BASE + '/' } });
 
 function vinterferie2027(side) {

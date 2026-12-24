@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { påskedag, helligdager, erHverdag, erHelligdag, isoUke, ukedag } from '../src/lib/kalender.js';
 import { skoledager, hovedUke, FERIER, STATUSRANG } from '../src/lib/rute.js';
 import { lagICS } from '../src/ics.js';
+import { kildeLinje, kommuneSporsmal } from '../src/lib/sporsmal.js';
 
 const D = JSON.parse(readFileSync(new URL('../data/skoleruter.json', import.meta.url), 'utf8'));
 const ÅR = ['2026-27', '2027-28'];
@@ -136,4 +137,31 @@ test('ICS-filen er gyldig', () => {
   assert.match(ics, /SUMMARY:Vinterferie – Oslo/);
   assert.match(ics, /DTSTART;VALUE=DATE:20270222\r\nDTEND;VALUE=DATE:20270227/);
   assert.match(ics, /eksempel\.no\/skolerute\/oslo\//);
+});
+
+test('spørsmål, svar og kildelinje på kommunesidene er ærlige om status', () => {
+  const FORBEHOLD = { forslag: /forslag/, uklart: /ikke (fått )?bekreftet/ };
+  for (const k of D.kommuner) {
+    const linje = kildeLinje(k, D.ruter);
+    const spm = kommuneSporsmal(k, D.ruter, D.kommuner.filter((x) => x.fylkenr === k.fylkenr && x !== k).slice(0, 8));
+    assert.ok(spm.length >= 2 && spm.length <= 6, `${k.navn}: ${spm.length} spørsmål`);
+    for (const [q, a] of [...spm, ['kilde', linje]]) assert.doesNotMatch(q + a, /undefined|null|NaN|\[object/, `${k.navn}: ${q}`);
+    const finn = (re) => spm.find(([q]) => re.test(q))?.[1];
+    const status = finn(/vedtatt\?$/);
+    for (const [å, navn] of [['2026-27', '2026/27'], ['2027-28', '2027/28']]) {
+      const { status: s, kontrollert } = k.år[å];
+      assert.ok(linje.includes(`datetime="${kontrollert}"`), `${k.navn}: kontrolldato`);
+      assert.equal(status.includes(`Ruta for ${navn} er vedtatt`), s === 'vedtatt' || s === 'kunngjort', `${k.navn} ${å}: status`);
+      assert.equal(status.includes(`For ${navn} har vi ikke funnet`), s === 'ikke_funnet', `${k.navn} ${å}: ikke funnet`);
+      if (FORBEHOLD[s]) for (const [q, a] of spm.filter(([q]) => (å === '2027-28') === /skolestart og høstferie/.test(q))) assert.match(a, FORBEHOLD[s], `${k.navn}: «${q}» mangler forbehold`);
+    }
+    if (k.år['2026-27'].status === 'ikke_funnet') {
+      assert.match(finn(/vinterferien/), /vet vi ikke sikkert/, k.navn);
+      assert.equal(finn(/påskeferien|sommerferien|planleggingsdager/), undefined, k.navn);
+    }
+    if (k.år['2027-28'].status === 'ikke_funnet') assert.equal(finn(/skolestart/), undefined, k.navn);
+  }
+  const oslo = kommuneSporsmal(D.kommuner.find((k) => k.nr === '0301'), D.ruter, []);
+  assert.match(oslo[0][1], /uke 8, fra mandag 22\. februar til fredag 26\. februar 2027/);
+  assert.match(oslo[1][1], /Første skoledag etter påske er onsdag 31\. mars/);
 });
